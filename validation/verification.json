@@ -1,0 +1,54 @@
+{
+  "executed_utc": "2026-12-08T22:56:52.863Z",
+  "checks": 12,
+  "results": [
+    {
+      "name": "Source population and unique douar IDs are conserved",
+      "status": "passed"
+    },
+    {
+      "name": "146 unique commune codes and full commune population",
+      "status": "passed"
+    },
+    {
+      "name": "Suppression remains null, all six indicators reconcile",
+      "status": "passed"
+    },
+    {
+      "name": "Household weighted mean excludes missing values and keeps genuine zero",
+      "status": "passed"
+    },
+    {
+      "name": "Threshold counts decrease monotonically",
+      "status": "passed"
+    },
+    {
+      "name": "No matched OSM place belongs to two source douars",
+      "status": "passed"
+    },
+    {
+      "name": "Finite car and walking times paired, nonnegative and dimensions correct",
+      "status": "passed"
+    },
+    {
+      "name": "Baseline mass conservation and Python/JS result agreement",
+      "status": "passed"
+    },
+    {
+      "name": "Closing each hospital cannot shorten a surviving origin trip or increase served population",
+      "status": "passed"
+    },
+    {
+      "name": "Reduced speeds cannot improve individual access",
+      "status": "passed"
+    },
+    {
+      "name": "Empty offer and missing routes do not become zero-minute journeys",
+      "status": "passed"
+    },
+    {
+      "name": "Malicious field strings are absent from public curated data",
+      "status": "passed"
+    }
+  ]
+}

@@ -1,0 +1,827 @@
+[
+  {
+    "path": ".gitattributes",
+    "bytes": 108,
+    "sha256": "1b057a0cf70ef8457ead5ee4f65a9e239bcae46347477e49067f18244a799337"
+  },
+  {
+    "path": ".gitignore",
+    "bytes": 190,
+    "sha256": "e0b87d6c0f296169c755154f5de0a3e1c8d3bb8b423cce9ee8021e09b51afb4b"
+  },
+  {
+    "path": "code/assemble_final.py",
+    "bytes": 6383,
+    "sha256": "888dca4c0549b3fd6f7f53ebf1657b1ed0730f0610248eba326b0e7a3b192cc8"
+  },
+  {
+    "path": "code/branding/brand_finish.py",
+    "bytes": 11103,
+    "sha256": "82bcd74d1a228f9923c10e9ad9bc07b855ee99d7e2f5f8164e9355478d0f80e6"
+  },
+  {
+    "path": "code/branding/brand_vectors.py",
+    "bytes": 4547,
+    "sha256": "f72d22eb7d6b6a4f78c9f287612afe0df12b819bd28b230a8cff14d155594c8b"
+  },
+  {
+    "path": "code/branding/wordmark_outline.py",
+    "bytes": 2741,
+    "sha256": "6130531a87673cebd06f3a74395e91d71829e1b3bb27475ccca9cd4e77eef5c0"
+  },
+  {
+    "path": "code/build_boundaries_final.py",
+    "bytes": 3707,
+    "sha256": "1656f712a0d059510466cf052f36c8262932c6ebd53085aed44cbdad8752de3c"
+  },
+  {
+    "path": "code/build_routes_final.py",
+    "bytes": 5749,
+    "sha256": "c1f6783a407b6076c78a33d2f9635965e68cc30200a3b48b400980195cc6a6b4"
+  },
+  {
+    "path": "code/collecte_initiale/audit_data.py",
+    "bytes": 3853,
+    "sha256": "0b7c12211f78af2ab26335699664608dc8456c56cdeb2350908fd522a7cf9218"
+  },
+  {
+    "path": "code/collecte_initiale/audit_finalize.py",
+    "bytes": 5988,
+    "sha256": "57cb61e8734e0bf1ba8e3d12723fe6bbed55d3b6bc1f722071f0f424488ba9eb"
+  },
+  {
+    "path": "code/collecte_initiale/audit_matches.py",
+    "bytes": 2406,
+    "sha256": "614595f2dd3123e5fea1e6a8d16b849b81605b1f286ffcc251cc649887456baa"
+  },
+  {
+    "path": "code/collecte_initiale/audit_more.py",
+    "bytes": 6731,
+    "sha256": "db4a46a353c38def149dc7d034bacc7056f9ac58b1f23fee50fee90b9cbfafbc"
+  },
+  {
+    "path": "code/collecte_initiale/audit_osm.py",
+    "bytes": 5730,
+    "sha256": "80fc6fab1b454cd28c3d52b59e834355d4da39cf6eef431b3810df8fbecad477"
+  },
+  {
+    "path": "code/historique_ui/redesign_ui.py",
+    "bytes": 8279,
+    "sha256": "bec6d8b2bb3b3898b087090684a9061a42a346f21d16d7469580840ff8d80624"
+  },
+  {
+    "path": "code/historique_ui/style_v2.css",
+    "bytes": 16605,
+    "sha256": "59702daeb56cbd1bf321334e5431469a156f206008e5568578e281538739bca0"
+  },
+  {
+    "path": "code/historique_ui/update_ui_logic.py",
+    "bytes": 8094,
+    "sha256": "f87aff2e3fde265da783c01bce8b920fb62609ddea052184b6d5504b8eacd4e1"
+  },
+  {
+    "path": "code/match_final.py",
+    "bytes": 9444,
+    "sha256": "3157f8bb8097f459fae6d14f14061f93d901b8f49e3861650cd38f00d324a7b9"
+  },
+  {
+    "path": "code/prepare_workspace.py",
+    "bytes": 1811,
+    "sha256": "90a70434fb9c4aa644c293f3181ccce2938ec5c1d077e9ac23e9b9d3b08527d3"
+  },
+  {
+    "path": "code/rebuild.py",
+    "bytes": 1981,
+    "sha256": "eb9e17ea354754cb7b0d7454f3ed510814c1ef8a786283565206962c7317fc77"
+  },
+  {
+    "path": "code/replay.cjs",
+    "bytes": 627,
+    "sha256": "ab81a25235941b667d149d2a8418b79afa68fa18229238c0780ddfe43e65be84"
+  },
+  {
+    "path": "code/requirements.txt",
+    "bytes": 94,
+    "sha256": "7a8038996f8b27bdd7a63eca683b3714d0cc7221e9e02022bd1005ce60cc60b2"
+  },
+  {
+    "path": "code/serve.py",
+    "bytes": 399,
+    "sha256": "b627f975d44a936dc0aebedd06369967c72c7f26f795ec5e461796cb78a468d1"
+  },
+  {
+    "path": "code/test_graph_final.py",
+    "bytes": 2023,
+    "sha256": "bf7988078360ed93aa3d3510cb8789afc581f6965e41c36c167b2a5a0ae88ccc"
+  },
+  {
+    "path": "code/test_model.cjs",
+    "bytes": 4258,
+    "sha256": "de32732b01fbe5e08fabf23a739d15c64e9c795f73e0da4888fb229bbc17354a"
+  },
+  {
+    "path": "code/verify_repository.py",
+    "bytes": 765,
+    "sha256": "f5bd8b5c895ef0ef0cc309ec957cf73369ed2bc4d96e9ac426017071d9a7163f"
+  },
+  {
+    "path": "data/audit/boundaries_quality.json",
+    "bytes": 188,
+    "sha256": "24c14352fc9276abef772c68957e3d3ea5624dfc1d3d4dd2cf56ebccf1668f88"
+  },
+  {
+    "path": "data/audit/boundary_assembly_errors.json",
+    "bytes": 2,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "path": "data/audit/demand_duplicates_excluded.json",
+    "bytes": 1780,
+    "sha256": "85c8ae5dd9301c2916aa99bbeffa9c8148ed426bd4ee78a0419f4eb4fc198ce1"
+  },
+  {
+    "path": "data/audit/demand_unmatched.json",
+    "bytes": 1555988,
+    "sha256": "6273c9cbde3100bf843f609b5d201a41d1ff9351852aea372be8850a36c4f762"
+  },
+  {
+    "path": "data/audit/facilities_unmatched.json",
+    "bytes": 86030,
+    "sha256": "6141846145440a4e47edd2e18b7a23877f4b8ef9ee5ddc163be99703256e1d87"
+  },
+  {
+    "path": "data/audit/facility_match_audit.json",
+    "bytes": 484293,
+    "sha256": "d4b69d14b20d79ab5705fabe3ab7dfd6bea6395dce13b36384890e5d9321cb79"
+  },
+  {
+    "path": "data/audit/graph_quality.json",
+    "bytes": 443,
+    "sha256": "01258731e77a4fa8d4cfbe6a584e5ad511aac3877b37108854b0eb50dfed9b24"
+  },
+  {
+    "path": "data/audit/matching_quality.json",
+    "bytes": 4112,
+    "sha256": "ec053d2c49543f838c636bc1ef16a79a7e01a5e7a207e2e1a3de3a17da0ed57f"
+  },
+  {
+    "path": "data/audit/routing_quality.json",
+    "bytes": 1213,
+    "sha256": "40797f0b3497e4f211dc6abdb3ab6956ba21e1e03030e6dfdb3437e3e50c2c10"
+  },
+  {
+    "path": "data/communes.geojson",
+    "bytes": 4254495,
+    "sha256": "bf4dde555e2dfcde8d859dee5eb6eafddca9eba0bedab73e5b40d6a89e35bdcf"
+  },
+  {
+    "path": "data/communes_diagnostic.csv",
+    "bytes": 37492,
+    "sha256": "4c3b15aabe3b26798af42d7e259300546c31f89a6b4369692e29bdcb50fb06b2"
+  },
+  {
+    "path": "data/DICTIONNAIRE.txt",
+    "bytes": 4575,
+    "sha256": "d6908611e16b366bba63c8abc88abfede63565135b76b813f028faa336cfc3ec"
+  },
+  {
+    "path": "data/douars_diagnostic.csv",
+    "bytes": 479654,
+    "sha256": "5faa6ec90bfd866ca9d5df1681c096a85591c4b47be90e0835d4ccac346483d7"
+  },
+  {
+    "path": "data/echantillons/communes_diagnostic.csv",
+    "bytes": 1524,
+    "sha256": "10dd9cc742eeec3c24696bed617ffb5e14ac240fec4077726e950224974532e4"
+  },
+  {
+    "path": "data/echantillons/douars_diagnostic.csv",
+    "bytes": 1041,
+    "sha256": "5960c1bd46978e9f684a660a77fe4ccb3c90737764c4c4d18536db690d76b411"
+  },
+  {
+    "path": "data/echantillons/hopitaux_reperes.csv",
+    "bytes": 1301,
+    "sha256": "e9dafc13e2224d33cddba0979d8195f43ccdb185229685a96bf7f92903f514c6"
+  },
+  {
+    "path": "data/hopitaux_reperes.csv",
+    "bytes": 1980,
+    "sha256": "8deb77a28d3a6c921332e73f70eb8c31e86946940c001d606124a06789eac16a"
+  },
+  {
+    "path": "data/intercomm.json",
+    "bytes": 3295329,
+    "sha256": "0f1a9883ce1fd415349002bb53394bbef4d753669c9900d236fda46a49f6139a"
+  },
+  {
+    "path": "data/qualite_geometrique.json",
+    "bytes": 170,
+    "sha256": "12be72563fcb30ee67c59592e672ab22d3e5843dfc3ecf92ae4b2192dac0e158"
+  },
+  {
+    "path": "data/region.geojson",
+    "bytes": 313898,
+    "sha256": "2d743e3d70c2183c27190ac0a3c06b839fe99dfd399c89102f99856739c36b5e"
+  },
+  {
+    "path": "data/resultats_modele.json",
+    "bytes": 344,
+    "sha256": "874710515d6c95f9a9a76e0fc081248c32ded8cd8a5faf675c672d1fa6c07837"
+  },
+  {
+    "path": "data/scenarios.json",
+    "bytes": 161448,
+    "sha256": "aca18f3c8ba61faa7e5a2038a4eb1ee86688d273dc92c547bf9f8c91e3595ab3"
+  },
+  {
+    "path": "data/sources.json",
+    "bytes": 7423,
+    "sha256": "76ccae7a60032b90af70a25d54f38a2359f92446b9752e2e1511840da6d05271"
+  },
+  {
+    "path": "data/travel_matrix.npz",
+    "bytes": 127077,
+    "sha256": "720607419187082c7585436ab82d454c9e572b1e29b7bf30d7f27119e544f6eb"
+  },
+  {
+    "path": "DEMARREZ_ICI.html",
+    "bytes": 1098,
+    "sha256": "111a6ffbee0fb44dab31815d5e410e326b9282545b031f124dbd33857c992b70"
+  },
+  {
+    "path": "docs/ARCHITECTURE.md",
+    "bytes": 1989,
+    "sha256": "7c52fe54896c96d639c0cdfe82a8fae6197e9073e6090567c2be638f72e45320"
+  },
+  {
+    "path": "docs/EXTRACTION_ET_DONNEES.md",
+    "bytes": 5228,
+    "sha256": "4b4ead8b1d98344ad3c4cac44eb9fcf74ee69a7c42ff4f6e8dfac5103b52b0d4"
+  },
+  {
+    "path": "docs/HISTORIQUE_DU_PROJET.md",
+    "bytes": 5332,
+    "sha256": "4a6c2b458a8f2b02a28dad5d57c77f100f6f4d26913185c6f285d62c0ed97e94"
+  },
+  {
+    "path": "docs/IMPORT_GITHUB.md",
+    "bytes": 1878,
+    "sha256": "710c7999b173bedec5d4ef31ba58ef13c48a35889662314c14bd9662a87b30e8"
+  },
+  {
+    "path": "docs/REPRODUCTION.md",
+    "bytes": 3753,
+    "sha256": "22b6a2e5af79ec43f22db1acb5f0196299dad2480793f02b00c140e072cba3f9"
+  },
+  {
+    "path": "docs/SOURCES_ET_DROITS.md",
+    "bytes": 1541,
+    "sha256": "5434d2074749489c3ac160ef78f26207f33225766e33bd4ce2a77bd6be2a87ee"
+  },
+  {
+    "path": "identite_graphique/documentation/LIRE_MOI.txt",
+    "bytes": 764,
+    "sha256": "23951efbde212a0fc49faca7b24d293b3e6702b482ea014fc3419c1ec9a0620c"
+  },
+  {
+    "path": "identite_graphique/icones/cooperation.svg",
+    "bytes": 324,
+    "sha256": "d3db4b1a9a4fe78c4fe7f70f0fc8ac3cd52ebee1015a03bed08c30bb42042eb3"
+  },
+  {
+    "path": "identite_graphique/icones/distance.svg",
+    "bytes": 297,
+    "sha256": "1b3446d611a867d5ffda88ef8e1c9b23543815adae8afcee4c97ca0cb9bad581"
+  },
+  {
+    "path": "identite_graphique/icones/donnees.svg",
+    "bytes": 287,
+    "sha256": "0abc2cb7da49d0cd0279c3b492fc771766ff4a260674c11a4fa8f066b47c5c02"
+  },
+  {
+    "path": "identite_graphique/icones/education.svg",
+    "bytes": 254,
+    "sha256": "224517fd3d18fcecd236b87d5334c18fa54adbc5dffc637669485a8e3435451d"
+  },
+  {
+    "path": "identite_graphique/icones/export.svg",
+    "bytes": 239,
+    "sha256": "df97eb0d1e2c19026d55861871307111fc44bce87aa0eedf71225fd20322a6c0"
+  },
+  {
+    "path": "identite_graphique/icones/sante.svg",
+    "bytes": 233,
+    "sha256": "67bc821a39fea9920906acf7e567d91f08b4cce46b063c6e2ea36a6c38b97e7b"
+  },
+  {
+    "path": "identite_graphique/icones/source.svg",
+    "bytes": 245,
+    "sha256": "9b3022147f93747e36e4f48a01ba816d829c7650b6b996ca972aa3c7cdbea01c"
+  },
+  {
+    "path": "identite_graphique/icones/territoire.svg",
+    "bytes": 257,
+    "sha256": "afba48c617ea379e92e8ee572d55a0fd99e26682662c36e2bd96ac8eab378080"
+  },
+  {
+    "path": "identite_graphique/Identite_InterComm.html",
+    "bytes": 5934,
+    "sha256": "9a061a16a0756d5056cce87c64d66d32f2381da695d082d45e4b92504e6168ff"
+  },
+  {
+    "path": "identite_graphique/integration/identite.json",
+    "bytes": 724,
+    "sha256": "1eadd691bcdea4e7eace04886493989286369632fc9dfb2ae433e9a3d8f1345d"
+  },
+  {
+    "path": "identite_graphique/integration/tokens.css",
+    "bytes": 468,
+    "sha256": "d9fa2a0c72546037fe600a29e271532d10c403a48b240e1dc7e17c0ef4d3bcd2"
+  },
+  {
+    "path": "identite_graphique/integration/UTILISATION.txt",
+    "bytes": 645,
+    "sha256": "897a5176738cae1855d15d89536adbda18ca8d1acae90dc1b148723462c4eecb"
+  },
+  {
+    "path": "identite_graphique/InterComm_Logo_apercu.png",
+    "bytes": 18081,
+    "sha256": "896da234e4828ef5a162c443be17a1d7ed0dec3a3d8b95dee317f8abde406fc4"
+  },
+  {
+    "path": "identite_graphique/InterComm_Planche_identite.png",
+    "bytes": 159228,
+    "sha256": "798034ef368b1c9a109e39a20b628d9185d82869987f28a5bd8b4aa80f7ed208"
+  },
+  {
+    "path": "identite_graphique/png/intercomm-icone-app.png",
+    "bytes": 46173,
+    "sha256": "266e6833ff367310c8bd4220b2b7b16b565767f1ecae6371117d6b93bae69e0b"
+  },
+  {
+    "path": "identite_graphique/png/intercomm-logo-blanc.png",
+    "bytes": 32510,
+    "sha256": "c4ab4a75833ae13c518b7db1ae7d285d89f81dcd26a5a93ebddaeea61f1a64ed"
+  },
+  {
+    "path": "identite_graphique/png/intercomm-logo-bleu.png",
+    "bytes": 41568,
+    "sha256": "3bebf5a60c9b53988d0db772ab3584ffdfad960858427f957ec93ba3fbfe363c"
+  },
+  {
+    "path": "identite_graphique/png/intercomm-logo-monochrome.png",
+    "bytes": 41707,
+    "sha256": "186ddff5a28cb60dd269655eab3fc4d5b6caeb4412c39ffba792555102355f82"
+  },
+  {
+    "path": "identite_graphique/png/intercomm-logo-vertical.png",
+    "bytes": 30567,
+    "sha256": "b09a531ffab3dc440431953e49b2f8af8cf14a661515ba6edec4bad8791d3143"
+  },
+  {
+    "path": "identite_graphique/png/intercomm-logo.png",
+    "bytes": 45712,
+    "sha256": "8aaa5b4b4b86f37132400798b8435bab77fb44acbdaad1a4577ed5948124fb09"
+  },
+  {
+    "path": "identite_graphique/png/intercomm-symbole-blanc.png",
+    "bytes": 20935,
+    "sha256": "2541da70419f84d8eb4c5eb72f346effa90ead0568570d24f2d27f279ca5158d"
+  },
+  {
+    "path": "identite_graphique/png/intercomm-symbole-monochrome.png",
+    "bytes": 26866,
+    "sha256": "96b1446c9454192ad85175df4bfc5284aaf261cabfb8d0c77034c3873f49ddbe"
+  },
+  {
+    "path": "identite_graphique/png/intercomm-symbole.png",
+    "bytes": 32089,
+    "sha256": "0621773a4dec88dddb9082c0c57cdd28174ef0700e5b7a7f80b0f1852731db18"
+  },
+  {
+    "path": "identite_graphique/svg/intercomm-icone-app.svg",
+    "bytes": 649,
+    "sha256": "b54e6051a8627bbb0588e594feb34b70e3fd45f8e9016816d674295a0e052f1b"
+  },
+  {
+    "path": "identite_graphique/svg/intercomm-logo-blanc.svg",
+    "bytes": 3181,
+    "sha256": "34ce4d79901fe6802e1f207b2ae435e57fe93b1fa53a32b739e355dbfc0d3af7"
+  },
+  {
+    "path": "identite_graphique/svg/intercomm-logo-bleu.svg",
+    "bytes": 3181,
+    "sha256": "5b1b090cbc061b8c23fc6f6f883a85176a723ff4139a9b6c7a00cc14f23c6db4"
+  },
+  {
+    "path": "identite_graphique/svg/intercomm-logo-monochrome.svg",
+    "bytes": 3181,
+    "sha256": "4bbca2ea74d314c764c9559a26cc18a763e4463c249fc88d6d39978e23f90095"
+  },
+  {
+    "path": "identite_graphique/svg/intercomm-logo-vertical.svg",
+    "bytes": 3264,
+    "sha256": "d50bfc4d68b7fa00a586996ca4fc80f4443ee7a088ac7b4067567f4018d68a84"
+  },
+  {
+    "path": "identite_graphique/svg/intercomm-logo.svg",
+    "bytes": 3181,
+    "sha256": "d0849a98f19e3fbbe9edf1a61c5d2fefbe355a8876211857ca3e7b0a9fe74f5f"
+  },
+  {
+    "path": "identite_graphique/svg/intercomm-motif.svg",
+    "bytes": 761,
+    "sha256": "bcca026b6192cbd5b0f4acf29549225588f33c6bef8163423ce3184e362335f2"
+  },
+  {
+    "path": "identite_graphique/svg/intercomm-symbole-blanc.svg",
+    "bytes": 547,
+    "sha256": "2bf36bca3d0796fe233355fa315275b2ee4a077f00b193eb4567f9e905b960d8"
+  },
+  {
+    "path": "identite_graphique/svg/intercomm-symbole-monochrome.svg",
+    "bytes": 547,
+    "sha256": "646c78f8caa1887851c99d6c07c3b947e58d23e5075c52aef01015bc254941ff"
+  },
+  {
+    "path": "identite_graphique/svg/intercomm-symbole.svg",
+    "bytes": 547,
+    "sha256": "ed26340e61e42164245c2fa1653753b40101222f31dbb74580e74a7c3564bd8f"
+  },
+  {
+    "path": "inputs/exploration/Bilan_InterComm.txt",
+    "bytes": 13093,
+    "sha256": "884538f84dda7ec0621b8512380c38d8a381e32643bb7cfca1bd8658039a9a26"
+  },
+  {
+    "path": "inputs/exploration/bilan_osm.json",
+    "bytes": 1547,
+    "sha256": "62d1ecea89cc5e5ed1ec3ed3f6d0b55c4bfb17ecff9b7fe61daaa972d7ed42f1"
+  },
+  {
+    "path": "inputs/exploration/bilan_rapprochement.json",
+    "bytes": 528,
+    "sha256": "c6b35826a07e46f91776264c3ade136130dbb08e43261e6969e3c51a0e5bc952"
+  },
+  {
+    "path": "inputs/exploration/bilan_technique.json",
+    "bytes": 6053,
+    "sha256": "e8e0a0f5d9fece5455bbd32043791fb64793a8a03d62e9b23663b03b186e5b9b"
+  },
+  {
+    "path": "inputs/exploration/bilan_verifie.json",
+    "bytes": 6053,
+    "sha256": "e8e0a0f5d9fece5455bbd32043791fb64793a8a03d62e9b23663b03b186e5b9b"
+  },
+  {
+    "path": "inputs/exploration/profiles.json",
+    "bytes": 264271,
+    "sha256": "768774b2b467bbb9eed35a9bf5bf4c88f1f36054ee312f3986459c4ea59111af"
+  },
+  {
+    "path": "inputs/extraits/essp_2025_rapprochement_hcp_provisoire.csv",
+    "bytes": 38327,
+    "sha256": "17a8fbbc3ede5f6d955ed0b6d767afeddc0c19609a7c3968704a51f9bbdc0c31"
+  },
+  {
+    "path": "inputs/extraits/essp_2025_tta.csv",
+    "bytes": 19879,
+    "sha256": "429c6e6b2b58d0939e3ef7ea615d431567793e7ca4dc1c6a1c82332155a6c257"
+  },
+  {
+    "path": "inputs/extraits/hcp_douars_feuille_1.csv",
+    "bytes": 921638,
+    "sha256": "068758ece51c2fc97b78cbc480d07ec605d281c599852f3082577c59901f84e2"
+  },
+  {
+    "path": "inputs/extraits/hcp_douars_feuille_2.csv",
+    "bytes": 918139,
+    "sha256": "c382d8d303dfb20dffdbbe8eb72554451d19e4229509b37b6576ccb15d9fb70b"
+  },
+  {
+    "path": "inputs/extraits/hcp_douars_feuille_3.csv",
+    "bytes": 636,
+    "sha256": "3cf8f682a692964efc9888040d42aec813bb81f1a5377dc534c23912c8330ccc"
+  },
+  {
+    "path": "inputs/extraits/hcp_population_territoires.csv",
+    "bytes": 174138,
+    "sha256": "fae683c01e9c5065b094cbcb83c41a34784dfa9e3c2b9444d789a6955bca477f"
+  },
+  {
+    "path": "inputs/extraits/hopitaux_2025_tta.csv",
+    "bytes": 1834,
+    "sha256": "4c682192afb5f9a33ce9b93534faf4c55cc4797b048eec5aa57d026d2479caeb"
+  },
+  {
+    "path": "inputs/extraits/osm_relations_administratives_maroc.json",
+    "bytes": 1403521,
+    "sha256": "de3fd7c339b3ca65c7011a2b20739459674100bdf5dd89015174368ad3306345"
+  },
+  {
+    "path": "inputs/extraits/osm_services_lieux_bbox.json",
+    "bytes": 1549869,
+    "sha256": "96a909aa77e93935e4621ed1d875fc43b1315cf80c7f435c1d5b28477cb9c725"
+  },
+  {
+    "path": "inputs/intermediaires/communes.geojson",
+    "bytes": 4254495,
+    "sha256": "bf4dde555e2dfcde8d859dee5eb6eafddca9eba0bedab73e5b40d6a89e35bdcf"
+  },
+  {
+    "path": "inputs/intermediaires/demand_routing.json",
+    "bytes": 1114497,
+    "sha256": "0813c2d1b356aafe5a9db28b55ac9c18bac96f4b28ebed80dc3a5040a413d1c6"
+  },
+  {
+    "path": "inputs/intermediaires/hospitals_routing.json",
+    "bytes": 3683,
+    "sha256": "6dc78a1dd72aa913f51a13c6a3e49d1db40d1963ead08e8f2a26f1fa41b310a0"
+  },
+  {
+    "path": "inputs/intermediaires/matching_quality.json",
+    "bytes": 4112,
+    "sha256": "ec053d2c49543f838c636bc1ef16a79a7e01a5e7a207e2e1a3de3a17da0ed57f"
+  },
+  {
+    "path": "inputs/intermediaires/region.geojson",
+    "bytes": 313898,
+    "sha256": "2d743e3d70c2183c27190ac0a3c06b839fe99dfd399c89102f99856739c36b5e"
+  },
+  {
+    "path": "inputs/intermediaires/routing_quality.json",
+    "bytes": 1213,
+    "sha256": "40797f0b3497e4f211dc6abdb3ab6956ba21e1e03030e6dfdb3437e3e50c2c10"
+  },
+  {
+    "path": "inputs/intermediaires/travel_matrix.npz",
+    "bytes": 127077,
+    "sha256": "720607419187082c7585436ab82d454c9e572b1e29b7bf30d7f27119e544f6eb"
+  },
+  {
+    "path": "inputs/manifest_collecte.json",
+    "bytes": 14225,
+    "sha256": "1e164857bdded485c94376d4ffee14ecfbb32f21ae58abe12ffbbf2f8a8bbd9c"
+  },
+  {
+    "path": "inputs/sources_officielles/catalogue_education.json",
+    "bytes": 12360,
+    "sha256": "644efad2210233d6acf196bc18ccd77665956d990bc13265a3127132170c8392"
+  },
+  {
+    "path": "inputs/sources_officielles/catalogue_sante_main.json",
+    "bytes": 48977,
+    "sha256": "31c1e90b76f714e6c22f7c6acf7506580cac30c9a1e0f75f6e5dcad78d81f540"
+  },
+  {
+    "path": "inputs/sources_officielles/donnees-sur-l-offre-de-soins-privees_0.xls",
+    "bytes": 28160,
+    "sha256": "b30843f2b01c30a04a2c41a1a6b63f9774aad5e883181ee4c4baec46ef9560c8"
+  },
+  {
+    "path": "inputs/sources_officielles/education_liste-des-etablissements-scolaires-publics_0.csv",
+    "bytes": 1963008,
+    "sha256": "a0a7928870e64ab8478eb8cb10167563af845ce11b1ff9b2a384541e886f2580"
+  },
+  {
+    "path": "inputs/sources_officielles/hcp_douars.html",
+    "bytes": 40603,
+    "sha256": "c96784e2ea2f225a740999365b38c32789b081ed1b75f77ea447902981bbf441"
+  },
+  {
+    "path": "inputs/sources_officielles/hcp_douars.xlsx",
+    "bytes": 1181940,
+    "sha256": "9602db7adcc69c3c9a1ef397fb14f6f77f301d9aafee42faba338f4205b52a04"
+  },
+  {
+    "path": "inputs/sources_officielles/hcp_indicateurs.html",
+    "bytes": 38980,
+    "sha256": "209af4b3300a2608d0abefb54e6dc653f1abaee4b207acd59c7df8632a807223"
+  },
+  {
+    "path": "inputs/sources_officielles/hcp_indicateurs.xlsx",
+    "bytes": 823779,
+    "sha256": "51e2c80e0fa7b1a3d498a0cc699b560a8cff4f90a61c10415762b7fc9990969c"
+  },
+  {
+    "path": "inputs/sources_officielles/infrastructures-privees-2020_0.xlsx",
+    "bytes": 10091,
+    "sha256": "37d29f67eabc7dd7735839bb5923fb3c9c88e8054bd5b314861b484752e7d9e9"
+  },
+  {
+    "path": "inputs/sources_officielles/infrastructures-privees-2020_1.xlsx",
+    "bytes": 9251,
+    "sha256": "aeb813a681e2dfbe30b2783dbc72fa97514558eea5d20729f7c2a11fc6820dd3"
+  },
+  {
+    "path": "inputs/sources_officielles/infrastructures-privees-2020_2.xlsx",
+    "bytes": 9190,
+    "sha256": "b4866e9de41aefaccc70d6c0598e3e1ce7e62ff3ea1037140ed7663c99c2e601"
+  },
+  {
+    "path": "inputs/sources_officielles/la-liste-des-hopitaux_0.xlsx",
+    "bytes": 17522,
+    "sha256": "4f1f5645b2f89165b5973e74094b6c3a25c63a51604d4a38a502875a996ef1d3"
+  },
+  {
+    "path": "inputs/sources_officielles/la-liste-des-hopitaux_1.xls",
+    "bytes": 16315,
+    "sha256": "f13b26fc5bde2d762c3276542f8be978971467e998a2b033c2224e13c153ca1b"
+  },
+  {
+    "path": "inputs/sources_officielles/la-liste-des-hopitaux_2.xlsx",
+    "bytes": 121895,
+    "sha256": "26ecbe11e6bf6fbcc1d9725db0f596dddf1bd7732bf0d913d8975639d9bbdbd6"
+  },
+  {
+    "path": "inputs/sources_officielles/les-listes-des-agences-cnss_0.xls",
+    "bytes": 43008,
+    "sha256": "0520cab073935ee596646c60f0bd13df8a54abb9e00771f2a0dd08e7a2abc4a8"
+  },
+  {
+    "path": "inputs/sources_officielles/liste-des-centres-de-sante-2011_0.xls",
+    "bytes": 299520,
+    "sha256": "e67028ffde84d4afba83dce0381bac7b1131bf53b7b7f50caf9a61a627c27483"
+  },
+  {
+    "path": "inputs/sources_officielles/liste-nominative-des-etablissements-hospitaliers-par-categorie-2020_0.xlsx",
+    "bytes": 17176,
+    "sha256": "6c10a71bc3bda9e49efc3bddb0699596e22ec0647fdf6ca11a614c5ab32b8496"
+  },
+  {
+    "path": "inputs/sources_officielles/morocco-latest.osm.pbf.md5",
+    "bytes": 57,
+    "sha256": "6ae750e2c8dd0cda41f0faf262f8ff351959d5788a7f8dff4b044bae1d385ab2"
+  },
+  {
+    "path": "inputs/sources_officielles/offre-de-soins-privees_0.xls",
+    "bytes": 35328,
+    "sha256": "fb1202abd74d9d39ed2b490dead872fc617801722fb5d4bfe5ea07f4ab74255f"
+  },
+  {
+    "path": "inputs/sources_officielles/repartition-des-etablissements-de-soins-de-sante-primaire-par-categorie-2020_0.xlsx",
+    "bytes": 115783,
+    "sha256": "b8fb8f60e610b218480f332cc348c7b17b058a62abd123eaf2c731a8270dfb82"
+  },
+  {
+    "path": "inputs/sources_officielles/repartition-des-etablissements-de-soins-de-sante-primaire-par-categorie-2020_1.xlsx",
+    "bytes": 16573,
+    "sha256": "b6f964ec53e180d710b84d9867b0222fe04cac2b756089e511022e494560c07c"
+  },
+  {
+    "path": "inputs/sources_officielles/repartition-des-etablissements-de-soins-de-sante-primaire-par-categorie-2020_2.xlsx",
+    "bytes": 119881,
+    "sha256": "6f922b1a08e804a569ffb18c4773cf1db1fcaa9fec96c75415ab2a01553b994a"
+  },
+  {
+    "path": "inputs/transformations.txt",
+    "bytes": 306,
+    "sha256": "080a10b1cb823fc392da6237c8c4e997c5b16c486bf9605165f6fa5e205dd6de"
+  },
+  {
+    "path": "LIRE_MOI.txt",
+    "bytes": 322,
+    "sha256": "246f85c7a2057b9c56ae248a924a5b6e6909a556cef5b2b1ba2e386bd747d42d"
+  },
+  {
+    "path": "README.md",
+    "bytes": 5598,
+    "sha256": "802e051a98e240b3ad591193fa8fb01ed4d91da291ce5aa4b81d3768a82a14f9"
+  },
+  {
+    "path": "site/dist/app.js",
+    "bytes": 17046,
+    "sha256": "dcdcbbb379baf744a2b546fadf921ac764115f63c539687d60140e0f14e52a2c"
+  },
+  {
+    "path": "site/dist/assets/brand/brand.css",
+    "bytes": 489,
+    "sha256": "71a6cb8c593cdff9aeeb8dc3b01ae3bfc0282bbb29ca61b9947e523e561150df"
+  },
+  {
+    "path": "site/dist/assets/brand/identite.json",
+    "bytes": 724,
+    "sha256": "1eadd691bcdea4e7eace04886493989286369632fc9dfb2ae433e9a3d8f1345d"
+  },
+  {
+    "path": "site/dist/assets/brand/intercomm-icone-app.svg",
+    "bytes": 649,
+    "sha256": "b54e6051a8627bbb0588e594feb34b70e3fd45f8e9016816d674295a0e052f1b"
+  },
+  {
+    "path": "site/dist/assets/brand/intercomm-logo-blanc.svg",
+    "bytes": 3181,
+    "sha256": "34ce4d79901fe6802e1f207b2ae435e57fe93b1fa53a32b739e355dbfc0d3af7"
+  },
+  {
+    "path": "site/dist/assets/brand/intercomm-logo-bleu.svg",
+    "bytes": 3181,
+    "sha256": "5b1b090cbc061b8c23fc6f6f883a85176a723ff4139a9b6c7a00cc14f23c6db4"
+  },
+  {
+    "path": "site/dist/assets/brand/intercomm-logo-monochrome.svg",
+    "bytes": 3181,
+    "sha256": "4bbca2ea74d314c764c9559a26cc18a763e4463c249fc88d6d39978e23f90095"
+  },
+  {
+    "path": "site/dist/assets/brand/intercomm-logo-vertical.svg",
+    "bytes": 3264,
+    "sha256": "d50bfc4d68b7fa00a586996ca4fc80f4443ee7a088ac7b4067567f4018d68a84"
+  },
+  {
+    "path": "site/dist/assets/brand/intercomm-logo.svg",
+    "bytes": 3181,
+    "sha256": "d0849a98f19e3fbbe9edf1a61c5d2fefbe355a8876211857ca3e7b0a9fe74f5f"
+  },
+  {
+    "path": "site/dist/assets/brand/intercomm-motif.svg",
+    "bytes": 761,
+    "sha256": "bcca026b6192cbd5b0f4acf29549225588f33c6bef8163423ce3184e362335f2"
+  },
+  {
+    "path": "site/dist/assets/brand/intercomm-symbole-blanc.svg",
+    "bytes": 547,
+    "sha256": "2bf36bca3d0796fe233355fa315275b2ee4a077f00b193eb4567f9e905b960d8"
+  },
+  {
+    "path": "site/dist/assets/brand/intercomm-symbole-monochrome.svg",
+    "bytes": 547,
+    "sha256": "646c78f8caa1887851c99d6c07c3b947e58d23e5075c52aef01015bc254941ff"
+  },
+  {
+    "path": "site/dist/assets/brand/intercomm-symbole.svg",
+    "bytes": 547,
+    "sha256": "ed26340e61e42164245c2fa1653753b40101222f31dbb74580e74a7c3564bd8f"
+  },
+  {
+    "path": "site/dist/assets/brand/tokens.css",
+    "bytes": 468,
+    "sha256": "d9fa2a0c72546037fe600a29e271532d10c403a48b240e1dc7e17c0ef4d3bcd2"
+  },
+  {
+    "path": "site/dist/data.js",
+    "bytes": 3295347,
+    "sha256": "8d8a6af6af811f7995200cb4f9654a19304dc6b444b24e9012ff94f4857b03e9"
+  },
+  {
+    "path": "site/dist/favicon.svg",
+    "bytes": 649,
+    "sha256": "b54e6051a8627bbb0588e594feb34b70e3fd45f8e9016816d674295a0e052f1b"
+  },
+  {
+    "path": "site/dist/index.html",
+    "bytes": 13230,
+    "sha256": "e16b1539e1cf8403cc630deef419b2df40d4040480a917fb00ee8d96ee5c2d35"
+  },
+  {
+    "path": "site/dist/model.js",
+    "bytes": 2122,
+    "sha256": "61f0ef25a6750fbf382394aea7604a1a46c1a7420706b73724c53bd906a32ef6"
+  },
+  {
+    "path": "site/dist/style.css",
+    "bytes": 17020,
+    "sha256": "0c2895043488e03921661e65ae821cdd97661721d8352f2ee74d77661cdfbb21"
+  },
+  {
+    "path": "validation/MISE_A_JOUR_INTERFACE.txt",
+    "bytes": 870,
+    "sha256": "57caedc436165f6d03907f92d5512db6d85145b603ea3a0f80890a27cd00a748"
+  },
+  {
+    "path": "validation/verification.json",
+    "bytes": 1460,
+    "sha256": "9d9a969fa7ec16a041199387ec5feb6350fafda04038943444f993a6835acf16"
+  },
+  {
+    "path": "validation/verification_graphe.json",
+    "bytes": 575,
+    "sha256": "8dc4f55b4adb93cbf355ce9657770f715b79ccb1258d47d95425c55e0f455f99"
+  },
+  {
+    "path": "validation/verification_identite_graphique.json",
+    "bytes": 303,
+    "sha256": "f2f66362240987abd651ec5284f57bcb82116af76f8be9b9de109f788a5bfb20"
+  },
+  {
+    "path": "validation/verification_livraison.json",
+    "bytes": 7962,
+    "sha256": "afa13c93355a33b9d7c80d9eb03c0314f972f7959ac9c9fd96dc078c6b5e09ca"
+  },
+  {
+    "path": "validation/verification_navigateur.json",
+    "bytes": 1069,
+    "sha256": "14214cfbb99fc974e343310f2fe1074f4572256cdad991db2c8a97d94d7810d1"
+  },
+  {
+    "path": "validation/verification_typographie_logo.json",
+    "bytes": 460,
+    "sha256": "c4da10bdc0c9af27cd62c642b287c4e2a86e545e38c0fcb28efa67e4fe398300"
+  },
+  {
+    "path": "validation/verification_ui_ux.json",
+    "bytes": 1979,
+    "sha256": "3aef2f9e76f5c285e3ababf9d7dff8ae7add9da475502305ed4f5020b19a5318"
+  }
+]

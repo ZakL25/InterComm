@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-08",
+  "nature": "Refonte UI/UX locale",
+  "palette": {
+    "bleu_chaouen": "#2267b5",
+    "bleu_profond": "#164d8c",
+    "blanc": "#ffffff",
+    "beige": "#eee6d8"
+  },
+  "audience": "Collectivités, services territoriaux et équipe projet",
+  "checks": [
+    {
+      "name": "Filtres et synthèse : collège à Chefchaouen, 149103 habitants de douars au-delà du seuil",
+      "status": "passed"
+    },
+    {
+      "name": "Recherche insensible à la casse et aux espaces : Bab Taza",
+      "status": "passed"
+    },
+    {
+      "name": "Fiche communale : 8,5 km au collège et 20/20 douars renseignés",
+      "status": "passed"
+    },
+    {
+      "name": "Réinitialisation du diagnostic : retour aux 129 communes du fichier rural",
+      "status": "passed"
+    },
+    {
+      "name": "Tri alphabétique des communes",
+      "status": "passed"
+    },
+    {
+      "name": "Scénario de retrait puis retour à la référence : 279304 puis 236331 habitants modélisés au-delà du seuil",
+      "status": "passed"
+    },
+    {
+      "name": "Navigation clavier Home et End avec état aria-selected",
+      "status": "passed"
+    },
+    {
+      "name": "Navigation mobile fixe en haut et absence de débordement horizontal à 312 pixels CSS",
+      "status": "passed"
+    },
+    {
+      "name": "Affichage ordinateur sans débordement horizontal à 1187 pixels CSS",
+      "status": "passed"
+    },
+    {
+      "name": "Aucune erreur JavaScript pendant les parcours vérifiés",
+      "status": "passed"
+    },
+    {
+      "name": "Données et fonctions numériques strictement inchangées, vérifiées par SHA-256",
+      "status": "passed"
+    },
+    {
+      "name": "Structure HTML et identifiants uniques",
+      "status": "passed"
+    },
+    {
+      "name": "Sélection sur la carte et effacement de la fiche communale",
+      "status": "passed"
+    }
+  ],
+  "scope": "Essais ciblés dans le navigateur intégré, sans certification multi-navigateur."
+}

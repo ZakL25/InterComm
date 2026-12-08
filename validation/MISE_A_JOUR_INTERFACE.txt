@@ -1,0 +1,16 @@
+REFONTE INTERCOMM - 8 DÉCEMBRE 2026
+Palette inspirée des bleus de Chefchaouen, blanc et touches beige.
+Parcours conçu pour les collectivités et les équipes territoriales.
+
+Correspondance avec les documents initiaux :
+- Diagnostic territorial : onglet « Accès aux services ».
+- Desserte simulée : onglet « Coopération communale ».
+- Données et méthode : onglet « Sources & méthode ».
+
+Nouveautés : navigation adaptée aux petits écrans, synthèse liée aux filtres,
+réinitialisation des paramètres, tri des communes, recherche tolérant les accents,
+la casse et les espaces en début et fin, légende chiffrée, infobulles sur la carte,
+sélection synchronisée avec le tableau et navigation clavier entre les onglets.
+
+Les données, les formules et les hypothèses du modèle sont identiques.
+Version locale uniquement, aucune publication en ligne.

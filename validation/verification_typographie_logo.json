@@ -1,0 +1,9 @@
+{
+  "date": "2026-12-08",
+  "modification": "Lettrage InterComm uniquement",
+  "typographie": "Segoe UI Bold converti en tracés SVG, espacement optique ajusté",
+  "symbole_couleurs_motif_pictogrammes": "inchangés, contrôlés par comparaison des fichiers",
+  "police_necessaire_pour_afficher_logo": false,
+  "donnees_et_calculs": "inchangés, SHA-256 vérifiés",
+  "declinaisons": "principal, blanc, bleu, monochrome et vertical, avec PNG correspondants"
+}

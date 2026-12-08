@@ -1,0 +1,246 @@
+{
+  "checks": [
+    {
+      "name": "Aucun PDF ni métadonnée Git privée inclus",
+      "status": "passed"
+    },
+    {
+      "name": "Aucun fichier national ou cache volumineux inclus",
+      "status": "passed"
+    },
+    {
+      "name": "Lien local : DEMARREZ_ICI.html → site/dist/assets/brand/intercomm-logo.svg",
+      "status": "passed"
+    },
+    {
+      "name": "Lien local : DEMARREZ_ICI.html → site/dist/index.html",
+      "status": "passed"
+    },
+    {
+      "name": "Lien local : DEMARREZ_ICI.html → README.md",
+      "status": "passed"
+    },
+    {
+      "name": "Lien local : DEMARREZ_ICI.html → docs/HISTORIQUE_DU_PROJET.md",
+      "status": "passed"
+    },
+    {
+      "name": "Lien local : DEMARREZ_ICI.html → docs/EXTRACTION_ET_DONNEES.md",
+      "status": "passed"
+    },
+    {
+      "name": "Lien local : DEMARREZ_ICI.html → identite_graphique/Identite_InterComm.html",
+      "status": "passed"
+    },
+    {
+      "name": "Lien local : site/dist/index.html → favicon.svg",
+      "status": "passed"
+    },
+    {
+      "name": "Lien local : site/dist/index.html → assets/brand/tokens.css",
+      "status": "passed"
+    },
+    {
+      "name": "Lien local : site/dist/index.html → style.css",
+      "status": "passed"
+    },
+    {
+      "name": "Lien local : site/dist/index.html → assets/brand/brand.css",
+      "status": "passed"
+    },
+    {
+      "name": "Lien local : site/dist/index.html → assets/brand/intercomm-logo.svg",
+      "status": "passed"
+    },
+    {
+      "name": "Lien local : site/dist/index.html → data.js",
+      "status": "passed"
+    },
+    {
+      "name": "Lien local : site/dist/index.html → model.js",
+      "status": "passed"
+    },
+    {
+      "name": "Lien local : site/dist/index.html → app.js",
+      "status": "passed"
+    },
+    {
+      "name": "Lien local : identite_graphique/Identite_InterComm.html → svg/intercomm-logo.svg",
+      "status": "passed"
+    },
+    {
+      "name": "Lien local : identite_graphique/Identite_InterComm.html → svg/intercomm-logo.svg",
+      "status": "passed"
+    },
+    {
+      "name": "Lien local : identite_graphique/Identite_InterComm.html → svg/intercomm-logo.svg",
+      "status": "passed"
+    },
+    {
+      "name": "Lien local : identite_graphique/Identite_InterComm.html → png/intercomm-logo.png",
+      "status": "passed"
+    },
+    {
+      "name": "Lien local : identite_graphique/Identite_InterComm.html → svg/intercomm-logo-blanc.svg",
+      "status": "passed"
+    },
+    {
+      "name": "Lien local : identite_graphique/Identite_InterComm.html → svg/intercomm-logo-blanc.svg",
+      "status": "passed"
+    },
+    {
+      "name": "Lien local : identite_graphique/Identite_InterComm.html → svg/intercomm-logo-monochrome.svg",
+      "status": "passed"
+    },
+    {
+      "name": "Lien local : identite_graphique/Identite_InterComm.html → svg/intercomm-logo-monochrome.svg",
+      "status": "passed"
+    },
+    {
+      "name": "Lien local : identite_graphique/Identite_InterComm.html → svg/intercomm-symbole.svg",
+      "status": "passed"
+    },
+    {
+      "name": "Lien local : identite_graphique/Identite_InterComm.html → svg/intercomm-icone-app.svg",
+      "status": "passed"
+    },
+    {
+      "name": "Lien local : identite_graphique/Identite_InterComm.html → svg/intercomm-symbole.svg",
+      "status": "passed"
+    },
+    {
+      "name": "Lien local : identite_graphique/Identite_InterComm.html → svg/intercomm-icone-app.svg",
+      "status": "passed"
+    },
+    {
+      "name": "Lien local : identite_graphique/Identite_InterComm.html → integration/tokens.css",
+      "status": "passed"
+    },
+    {
+      "name": "Lien local : identite_graphique/Identite_InterComm.html → integration/identite.json",
+      "status": "passed"
+    },
+    {
+      "name": "Lien local : identite_graphique/Identite_InterComm.html → svg/intercomm-motif.svg",
+      "status": "passed"
+    },
+    {
+      "name": "Lien local : identite_graphique/Identite_InterComm.html → InterComm_Planche_identite.png",
+      "status": "passed"
+    },
+    {
+      "name": "Lien de rapport retiré de l’interface",
+      "status": "passed"
+    },
+    {
+      "name": "JSON séparé et données intégrées identiques",
+      "status": "passed"
+    },
+    {
+      "name": "Syntaxe de tous les scripts Python",
+      "status": "passed"
+    },
+    {
+      "name": "Syntaxe JavaScript de l’interface et du modèle",
+      "status": "passed"
+    },
+    {
+      "name": "12 contrôles de modèle réussis",
+      "status": "passed"
+    },
+    {
+      "name": "Service HTTP et fichiers de la plateforme accessibles",
+      "status": "passed"
+    },
+    {
+      "name": "Original source conforme au manifeste : catalogue_education.json",
+      "status": "passed"
+    },
+    {
+      "name": "Original source conforme au manifeste : catalogue_sante_main.json",
+      "status": "passed"
+    },
+    {
+      "name": "Original source conforme au manifeste : donnees-sur-l-offre-de-soins-privees_0.xls",
+      "status": "passed"
+    },
+    {
+      "name": "Original source conforme au manifeste : education_liste-des-etablissements-scolaires-publics_0.csv",
+      "status": "passed"
+    },
+    {
+      "name": "Original source conforme au manifeste : hcp_douars.html",
+      "status": "passed"
+    },
+    {
+      "name": "Original source conforme au manifeste : hcp_douars.xlsx",
+      "status": "passed"
+    },
+    {
+      "name": "Original source conforme au manifeste : hcp_indicateurs.html",
+      "status": "passed"
+    },
+    {
+      "name": "Original source conforme au manifeste : hcp_indicateurs.xlsx",
+      "status": "passed"
+    },
+    {
+      "name": "Original source conforme au manifeste : infrastructures-privees-2020_0.xlsx",
+      "status": "passed"
+    },
+    {
+      "name": "Original source conforme au manifeste : infrastructures-privees-2020_1.xlsx",
+      "status": "passed"
+    },
+    {
+      "name": "Original source conforme au manifeste : infrastructures-privees-2020_2.xlsx",
+      "status": "passed"
+    },
+    {
+      "name": "Original source conforme au manifeste : la-liste-des-hopitaux_0.xlsx",
+      "status": "passed"
+    },
+    {
+      "name": "Original source conforme au manifeste : la-liste-des-hopitaux_1.xls",
+      "status": "passed"
+    },
+    {
+      "name": "Original source conforme au manifeste : la-liste-des-hopitaux_2.xlsx",
+      "status": "passed"
+    },
+    {
+      "name": "Original source conforme au manifeste : les-listes-des-agences-cnss_0.xls",
+      "status": "passed"
+    },
+    {
+      "name": "Original source conforme au manifeste : liste-des-centres-de-sante-2011_0.xls",
+      "status": "passed"
+    },
+    {
+      "name": "Original source conforme au manifeste : liste-nominative-des-etablissements-hospitaliers-par-categorie-2020_0.xlsx",
+      "status": "passed"
+    },
+    {
+      "name": "Original source conforme au manifeste : offre-de-soins-privees_0.xls",
+      "status": "passed"
+    },
+    {
+      "name": "Original source conforme au manifeste : repartition-des-etablissements-de-soins-de-sante-primaire-par-categorie-2020_0.xlsx",
+      "status": "passed"
+    },
+    {
+      "name": "Original source conforme au manifeste : repartition-des-etablissements-de-soins-de-sante-primaire-par-categorie-2020_1.xlsx",
+      "status": "passed"
+    },
+    {
+      "name": "Original source conforme au manifeste : repartition-des-etablissements-de-soins-de-sante-primaire-par-categorie-2020_2.xlsx",
+      "status": "passed"
+    }
+  ],
+  "source_files_verified": 21,
+  "model_checks": 12,
+  "full_python_rebuild": {
+    "status": "not_reexecuted_in_this_delivery",
+    "reason": "Le contrôle analytique a rencontré des dépendances locales non lisibles et Shapely absent de l’environnement disponible. Installer code/requirements.txt dans un environnement propre puis suivre docs/REPRODUCTION.md. Aucun recalcul complet du graphe n’est revendiqué pour cette livraison."
+  }
+}

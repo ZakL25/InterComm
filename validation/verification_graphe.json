@@ -1,0 +1,22 @@
+{
+  "checks": 4,
+  "sampled_origins": 6,
+  "results": [
+    {
+      "name": "Directed road graph has finite strictly positive edge times",
+      "status": "passed"
+    },
+    {
+      "name": "One-way toy road reaches destination forward only and reverse search returns origin-to-destination",
+      "status": "passed"
+    },
+    {
+      "name": "Graph coordinates and source node indexes agree",
+      "status": "passed"
+    },
+    {
+      "name": "Independent forward routing reproduces stored hospital travel times for sampled origins",
+      "status": "passed"
+    }
+  ]
+}

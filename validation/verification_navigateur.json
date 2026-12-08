@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-08",
+  "contexte": "Navigateur local, http://127.0.0.1:8765",
+  "checks": [
+    {
+      "name": "Filtres service et province : collège à Chefchaouen",
+      "status": "passed"
+    },
+    {
+      "name": "Recherche et fiche communale : Bab Taza",
+      "status": "passed"
+    },
+    {
+      "name": "Scénario de référence : 236331 habitants de douars au-delà de 60 minutes",
+      "status": "passed"
+    },
+    {
+      "name": "Retrait Chefchaouen : 279304 habitants de douars au-delà de 60 minutes",
+      "status": "passed"
+    },
+    {
+      "name": "Retour à l’accueil par le nom InterComm",
+      "status": "passed"
+    },
+    {
+      "name": "Export CSV : téléchargement obtenu",
+      "status": "passed"
+    },
+    {
+      "name": "Lien du rapport PDF visible",
+      "status": "passed"
+    },
+    {
+      "name": "Aucune erreur JavaScript remontée pendant les essais",
+      "status": "passed"
+    }
+  ],
+  "limite": "Essais fonctionnels ciblés. Pas de certification multi-navigateur ni d’audit de sécurité indépendant."
+}
