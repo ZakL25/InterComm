@@ -31,7 +31,7 @@ Le fichier `DEMARREZ_ICI.html` permet aussi d’ouvrir directement l’interface
 | `data/audit/` | Appariements, candidats exclus et éléments de qualité |
 | `site/dist/` | Code de l’interface et données intégrées dans `data.js` |
 | `code/historique_ui/` | Archives des transformations ponctuelles de l’interface, désactivées par défaut |
-| `code/branding/` et `identite_graphique/` | Générateurs, logos, icônes et identité visuelle |
+| `code/branding/` | Générateurs, logos, icônes et identité visuelle |
 | `validation/` | Contrôles techniques et empreintes du contenu livré |
 
 Commencer par [l’historique du projet](docs/HISTORIQUE_DU_PROJET.md), puis [l’extraction des données](docs/EXTRACTION_ET_DONNEES.md) et [la reproduction des traitements](docs/REPRODUCTION.md). L’historique est reconstitué à partir des scripts et artefacts conservés ; il ne représente pas un ancien historique de commits Git.
