@@ -1,0 +1,108 @@
+﻿INTERCOMM — AUDIT DES DONNEES PUBLIQUES
+Date de collecte : 22 novembre 2026
+
+CONCLUSION
+Les sources récupérées permettent un diagnostic démographique et un premier état de l'offre sanitaire par commune. Le fichier des douars permet également un diagnostic d'accès rural à partir de distances publiées par le HCP.
+Le calcul des dépendances entre communes n'est pas encore réalisé : il reste à localiser et rapprocher de manière fiable les populations et les établissements, puis à valider le réseau de déplacement et les limites communales.
+
+1. DONNEES HCP RECUPEREES ET EXAMINEES
+
+A. hcp_douars.xlsx
+Source : https://www.hcp.ma/region-tanger/attachment/2814273/
+Page : https://www.hcp.ma/region-tanger/Population-et-menages-par-douars-selon-les-resultats-du-RGPH-de-2024_a744.html
+Deux feuilles de données et une feuille de définitions. Les deux feuilles de données contiennent chacune 3 017 douars distincts, avec exactement le même ensemble de codes.
+Population : 1 382 463 habitants. Ménages : 320 093. Couverture : 8 provinces/préfectures, 129 couples province-commune rurale en arabe.
+Champs : code du douar, région, province, cercle, commune rurale, fraction, nom et type du douar, ménages, population. La première feuille contient notamment les proportions par sexe et grands groupes d'âge. La seconde contient les types de logement et les distances moyennes des logements vers route goudronnée, route carrossable, école primaire, collège, lycée, centre de santé/hôpital.
+Pour chacun des six indicateurs de distance : 2 430 valeurs numériques et 587 valeurs X. Ces 2 430 douars représentent 1,334,886 habitants, soit 96.6% de la population du fichier (calcul de couverture, sans imputation).
+Le fichier explique que X correspond à une donnée supprimée pour protéger les données personnelles dans les douars de moins de 30 ménages ou pour faible taux de déclaration. X ne doit pas être converti en zéro ni reconstitué.
+Pas de latitude/longitude. Les distances publiées ne donnent ni l'identité ni la commune de destination du service. Elles ne sont pas des temps de trajet et ne doivent pas être transformées en temps sans méthode distincte.
+Les noms territoriaux sont majoritairement en arabe. Les codes source ont 12 ou 13 chiffres. Ils sont conservés tels quels en texte : aucune déduction automatique du code communal à partir d'un préfixe.
+Extraits : hcp_douars_feuille_1.csv et hcp_douars_feuille_2.csv. Les en-têtes français des extraits explicitent les unités ; valeurs sources et X conservés.
+
+B. hcp_indicateurs.xlsx
+Source : https://www.hcp.ma/region-tanger/attachment/2680158/
+9 feuilles : Population, Population_Urbaine, Population_Rurale, Ménages, Ménages_Urbains, Ménages_Ruraux, Définitions_des_Concepts, Signes_Conventionnels, Avis_aux_Utilisateurs.
+La feuille Population comporte 191 colonnes. L'extrait conserve 203 lignes territoriales numériques, dont 146 communes et 4 arrondissements.
+Contrôle : la somme des populations légales des 146 communes vaut 4 030 222, égale au total régional. La somme des populations municipales communales vaut 4 008 655, également égale au total régional correspondant.
+Ne pas additionner simultanément régions, provinces, communes et arrondissements. Population légale et municipale ne sont pas interchangeables.
+La population rurale municipale régionale de cette source est 1 382 467, contre 1 382 463 dans le fichier des douars ; les ménages ruraux sont 320 094 contre 320 093. Les périmètres/populations de référence doivent être rapprochés avant toute réconciliation, sans corriger les sources arbitrairement.
+Extrait : hcp_population_territoires.csv. Les en-têtes multiniveaux de l'Excel demandent une lecture du fichier source avant exploitation des colonnes autres que les quatre premières, explicitement identifiées.
+
+2. OFFRE SANITAIRE OFFICIELLE
+
+Catalogue récupéré par l'API publique CKAN : https://data.gov.ma/data/api/3/action/package_search?q=organization:ministere-de-la-sante&rows=50
+L'accès direct par API a fonctionné alors que certaines pages web échouaient dans l'outil de navigation. Les fichiers originaux, URL finales et empreintes SHA-256 sont conservés dans manifest.json.
+
+A. ESSP 2025 — liste nominative, et non simple tableau d'effectifs
+Fichier source local : repartition-des-etablissements-de-soins-de-sante-primaire-par-categorie-2020_0.xlsx
+Le nom ancien du jeu de données contient 2020 mais le titre et la feuille du fichier téléchargé indiquent 2025. Retenir la date interne du fichier et documenter cette discordance.
+Colonnes utiles : Région, Province/Délégation, Commune, Nom Etablissement, Catégorie. Colonnes annexes d'abréviations retirées des extraits.
+299 lignes TTA ; aucune ligne entièrement dupliquée. Les catégories sont : 74 CSU-1, 13 CSU-2, 64 CSR-1, 68 CSR-2, 63 DR, 7 CRSR, 6 CDTMR, 4 LSP.
+Pour un premier modèle limité aux centres de santé urbains/ruraux : 219 lignes CSU/CSR. Les dispensaires ruraux peuvent être étudiés séparément. Laboratoires et centres spécialisés ne doivent pas être assimilés automatiquement à un centre généraliste.
+Pas de coordonnées, code géographique communal explicite, capacité, horaires, personnel ou fréquentation dans ces cinq colonnes.
+Extrait : essp_2025_tta.csv.
+
+B. Hôpitaux 2025
+Fichier source local : la-liste-des-hopitaux_0.xlsx ; feuille Hopitaux_2025.
+24 lignes TTA ; nom, commune, province et catégorie. Pas de coordonnées ou capacités dans le fichier.
+Ces catégories hospitalières doivent être traitées séparément de l'offre de premier recours.
+Extrait : hopitaux_2025_tta.csv.
+
+C. Test du rapprochement ESSP-HCP
+287 lignes sur 299 obtiennent un candidat par égalité du nom normalisé dans la même province. Normalisation des accents, espaces, préfixes et mentions entre parenthèses uniquement ; aucun appariement flou validé automatiquement.
+12 lignes restent à résoudre : Bni Abdallah (Al Hoceima), Moqrisset et Ounnana (Ouezzane), Al Madina (Arrond.) (Tanger Assilah).
+23 lignes rapprochées concernent un arrondissement et nécessitent un rattachement explicite à la commune de Tanger pour un modèle communal.
+Les 149 couples province-libellé communal du fichier sanitaire ne représentent donc pas nécessairement 149 communes distinctes.
+Fichier de travail : essp_2025_rapprochement_hcp_provisoire.csv. Tous les rapprochements restent à valider ; ils ne fournissent pas de coordonnées.
+
+3. EDUCATION
+
+Une ressource du catalogue intitulée Liste des établissements scolaires publics, présentée comme CSV, est réellement un ancien Excel binaire XLS. Elle a été ouverte avec un lecteur XLS, sans lancer de macro ni modifier l'original.
+Fichier original : education_liste-des-etablissements-scolaires-publics_0.csv.
+9 859 lignes nationales ; 986 lignes candidates pour les huit provinces/préfectures de TTA après prise en compte explicite des variantes Al Houceima et M'diq Fnidaq.
+Champs : nom, adresse, ville, fax, nature, cycle d'enseignement, région, province, commune. Pas de coordonnées ni capacité.
+Parmi les candidats TTA : 763 lignes du primaire, 154 du collégial, 69 du qualifiant. Il s'agit de lignes de l'inventaire, pas d'un effectif actuel validé.
+Le fichier utilise les anciennes régions Tanger-Tetouan et Taza-Al Hoceima-Taounate. La date d'observation n'est pas établie à partir du contenu : impropre à un état actuel de l'offre sans actualisation.
+Les trois autres liens XLS de l'autre fiche scolaire pointent vers un hôte non résolu lors des tentatives. L'échec est enregistré ; ces fichiers n'ont pas été examinés.
+Extrait : ecoles_inventaire_ancien_tta_candidates.csv. Usage : pistes de rapprochement et adresses uniquement, sous contrôle. Priorité à un inventaire récent fourni par le comité ou l'AREF.
+
+4. CARTOGRAPHIE OPENSTREETMAP
+Extrait national téléchargé depuis https://download.geofabrik.de/africa/morocco-latest.osm.pbf ; source : contributeurs OpenStreetMap, licence ODbL. Le fichier source national est conservé séparément, hors archive légère.
+Extraction examinée dans le rectangle longitude -6,4 à -3,4 et latitude 34,4 à 36,0 : 7,185 objets de services ou lieux et 111,776 voies avec attribut highway.
+Attention : ce rectangle englobe des territoires extérieurs à TTA. Ces nombres ne sont pas des totaux régionaux. Les objets doivent être filtrés après validation des limites administratives.
+Les objets OSM de santé et d'éducation peuvent représenter un bâtiment, un site ou un point. Un même établissement peut apparaître plusieurs fois. Aucune déduplication ni correspondance avec l'inventaire officiel n'est validée.
+Les coordonnées des objets de type way sont la moyenne des sommets disponibles, pas une entrée validée du bâtiment. Les lieux habités OSM ne sont pas encore appariés aux codes des douars HCP.
+Routes : géométries et attributs conservés, mais pas encore de graphe de routage ni de temps de trajet. 339 voies traversent la limite du rectangle et sont signalées bbox_partial ; leurs sommets disponibles sont conservés, y compris hors rectangle. Il faudra vérifier une marge suffisante autour du pilote avant routage. La sélection retient les voies avec au moins un sommet dans le rectangle, pas toutes les intersections géométriques possibles.
+Le fichier contient aussi chemins, escaliers et autres catégories non nécessairement accessibles à une voiture. Respecter accès, sens uniques, restrictions et mode de déplacement. Les géométries ne suffisent pas à garantir des jonctions routières (ponts/tunnels).
+Les métadonnées de relations administratives OSM ont été récupérées, mais les polygones communaux n'ont pas été reconstruits ni contrôlés. Les limites communales restent à obtenir/valider.
+Extraits : osm_routes_bbox.geojson et osm_services_lieux_bbox.csv/.json.
+Les requêtes initiales à Overpass ont échoué (HTTP 406). Le téléchargement national Geofabrik et son examen local ont permis de poursuivre.
+
+5. CE QUI EST UTILISABLE MAINTENANT
+
+- Population communale officielle et profils territoriaux, en distinguant les niveaux.
+- Offre sanitaire 2025 par catégorie et par nom de commune, avec validation des correspondances.
+- Diagnostic de l'accès rural à l'école et à la santé grâce aux six distances déjà publiées par le HCP, sans prétendre identifier les établissements de destination.
+- Préparation d'un appariement géographique avec les objets OSM. Les cas ambigus doivent rester non résolus.
+
+6. CE QUI MANQUE POUR LES DEPENDANCES INTERCOMMUNALES
+
+Priorité 1 : coordonnées des douars avec code HCP, coordonnées des établissements sanitaires avec identifiant, limites communales à jour avec codes HCP.
+Priorité 2 : validation de l'offre actuelle, catégorie et fonctionnement des structures ; inventaire scolaire récent et géolocalisé ; table de correspondance des noms/codes et rattachement des arrondissements.
+Priorité 3 : capacités, personnel, prestations, horaires et éventuelles données agrégées de fréquentation par commune d'origine. Sans ces dernières, les flux restent modélisés et ne prouvent ni fréquentation effective ni saturation.
+Les temps de trajet restent à calculer et à tester avec des vitesses et un mode documentés. Ils ne sont pas fournis par les fichiers récupérés.
+
+7. RECOMMANDATION POUR INTERCOMM
+
+Commencer par la santé, dont l'inventaire 2025 est disponible, et tester un petit groupe de communes en fonction du taux de localisation validée des établissements et des douars.
+En parallèle, produire le diagnostic rural observé par le HCP. Le conserver séparé des bassins et flux que nous modéliserons ensuite.
+Ne choisir définitivement le territoire pilote qu'après contrôle des correspondances géographiques. Prévoir une marge autour du pilote pour conserver les services des communes voisines.
+La version éducation reste pertinente mais nécessite un inventaire plus récent. L'ancien fichier scolaire n'est pas suffisant pour affirmer l'offre actuelle.
+
+8. CONTENU ET REPRODUCTIBILITE
+
+sources/ : fichiers originaux non modifiés. Un fichier dont le nom se termine par .csv peut réellement être un XLS ; voir section 3. Un autre fichier annoncé XLS contient en réalité un XLSX. Inspecter le format réel avant lecture.
+extraits/ : CSV UTF-8 avec marqueur BOM pour faciliter l'ouverture dans Excel. Les codes sont des identifiants source, pas des quantités. Les X sont conservés. Les extractions n'inventent aucune coordonnée et n'imputent aucune capacité.
+manifest.json : URL, taille et empreinte SHA-256 des téléchargements, avec erreurs enregistrées. Les catalogues CKAN donnent les métadonnées et licences des ressources.
+bilan_verifie.json et bilan_rapprochement.json : contrôles détaillés. bilan_osm.json : périmètre et contrôles cartographiques.
+L'archive légère inclut les sources principales et les extraits, mais exclut l'extrait national OSM volumineux, les dépendances et les fichiers de travail.

@@ -1,0 +1,50 @@
+[
+  {
+    "id": "3310905204001",
+    "name_ar": "الصخرة 1",
+    "name": "Ès Sakhra",
+    "commune_code": "13310905",
+    "commune": "Bni Garfett",
+    "province": "Province de Larache",
+    "population": 1005,
+    "households": 219,
+    "lat": 35.2444584,
+    "lon": -5.80489,
+    "osm_id": 13485002656,
+    "osm_type": "node",
+    "match_method": "Exact normalized Arabic place name inside HCP-code commune; commune code empirically reconstructed and checked",
+    "quality": "cross_source_consistent_not_field_verified",
+    "hcp_distances": {
+      "distance_route_goudronnee_km": 1.1834862385321099,
+      "distance_route_carrossable_km": 1.215596330275229,
+      "distance_ecole_primaire_km": 1.6651376146788988,
+      "distance_college_km": 4.58256880733945,
+      "distance_lycee_km": 12.128440366972475,
+      "distance_centre_sante_hopital_km": 4.59174311926606
+    }
+  },
+  {
+    "id": "3310905207001",
+    "name_ar": "الصخرة 2",
+    "name": "Ès Sakhra",
+    "commune_code": "13310905",
+    "commune": "Bni Garfett",
+    "province": "Province de Larache",
+    "population": 753,
+    "households": 159,
+    "lat": 35.2444584,
+    "lon": -5.80489,
+    "osm_id": 13485002656,
+    "osm_type": "node",
+    "match_method": "Exact normalized Arabic place name inside HCP-code commune; commune code empirically reconstructed and checked",
+    "quality": "cross_source_consistent_not_field_verified",
+    "hcp_distances": {
+      "distance_route_goudronnee_km": 0.5534591194968553,
+      "distance_route_carrossable_km": 0.6729559748427676,
+      "distance_ecole_primaire_km": 0.9308176100628935,
+      "distance_college_km": 4.1509433962264115,
+      "distance_lycee_km": 4.1509433962264115,
+      "distance_centre_sante_hopital_km": 4.1509433962264115
+    }
+  }
+]

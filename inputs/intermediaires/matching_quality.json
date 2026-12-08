@@ -1,0 +1,229 @@
+{
+  "demand_rows": 1316,
+  "demand_population": 671799,
+  "source_population": 1382463,
+  "source_douars": 3017,
+  "unmatched_communes": {},
+  "facilities_matched": 19,
+  "facility_kinds": {
+    "primary": 9,
+    "hospital": 10
+  },
+  "facility_names": [
+    [
+      "Imzouren    ",
+      "Imzouren",
+      "CSU-2"
+    ],
+    [
+      "Ait youssef ou Ali(S.Bouafif)",
+      "Ait Youssef Ou Ali",
+      "CSR-1"
+    ],
+    [
+      "Bab El Ain  ",
+      "Chefchaouen",
+      "CSU-1"
+    ],
+    [
+      "9 Juillet",
+      "Ouezzane",
+      "CSU-1"
+    ],
+    [
+      "Bni Ouriaghel",
+      "Tanger",
+      "CSU-1"
+    ],
+    [
+      "Dradeb",
+      "Tanger",
+      "CSU-2"
+    ],
+    [
+      "Touilaa",
+      "Tétouan",
+      "CSU-1"
+    ],
+    [
+      "Ben Karrich",
+      "Dar Bni Karrich",
+      "CSR-2"
+    ],
+    [
+      "Belyounech",
+      "Belyounech",
+      "CSR-1"
+    ],
+    [
+      "Imzouren",
+      "Imzouren",
+      "HPr"
+    ],
+    [
+      "Mohamed V",
+      "Al Hoceima",
+      "HP"
+    ],
+    [
+      "C. d'oncologie d'Al Hoceima",
+      "Al Hoceima",
+      "CRO"
+    ],
+    [
+      "Mohammed VI",
+      "Ait Youssef Ou Ali",
+      "HP"
+    ],
+    [
+      "Mohamed V",
+      "Chefchaouen",
+      "HP"
+    ],
+    [
+      "Ksar El Kebir",
+      "Ksar El Kebir",
+      "HPr"
+    ],
+    [
+      "Lalla Meriem",
+      "Larache",
+      "HP"
+    ],
+    [
+      "Mohamed V",
+      "Tanger",
+      "HR"
+    ],
+    [
+      "Al Kortobi",
+      "Tanger",
+      "HR"
+    ],
+    [
+      "Ben Karrich",
+      "Dar Bni Karrich",
+      "HP"
+    ]
+  ],
+  "demand_by_commune": {
+    "Bni Boufrah": 9,
+    "Bni Gmil": 18,
+    "Bni Gmil Maksouline": 20,
+    "Senada": 17,
+    "Bni Ahmed Imoukzan": 8,
+    "Bni Ammart": 12,
+    "Bni Bchir": 17,
+    "Bni Bounsar": 10,
+    "Sidi Boutmim": 13,
+    "Sidi Bouzineb": 11,
+    "Zarkt": 14,
+    "Abdelghaya Souahel": 14,
+    "Bni Bouchibet": 7,
+    "Issaguen": 6,
+    "Ketama": 15,
+    "Moulay Ahmed Cherif": 6,
+    "Taghzout": 3,
+    "Tamsaout": 14,
+    "Ait Kamra": 8,
+    "Bni Abdellah": 8,
+    "Bni Hadifa": 6,
+    "Izemmouren": 1,
+    "Rouadi": 14,
+    "Zaouiat Sidi Abdelkader": 10,
+    "Ait Youssef Ou Ali": 3,
+    "Arbaa Taourirt": 7,
+    "Chakrane": 8,
+    "Imrabten": 7,
+    "Louta": 5,
+    "Nekkour": 2,
+    "Tifarouine": 5,
+    "Bab Berred": 16,
+    "Iounane": 16,
+    "Tamorot": 19,
+    "Bab Taza": 11,
+    "Bni Darkoul": 15,
+    "Bni Faghloum": 8,
+    "Bni Salah": 8,
+    "Derdara": 9,
+    "Fifi": 12,
+    "Laghdir": 12,
+    "Tanaqoub": 16,
+    "Bni Ahmed Cherqia": 6,
+    "Bni Ahmed Gharbia": 12,
+    "Mansoura": 10,
+    "Oued Malha": 17,
+    "Bni Bouzra": 24,
+    "Steha": 23,
+    "Talambote": 8,
+    "Tassift": 11,
+    "Tizgane": 18,
+    "Amtar": 13,
+    "Bni Rzine": 10,
+    "Bni Smih": 26,
+    "M'tioua": 24,
+    "Ouaouzgane": 12,
+    "Bni Mansour": 20,
+    "Bni Selmane": 35,
+    "Anjra": 20,
+    "Jouamaa": 15,
+    "Ksar El Majaz": 9,
+    "Taghramt": 13,
+    "Al Bahraoyine": 7,
+    "Ksar Sghir": 10,
+    "Malloussa": 9,
+    "Boujedyane": 17,
+    "Ksar Bjir": 11,
+    "Laouamra": 12,
+    "Souk L'qolla": 33,
+    "Tatoft": 13,
+    "Zouada": 16,
+    "Ayacha": 26,
+    "Bni Arouss": 17,
+    "Bni Garfett": 15,
+    "Tazroute": 15,
+    "Zaaroura": 12,
+    "Oulad Ouchih": 4,
+    "Rissana Chamalia": 15,
+    "Rissana Janoubia": 13,
+    "Sahel": 12,
+    "Souaken": 3,
+    "Souk Tolba": 11,
+    "Asjen": 5,
+    "Brikcha": 1,
+    "Moqrissat": 1,
+    "Sidi Ahmed Cherif": 1,
+    "Zghira": 1,
+    "Aquouass Briech": 2,
+    "Sahel Chamali": 10,
+    "Sidi Lyamani": 7,
+    "Had Al Gharbia": 16,
+    "Al Manzla": 14,
+    "Sebt Azzinate": 11,
+    "Dar Chaoui": 7,
+    "Laaouama": 3,
+    "Hjar Ennhal": 7,
+    "Ain Lahsan": 9,
+    "Al Kharroub": 5,
+    "Bghaghza": 14,
+    "Bni Harchen": 29,
+    "Jbel Lahbib": 8,
+    "Bni Idder": 12,
+    "Mallalienne": 7,
+    "Saddina": 6,
+    "Souk Kdim": 16,
+    "Sahtryine": 13,
+    "Al Hamra": 7,
+    "Al Oued": 10,
+    "Azla": 4,
+    "Bni Leit": 4,
+    "Bni Said": 9,
+    "Dar Bni Karrich": 1,
+    "Oulad Ali Mansour": 4,
+    "Zaitoune": 9,
+    "Zaouiat Sidi Kacem": 17,
+    "Zinat": 3,
+    "Allyene": 5,
+    "Belyounech": 1
+  }
+}

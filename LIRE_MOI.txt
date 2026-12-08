@@ -1,0 +1,8 @@
+INTERCOMM — PROJET COMPLET SANS PDF
+
+Lire README.md puis docs/HISTORIQUE_DU_PROJET.md.
+Lancement : python code/serve.py
+Adresse : http://127.0.0.1:8765
+
+Les données séparées sont dans data/, les sources et extraits dans inputs/, les scripts dans code/.
+La plateforme et ses données intégrées sont dans site/dist/.

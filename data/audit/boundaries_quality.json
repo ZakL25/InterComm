@@ -1,0 +1,9 @@
+{
+  "communes_expected": 146,
+  "communes_built": 146,
+  "missing_codes": [],
+  "duplicate_codes": 0,
+  "invalid_original": 0,
+  "region_built": true,
+  "population_legal_built": 4030222
+}

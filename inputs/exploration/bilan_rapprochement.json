@@ -1,0 +1,25 @@
+{
+  "rule": "Same normalized name within same normalized province. Accent/spacing/prefix/parenthesis normalization only. No fuzzy match, no manual correction, candidates require validation.",
+  "rows": 299,
+  "matched_candidates": 287,
+  "unresolved": 12,
+  "unresolved_units": [
+    [
+      "Al Hoceima",
+      "Bni Abdallah"
+    ],
+    [
+      "Ouezzane",
+      "Moqrisset"
+    ],
+    [
+      "Ouezzane",
+      "Ounnana"
+    ],
+    [
+      "Tanger Assilah",
+      "Al Madina (Arrond.)"
+    ]
+  ],
+  "arrondissement_rows": 23
+}

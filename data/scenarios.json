@@ -1,0 +1,5284 @@
+[
+  {
+    "name": "reference",
+    "closed": "",
+    "speed": 1,
+    "served": 570354,
+    "mean": 61.474035492679135,
+    "above": 236331,
+    "cross": 563739,
+    "flows": [
+      {
+        "origin": "Hjar Ennhal",
+        "origin_code": "15110519",
+        "destination": "Tanger",
+        "destination_code": "1511010",
+        "population": 24228,
+        "weighted_minutes": 629014.8079406127,
+        "minutes": 25.962308401048897
+      },
+      {
+        "origin": "Laouamra",
+        "origin_code": "13310705",
+        "destination": "Larache",
+        "destination_code": "13310103",
+        "population": 23132,
+        "weighted_minutes": 589903.211722138,
+        "minutes": 25.50160866860358
+      },
+      {
+        "origin": "Bab Taza",
+        "origin_code": "11510501",
+        "destination": "Chefchaouen",
+        "destination_code": "11510101",
+        "population": 15225,
+        "weighted_minutes": 538127.7199042671,
+        "minutes": 35.345006233449396
+      },
+      {
+        "origin": "Al Bahraoyine",
+        "origin_code": "12270501",
+        "destination": "Tanger",
+        "destination_code": "1511010",
+        "population": 14785,
+        "weighted_minutes": 241740.7427697934,
+        "minutes": 16.350405327683017
+      },
+      {
+        "origin": "Zouada",
+        "origin_code": "13310717",
+        "destination": "Ksar El Kebir",
+        "destination_code": "13310101",
+        "population": 13664,
+        "weighted_minutes": 277104.31752496894,
+        "minutes": 20.279882722846086
+      },
+      {
+        "origin": "Tamorot",
+        "origin_code": "11510323",
+        "destination": "Chefchaouen",
+        "destination_code": "11510101",
+        "population": 13378,
+        "weighted_minutes": 1629826.4459026984,
+        "minutes": 121.82885677251446
+      },
+      {
+        "origin": "Abdelghaya Souahel",
+        "origin_code": "10510901",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 11654,
+        "weighted_minutes": 1798499.497374908,
+        "minutes": 154.32465225458282
+      },
+      {
+        "origin": "Ksar Sghir",
+        "origin_code": "12270505",
+        "destination": "Tanger",
+        "destination_code": "1511010",
+        "population": 10657,
+        "weighted_minutes": 394374.4038312833,
+        "minutes": 37.00613717099402
+      },
+      {
+        "origin": "Bni Selmane",
+        "origin_code": "11511105",
+        "destination": "Chefchaouen",
+        "destination_code": "11510101",
+        "population": 10586,
+        "weighted_minutes": 848046.8853135988,
+        "minutes": 80.11022910576222
+      },
+      {
+        "origin": "Ketama",
+        "origin_code": "10510915",
+        "destination": "Chefchaouen",
+        "destination_code": "11510101",
+        "population": 10002,
+        "weighted_minutes": 1294439.3303102958,
+        "minutes": 129.41804942114535
+      },
+      {
+        "origin": "Iounane",
+        "origin_code": "11510313",
+        "destination": "Chefchaouen",
+        "destination_code": "11510101",
+        "population": 9936,
+        "weighted_minutes": 1000242.2839492435,
+        "minutes": 100.66850683869198
+      },
+      {
+        "origin": "Bab Berred",
+        "origin_code": "11510303",
+        "destination": "Chefchaouen",
+        "destination_code": "11510101",
+        "population": 9913,
+        "weighted_minutes": 729707.4203775309,
+        "minutes": 73.6111591221155
+      },
+      {
+        "origin": "Bni Mansour",
+        "origin_code": "11511103",
+        "destination": "Chefchaouen",
+        "destination_code": "11510101",
+        "population": 9359,
+        "weighted_minutes": 1061685.2196546108,
+        "minutes": 113.44002774384131
+      },
+      {
+        "origin": "Malloussa",
+        "origin_code": "12270509",
+        "destination": "Tanger",
+        "destination_code": "1511010",
+        "population": 8599,
+        "weighted_minutes": 258684.11772589895,
+        "minutes": 30.083046601453535
+      },
+      {
+        "origin": "Bni Bouzra",
+        "origin_code": "11510701",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 8360,
+        "weighted_minutes": 939002.1255461983,
+        "minutes": 112.32082841461703
+      },
+      {
+        "origin": "Anjra",
+        "origin_code": "12270305",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 8197,
+        "weighted_minutes": 351199.11509581865,
+        "minutes": 42.84483531728909
+      },
+      {
+        "origin": "Jouamaa",
+        "origin_code": "12270311",
+        "destination": "Tanger",
+        "destination_code": "1511010",
+        "population": 7833,
+        "weighted_minutes": 236820.6405124739,
+        "minutes": 30.233708733878963
+      },
+      {
+        "origin": "Al Hamra",
+        "origin_code": "15710501",
+        "destination": "Chefchaouen",
+        "destination_code": "11510101",
+        "population": 7638,
+        "weighted_minutes": 243110.50952806967,
+        "minutes": 31.82907954020289
+      },
+      {
+        "origin": "Rissana Chamalia",
+        "origin_code": "13311107",
+        "destination": "Larache",
+        "destination_code": "13310103",
+        "population": 7582,
+        "weighted_minutes": 286120.0211639915,
+        "minutes": 37.736747713530924
+      },
+      {
+        "origin": "Tamsaout",
+        "origin_code": "10510925",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 7538,
+        "weighted_minutes": 1183778.9835810554,
+        "minutes": 157.0415207722281
+      },
+      {
+        "origin": "Bni Darkoul",
+        "origin_code": "11510503",
+        "destination": "Chefchaouen",
+        "destination_code": "11510101",
+        "population": 7515,
+        "weighted_minutes": 336110.69643290294,
+        "minutes": 44.725308906573915
+      },
+      {
+        "origin": "Souk Kdim",
+        "origin_code": "15710319",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 7318,
+        "weighted_minutes": 241162.79972702276,
+        "minutes": 32.95474169541169
+      },
+      {
+        "origin": "Bni Faghloum",
+        "origin_code": "11510505",
+        "destination": "Chefchaouen",
+        "destination_code": "11510101",
+        "population": 7147,
+        "weighted_minutes": 497815.1751301949,
+        "minutes": 69.65372535751993
+      },
+      {
+        "origin": "Oued Malha",
+        "origin_code": "11510621",
+        "destination": "Chefchaouen",
+        "destination_code": "11510101",
+        "population": 6993,
+        "weighted_minutes": 504744.3419403034,
+        "minutes": 72.17851307597645
+      },
+      {
+        "origin": "Sidi Boutmim",
+        "origin_code": "10510719",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 6924,
+        "weighted_minutes": 562535.8367607509,
+        "minutes": 81.24434384181843
+      },
+      {
+        "origin": "Rissana Janoubia",
+        "origin_code": "13311109",
+        "destination": "Larache",
+        "destination_code": "13310103",
+        "population": 6277,
+        "weighted_minutes": 251226.81217842316,
+        "minutes": 40.02338890846315
+      },
+      {
+        "origin": "Mallalienne",
+        "origin_code": "15710315",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 5887,
+        "weighted_minutes": 177564.4115075959,
+        "minutes": 30.1621218800061
+      },
+      {
+        "origin": "Sahtryine",
+        "origin_code": "15710321",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 5787,
+        "weighted_minutes": 143495.81426456408,
+        "minutes": 24.79623540082324
+      },
+      {
+        "origin": "Bni Rzine",
+        "origin_code": "11510909",
+        "destination": "Chefchaouen",
+        "destination_code": "11510101",
+        "population": 5354,
+        "weighted_minutes": 624847.6106018431,
+        "minutes": 116.70668856963823
+      },
+      {
+        "origin": "Ksar Bjir",
+        "origin_code": "13310703",
+        "destination": "Ksar El Kebir",
+        "destination_code": "13310101",
+        "population": 5161,
+        "weighted_minutes": 84393.54852951891,
+        "minutes": 16.352169837147628
+      },
+      {
+        "origin": "Sahel",
+        "origin_code": "13311111",
+        "destination": "Larache",
+        "destination_code": "13310103",
+        "population": 5151,
+        "weighted_minutes": 112995.48551440678,
+        "minutes": 21.936611437469768
+      },
+      {
+        "origin": "Ksar El Majaz",
+        "origin_code": "12270313",
+        "destination": "Tanger",
+        "destination_code": "1511010",
+        "population": 5124,
+        "weighted_minutes": 254471.90245854005,
+        "minutes": 49.662744429847784
+      },
+      {
+        "origin": "Ait Youssef Ou Ali",
+        "origin_code": "10511303",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 5056,
+        "weighted_minutes": 53665.4432997651,
+        "minutes": 10.614209513402908
+      },
+      {
+        "origin": "Bni Garfett",
+        "origin_code": "13310905",
+        "destination": "Larache",
+        "destination_code": "13310103",
+        "population": 4943,
+        "weighted_minutes": 295954.2560587226,
+        "minutes": 59.87340806367037
+      },
+      {
+        "origin": "Zaitoune",
+        "origin_code": "15710523",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 4851,
+        "weighted_minutes": 145643.82196646323,
+        "minutes": 30.023463608835957
+      },
+      {
+        "origin": "Azla",
+        "origin_code": "15710507",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 4820,
+        "weighted_minutes": 158749.21561636447,
+        "minutes": 32.93552191210881
+      },
+      {
+        "origin": "Ketama",
+        "origin_code": "10510915",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 4713,
+        "weighted_minutes": 676115.554136842,
+        "minutes": 143.45757567087674
+      },
+      {
+        "origin": "Bni Ahmed Gharbia",
+        "origin_code": "11510607",
+        "destination": "Chefchaouen",
+        "destination_code": "11510101",
+        "population": 4683,
+        "weighted_minutes": 442471.34959591494,
+        "minutes": 94.48459312319345
+      },
+      {
+        "origin": "Bni Gmil Maksouline",
+        "origin_code": "10510305",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 4667,
+        "weighted_minutes": 425173.7123297641,
+        "minutes": 91.10214534599616
+      },
+      {
+        "origin": "Taghramt",
+        "origin_code": "12270321",
+        "destination": "Tanger",
+        "destination_code": "1511010",
+        "population": 4587,
+        "weighted_minutes": 280335.2267118569,
+        "minutes": 61.11515733853432
+      },
+      {
+        "origin": "Oulad Ouchih",
+        "origin_code": "13311103",
+        "destination": "Ksar El Kebir",
+        "destination_code": "13310101",
+        "population": 4480,
+        "weighted_minutes": 65179.187882563114,
+        "minutes": 14.548925866643552
+      },
+      {
+        "origin": "Ait Kamra",
+        "origin_code": "10511101",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 4374,
+        "weighted_minutes": 86532.82719081875,
+        "minutes": 19.78345386164123
+      },
+      {
+        "origin": "Sidi Lyamani",
+        "origin_code": "15110313",
+        "destination": "Larache",
+        "destination_code": "13310103",
+        "population": 4355,
+        "weighted_minutes": 162098.99801885046,
+        "minutes": 37.22135430972456
+      },
+      {
+        "origin": "Boujedyane",
+        "origin_code": "13310701",
+        "destination": "Ksar El Kebir",
+        "destination_code": "13310101",
+        "population": 4258,
+        "weighted_minutes": 215473.76942216235,
+        "minutes": 50.6044550075534
+      },
+      {
+        "origin": "Saddina",
+        "origin_code": "15710317",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 4247,
+        "weighted_minutes": 123247.3012345061,
+        "minutes": 29.01984959606925
+      },
+      {
+        "origin": "Souk Tolba",
+        "origin_code": "13311113",
+        "destination": "Ksar El Kebir",
+        "destination_code": "13310101",
+        "population": 4115,
+        "weighted_minutes": 96806.56129862313,
+        "minutes": 23.525288286421173
+      },
+      {
+        "origin": "Bni Ahmed Cherqia",
+        "origin_code": "11510605",
+        "destination": "Chefchaouen",
+        "destination_code": "11510101",
+        "population": 4110,
+        "weighted_minutes": 353126.81772696064,
+        "minutes": 85.9189337535184
+      },
+      {
+        "origin": "Senada",
+        "origin_code": "10510307",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 3952,
+        "weighted_minutes": 200217.73290778894,
+        "minutes": 50.66238180865105
+      },
+      {
+        "origin": "Bni Salah",
+        "origin_code": "11510507",
+        "destination": "Chefchaouen",
+        "destination_code": "11510101",
+        "population": 3921,
+        "weighted_minutes": 247251.8231070534,
+        "minutes": 63.05835835425999
+      },
+      {
+        "origin": "Derdara",
+        "origin_code": "11510509",
+        "destination": "Chefchaouen",
+        "destination_code": "11510101",
+        "population": 3919,
+        "weighted_minutes": 108218.75291286032,
+        "minutes": 27.613869077024834
+      },
+      {
+        "origin": "Souk L'qolla",
+        "origin_code": "13310711",
+        "destination": "Chefchaouen",
+        "destination_code": "11510101",
+        "population": 3839,
+        "weighted_minutes": 360723.42961400765,
+        "minutes": 93.96286262412286
+      },
+      {
+        "origin": "Asjen",
+        "origin_code": "14050903",
+        "destination": "Ksar El Kebir",
+        "destination_code": "13310101",
+        "population": 3826,
+        "weighted_minutes": 277341.5027441347,
+        "minutes": 72.48863114065203
+      },
+      {
+        "origin": "Ayacha",
+        "origin_code": "13310901",
+        "destination": "Larache",
+        "destination_code": "13310103",
+        "population": 3779,
+        "weighted_minutes": 243537.44732633687,
+        "minutes": 64.44494504533921
+      },
+      {
+        "origin": "Bni Smih",
+        "origin_code": "11510911",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 3775,
+        "weighted_minutes": 479735.1262960292,
+        "minutes": 127.08215266119979
+      },
+      {
+        "origin": "Zaouiat Sidi Kacem",
+        "origin_code": "15710525",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 3725,
+        "weighted_minutes": 214832.05068669686,
+        "minutes": 57.67303374139513
+      },
+      {
+        "origin": "Rissana Janoubia",
+        "origin_code": "13311109",
+        "destination": "Ksar El Kebir",
+        "destination_code": "13310101",
+        "population": 3720,
+        "weighted_minutes": 120185.391632694,
+        "minutes": 32.30790097653065
+      },
+      {
+        "origin": "Sahel Chamali",
+        "origin_code": "15110311",
+        "destination": "Larache",
+        "destination_code": "13310103",
+        "population": 3677,
+        "weighted_minutes": 150409.59991389603,
+        "minutes": 40.90552078158717
+      },
+      {
+        "origin": "Bni Bchir",
+        "origin_code": "10510707",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 3573,
+        "weighted_minutes": 426799.5110614699,
+        "minutes": 119.45130452322135
+      },
+      {
+        "origin": "Zinat",
+        "origin_code": "15710527",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 3457,
+        "weighted_minutes": 116985.7120693654,
+        "minutes": 33.84024069116731
+      },
+      {
+        "origin": "Tatoft",
+        "origin_code": "13310715",
+        "destination": "Ksar El Kebir",
+        "destination_code": "13310101",
+        "population": 3440,
+        "weighted_minutes": 108774.46834117934,
+        "minutes": 31.62048498290097
+      },
+      {
+        "origin": "Fifi",
+        "origin_code": "11510511",
+        "destination": "Chefchaouen",
+        "destination_code": "11510101",
+        "population": 3381,
+        "weighted_minutes": 217749.13842985296,
+        "minutes": 64.40376765153889
+      },
+      {
+        "origin": "M'tioua",
+        "origin_code": "11510917",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 3333,
+        "weighted_minutes": 342949.0028777954,
+        "minutes": 102.89499036237487
+      },
+      {
+        "origin": "Mansoura",
+        "origin_code": "11510615",
+        "destination": "Chefchaouen",
+        "destination_code": "11510101",
+        "population": 3294,
+        "weighted_minutes": 326105.64021913067,
+        "minutes": 98.9998907769067
+      },
+      {
+        "origin": "Ouaouzgane",
+        "origin_code": "11510919",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 3234,
+        "weighted_minutes": 383926.08970783075,
+        "minutes": 118.71555031163598
+      },
+      {
+        "origin": "Bni Ahmed Imoukzan",
+        "origin_code": "10510703",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 3210,
+        "weighted_minutes": 388635.74145261047,
+        "minutes": 121.07032444006556
+      },
+      {
+        "origin": "Had Al Gharbia",
+        "origin_code": "15110315",
+        "destination": "Tanger",
+        "destination_code": "1511010",
+        "population": 3188,
+        "weighted_minutes": 158024.72894216527,
+        "minutes": 49.568610082235026
+      },
+      {
+        "origin": "Tanaqoub",
+        "origin_code": "11510515",
+        "destination": "Chefchaouen",
+        "destination_code": "11510101",
+        "population": 3137,
+        "weighted_minutes": 171384.79295304843,
+        "minutes": 54.63334171279835
+      },
+      {
+        "origin": "Moulay Ahmed Cherif",
+        "origin_code": "10510917",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 3107,
+        "weighted_minutes": 287835.73072200996,
+        "minutes": 92.64104625748631
+      },
+      {
+        "origin": "Laaouama",
+        "origin_code": "15110517",
+        "destination": "Tanger",
+        "destination_code": "1511010",
+        "population": 3097,
+        "weighted_minutes": 64048.062006097905,
+        "minutes": 20.68067872331221
+      },
+      {
+        "origin": "Nekkour",
+        "origin_code": "10511319",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 3052,
+        "weighted_minutes": 80749.50496454551,
+        "minutes": 26.45789808799001
+      },
+      {
+        "origin": "Bni Gmil",
+        "origin_code": "10510303",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 3046,
+        "weighted_minutes": 227761.04574589775,
+        "minutes": 74.77381672550813
+      },
+      {
+        "origin": "Rouadi",
+        "origin_code": "10511121",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 2988,
+        "weighted_minutes": 117894.4262070517,
+        "minutes": 39.45596593274823
+      },
+      {
+        "origin": "Ain Lahsan",
+        "origin_code": "15710301",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 2973,
+        "weighted_minutes": 88417.03828731253,
+        "minutes": 29.740006151131023
+      },
+      {
+        "origin": "Bni Arouss",
+        "origin_code": "13310903",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 2960,
+        "weighted_minutes": 260619.37130448714,
+        "minutes": 88.04708490016458
+      },
+      {
+        "origin": "Bni Abdellah",
+        "origin_code": "10511107",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 2916,
+        "weighted_minutes": 112273.50368847935,
+        "minutes": 38.50257328137152
+      },
+      {
+        "origin": "Bni Harchen",
+        "origin_code": "15710307",
+        "destination": "Tanger",
+        "destination_code": "1511010",
+        "population": 2908,
+        "weighted_minutes": 147420.70722115258,
+        "minutes": 50.69487868677874
+      },
+      {
+        "origin": "Laghdir",
+        "origin_code": "11510513",
+        "destination": "Chefchaouen",
+        "destination_code": "11510101",
+        "population": 2847,
+        "weighted_minutes": 101750.72707391111,
+        "minutes": 35.73963016294735
+      },
+      {
+        "origin": "Had Al Gharbia",
+        "origin_code": "15110315",
+        "destination": "Larache",
+        "destination_code": "13310103",
+        "population": 2820,
+        "weighted_minutes": 148610.05184146942,
+        "minutes": 52.698599943783485
+      },
+      {
+        "origin": "Al Oued",
+        "origin_code": "15710505",
+        "destination": "Chefchaouen",
+        "destination_code": "11510101",
+        "population": 2818,
+        "weighted_minutes": 82846.50227498903,
+        "minutes": 29.399042680975526
+      },
+      {
+        "origin": "Souaken",
+        "origin_code": "13311112",
+        "destination": "Ksar El Kebir",
+        "destination_code": "13310101",
+        "population": 2759,
+        "weighted_minutes": 51877.70196507636,
+        "minutes": 18.803081538628618
+      },
+      {
+        "origin": "Zarkt",
+        "origin_code": "10510727",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 2636,
+        "weighted_minutes": 225875.15195192574,
+        "minutes": 85.68860089223283
+      },
+      {
+        "origin": "Sebt Azzinate",
+        "origin_code": "15110505",
+        "destination": "Tanger",
+        "destination_code": "1511010",
+        "population": 2631,
+        "weighted_minutes": 106272.7760831994,
+        "minutes": 40.392541270695325
+      },
+      {
+        "origin": "Belyounech",
+        "origin_code": "15730109",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 2578,
+        "weighted_minutes": 153514.18423531702,
+        "minutes": 59.54778286862569
+      },
+      {
+        "origin": "Imrabten",
+        "origin_code": "10511313",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 2529,
+        "weighted_minutes": 104688.76770437387,
+        "minutes": 41.39532135404265
+      },
+      {
+        "origin": "Allyene",
+        "origin_code": "15730107",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 2498,
+        "weighted_minutes": 154171.3957618599,
+        "minutes": 61.71793265086465
+      },
+      {
+        "origin": "Bni Ammart",
+        "origin_code": "10510705",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 2487,
+        "weighted_minutes": 284125.2697426735,
+        "minutes": 114.24417762069702
+      },
+      {
+        "origin": "Issaguen",
+        "origin_code": "10510913",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 2472,
+        "weighted_minutes": 295606.15776855516,
+        "minutes": 119.58177903258704
+      },
+      {
+        "origin": "Steha",
+        "origin_code": "11510707",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 2421,
+        "weighted_minutes": 237239.3086986798,
+        "minutes": 97.99227951205279
+      },
+      {
+        "origin": "Bni Bounsar",
+        "origin_code": "10510711",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 2314,
+        "weighted_minutes": 245906.38935635996,
+        "minutes": 106.26896687828867
+      },
+      {
+        "origin": "Zaaroura",
+        "origin_code": "13310915",
+        "destination": "Ksar El Kebir",
+        "destination_code": "13310101",
+        "population": 2289,
+        "weighted_minutes": 169699.20906236308,
+        "minutes": 74.13683226839802
+      },
+      {
+        "origin": "Bni Bouchibet",
+        "origin_code": "10510909",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 2284,
+        "weighted_minutes": 343862.92307425244,
+        "minutes": 150.55294355264994
+      },
+      {
+        "origin": "Talambote",
+        "origin_code": "11510709",
+        "destination": "Chefchaouen",
+        "destination_code": "11510101",
+        "population": 2198,
+        "weighted_minutes": 67535.7466865863,
+        "minutes": 30.725999402450544
+      },
+      {
+        "origin": "Dar Chaoui",
+        "origin_code": "15110507",
+        "destination": "Tanger",
+        "destination_code": "1511010",
+        "population": 2121,
+        "weighted_minutes": 95072.20889150997,
+        "minutes": 44.82423804408768
+      },
+      {
+        "origin": "Bni Leit",
+        "origin_code": "15710513",
+        "destination": "Chefchaouen",
+        "destination_code": "11510101",
+        "population": 2110,
+        "weighted_minutes": 89033.18490479598,
+        "minutes": 42.19582222976113
+      },
+      {
+        "origin": "Bni Hadifa",
+        "origin_code": "10511109",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 2108,
+        "weighted_minutes": 121467.67280214344,
+        "minutes": 57.6222356746411
+      },
+      {
+        "origin": "Louta",
+        "origin_code": "10511317",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 2035,
+        "weighted_minutes": 51929.23982812563,
+        "minutes": 25.518053969594906
+      },
+      {
+        "origin": "Bni Boufrah",
+        "origin_code": "10510301",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 2029,
+        "weighted_minutes": 124929.98488750574,
+        "minutes": 61.57219560744492
+      },
+      {
+        "origin": "Arbaa Taourirt",
+        "origin_code": "10511305",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 1961,
+        "weighted_minutes": 138384.35345427162,
+        "minutes": 70.56825775332567
+      },
+      {
+        "origin": "Bghaghza",
+        "origin_code": "15710305",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 1925,
+        "weighted_minutes": 127138.38664353549,
+        "minutes": 66.04591513949896
+      },
+      {
+        "origin": "Al Manzla",
+        "origin_code": "15110501",
+        "destination": "Tanger",
+        "destination_code": "1511010",
+        "population": 1847,
+        "weighted_minutes": 97603.1855331894,
+        "minutes": 52.84417191834835
+      },
+      {
+        "origin": "Bni Idder",
+        "origin_code": "15710311",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 1817,
+        "weighted_minutes": 102778.47703134456,
+        "minutes": 56.56492957146096
+      },
+      {
+        "origin": "Taghzout",
+        "origin_code": "10510923",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 1744,
+        "weighted_minutes": 245195.58202964117,
+        "minutes": 140.59379703534472
+      },
+      {
+        "origin": "Zaouiat Sidi Kacem",
+        "origin_code": "15710525",
+        "destination": "Chefchaouen",
+        "destination_code": "11510101",
+        "population": 1715,
+        "weighted_minutes": 140191.7393228533,
+        "minutes": 81.7444544156579
+      },
+      {
+        "origin": "Sidi Bouzineb",
+        "origin_code": "10510721",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 1704,
+        "weighted_minutes": 182257.31573839195,
+        "minutes": 106.95851862581686
+      },
+      {
+        "origin": "Tazroute",
+        "origin_code": "13310913",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 1611,
+        "weighted_minutes": 122661.25135340351,
+        "minutes": 76.13982082768685
+      },
+      {
+        "origin": "Ain Lahsan",
+        "origin_code": "15710301",
+        "destination": "Tanger",
+        "destination_code": "1511010",
+        "population": 1582,
+        "weighted_minutes": 58399.918263382446,
+        "minutes": 36.91524542565262
+      },
+      {
+        "origin": "Dar Bni Karrich",
+        "origin_code": "15710517",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 1559,
+        "weighted_minutes": 10468.560292965078,
+        "minutes": 6.7149200083162786
+      },
+      {
+        "origin": "Zaouiat Sidi Abdelkader",
+        "origin_code": "10511125",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 1501,
+        "weighted_minutes": 128610.45431459763,
+        "minutes": 85.6831807558945
+      },
+      {
+        "origin": "Tassift",
+        "origin_code": "11510711",
+        "destination": "Chefchaouen",
+        "destination_code": "11510101",
+        "population": 1401,
+        "weighted_minutes": 64667.98368566878,
+        "minutes": 46.15844659933532
+      },
+      {
+        "origin": "Jbel Lahbib",
+        "origin_code": "15710309",
+        "destination": "Tanger",
+        "destination_code": "1511010",
+        "population": 1314,
+        "weighted_minutes": 82841.49615795542,
+        "minutes": 63.045278659022394
+      },
+      {
+        "origin": "Izemmouren",
+        "origin_code": "10511115",
+        "destination": "Al Hoceima",
+        "destination_code": "10510101",
+        "population": 1216,
+        "weighted_minutes": 17191.423775027208,
+        "minutes": 14.137684025515796
+      },
+      {
+        "origin": "Bni Garfett",
+        "origin_code": "13310905",
+        "destination": "Ksar El Kebir",
+        "destination_code": "13310101",
+        "population": 1202,
+        "weighted_minutes": 61039.272434487306,
+        "minutes": 50.781424654315565
+      },
+      {
+        "origin": "Al Hamra",
+        "origin_code": "15710501",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 1089,
+        "weighted_minutes": 29429.41089261245,
+        "minutes": 27.024252426641368
+      },
+      {
+        "origin": "Bni Smih",
+        "origin_code": "11510911",
+        "destination": "Chefchaouen",
+        "destination_code": "11510101",
+        "population": 1066,
+        "weighted_minutes": 143800.24286654114,
+        "minutes": 134.89703833634255
+      },
+      {
+        "origin": "Zouada",
+        "origin_code": "13310717",
+        "destination": "Larache",
+        "destination_code": "13310103",
+        "population": 1057,
+        "weighted_minutes": 36023.06250762913,
+        "minutes": 34.08047540929908
+      },
+      {
+        "origin": "Issaguen",
+        "origin_code": "10510913",
+        "destination": "Chefchaouen",
+        "destination_code": "11510101",
+        "population": 1021,
+        "weighted_minutes": 113201.71114435294,
+        "minutes": 110.87337036665322
+      },
+      {
+        "origin": "Tifarouine",
+        "origin_code": "10511323",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 973,
+        "weighted_minutes": 52645.21612628875,
+        "minutes": 54.106080294233045
+      },
+      {
+        "origin": "Chakrane",
+        "origin_code": "10511311",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 941,
+        "weighted_minutes": 85707.97797003669,
+        "minutes": 91.08180443149489
+      },
+      {
+        "origin": "Amtar",
+        "origin_code": "11510901",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 835,
+        "weighted_minutes": 120108.41122853012,
+        "minutes": 143.84240865692232
+      },
+      {
+        "origin": "Sidi Ahmed Cherif",
+        "origin_code": "14051311",
+        "destination": "Ksar El Kebir",
+        "destination_code": "13310101",
+        "population": 823,
+        "weighted_minutes": 118426.14577843712,
+        "minutes": 143.89568138327718
+      },
+      {
+        "origin": "Tizgane",
+        "origin_code": "11510713",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 814,
+        "weighted_minutes": 64817.84830339797,
+        "minutes": 79.62880626953068
+      },
+      {
+        "origin": "Taghramt",
+        "origin_code": "12270321",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 776,
+        "weighted_minutes": 45299.034610437346,
+        "minutes": 58.375044601079054
+      },
+      {
+        "origin": "Bni Harchen",
+        "origin_code": "15710307",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 737,
+        "weighted_minutes": 38207.54531998199,
+        "minutes": 51.84198822249931
+      },
+      {
+        "origin": "Amtar",
+        "origin_code": "11510901",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 735,
+        "weighted_minutes": 102240.0130648509,
+        "minutes": 139.10205859163386
+      },
+      {
+        "origin": "Anjra",
+        "origin_code": "12270305",
+        "destination": "Tanger",
+        "destination_code": "1511010",
+        "population": 719,
+        "weighted_minutes": 48978.619894353804,
+        "minutes": 68.1204727320637
+      },
+      {
+        "origin": "Zaaroura",
+        "origin_code": "13310915",
+        "destination": "Larache",
+        "destination_code": "13310103",
+        "population": 699,
+        "weighted_minutes": 54247.729728376646,
+        "minutes": 77.6076247902384
+      },
+      {
+        "origin": "Bni Selmane",
+        "origin_code": "11511105",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 687,
+        "weighted_minutes": 77908.36768242177,
+        "minutes": 113.4037375289982
+      },
+      {
+        "origin": "Al Kharroub",
+        "origin_code": "15710303",
+        "destination": "Tanger",
+        "destination_code": "1511010",
+        "population": 651,
+        "weighted_minutes": 53839.55186071985,
+        "minutes": 82.70284464012265
+      },
+      {
+        "origin": "Amtar",
+        "origin_code": "11510901",
+        "destination": "Chefchaouen",
+        "destination_code": "11510101",
+        "population": 643,
+        "weighted_minutes": 94649.04147542868,
+        "minutes": 147.1991313770275
+      },
+      {
+        "origin": "Brikcha",
+        "origin_code": "14050905",
+        "destination": "Chefchaouen",
+        "destination_code": "11510101",
+        "population": 602,
+        "weighted_minutes": 38685.808901101904,
+        "minutes": 64.26214103173074
+      },
+      {
+        "origin": "Aquouass Briech",
+        "origin_code": "15110303",
+        "destination": "Tanger",
+        "destination_code": "1511010",
+        "population": 561,
+        "weighted_minutes": 21671.96713282536,
+        "minutes": 38.63095745601669
+      },
+      {
+        "origin": "Asjen",
+        "origin_code": "14050903",
+        "destination": "Chefchaouen",
+        "destination_code": "11510101",
+        "population": 536,
+        "weighted_minutes": 43499.3208100241,
+        "minutes": 81.15544927243303
+      },
+      {
+        "origin": "Bghaghza",
+        "origin_code": "15710305",
+        "destination": "Tanger",
+        "destination_code": "1511010",
+        "population": 509,
+        "weighted_minutes": 34596.159785058895,
+        "minutes": 67.96887973488977
+      },
+      {
+        "origin": "Ouaouzgane",
+        "origin_code": "11510919",
+        "destination": "Chefchaouen",
+        "destination_code": "11510101",
+        "population": 502,
+        "weighted_minutes": 67961.64845863622,
+        "minutes": 135.38176983792076
+      },
+      {
+        "origin": "Bni Arouss",
+        "origin_code": "13310903",
+        "destination": "Ksar El Kebir",
+        "destination_code": "13310101",
+        "population": 495,
+        "weighted_minutes": 43049.21587657467,
+        "minutes": 86.96811288196903
+      },
+      {
+        "origin": "Oulad Ali Mansour",
+        "origin_code": "15710519",
+        "destination": "Chefchaouen",
+        "destination_code": "11510101",
+        "population": 474,
+        "weighted_minutes": 30048.62464771815,
+        "minutes": 63.393722885481324
+      },
+      {
+        "origin": "Zaaroura",
+        "origin_code": "13310915",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 426,
+        "weighted_minutes": 47714.96584033462,
+        "minutes": 112.00696206651318
+      },
+      {
+        "origin": "Tamsaout",
+        "origin_code": "10510925",
+        "destination": "Chefchaouen",
+        "destination_code": "11510101",
+        "population": 421,
+        "weighted_minutes": 56741.5020890042,
+        "minutes": 134.77791470072256
+      },
+      {
+        "origin": "Tazroute",
+        "origin_code": "13310913",
+        "destination": "Chefchaouen",
+        "destination_code": "11510101",
+        "population": 419,
+        "weighted_minutes": 31643.3940205505,
+        "minutes": 75.5212267793568
+      },
+      {
+        "origin": "Ksar El Majaz",
+        "origin_code": "12270313",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 416,
+        "weighted_minutes": 21732.393700023844,
+        "minutes": 52.2413310096727
+      },
+      {
+        "origin": "Bni Said",
+        "origin_code": "15710515",
+        "destination": "Chefchaouen",
+        "destination_code": "11510101",
+        "population": 384,
+        "weighted_minutes": 27789.97911227276,
+        "minutes": 72.36973727154364
+      },
+      {
+        "origin": "Al Kharroub",
+        "origin_code": "15710303",
+        "destination": "Larache",
+        "destination_code": "13310103",
+        "population": 336,
+        "weighted_minutes": 31200.16238191832,
+        "minutes": 92.85762613666166
+      },
+      {
+        "origin": "Souk L'qolla",
+        "origin_code": "13310711",
+        "destination": "Ksar El Kebir",
+        "destination_code": "13310101",
+        "population": 315,
+        "weighted_minutes": 21655.34861864693,
+        "minutes": 68.74713847189501
+      },
+      {
+        "origin": "Zaaroura",
+        "origin_code": "13310915",
+        "destination": "Chefchaouen",
+        "destination_code": "11510101",
+        "population": 301,
+        "weighted_minutes": 29593.81020641782,
+        "minutes": 98.31830633361402
+      },
+      {
+        "origin": "Moqrissat",
+        "origin_code": "14050909",
+        "destination": "Chefchaouen",
+        "destination_code": "11510101",
+        "population": 207,
+        "weighted_minutes": 15793.06100503379,
+        "minutes": 76.29498070064632
+      },
+      {
+        "origin": "Bni Said",
+        "origin_code": "15710515",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 186,
+        "weighted_minutes": 14796.255093002857,
+        "minutes": 79.54975856453149
+      },
+      {
+        "origin": "Jbel Lahbib",
+        "origin_code": "15710309",
+        "destination": "Larache",
+        "destination_code": "13310103",
+        "population": 183,
+        "weighted_minutes": 14885.234331620479,
+        "minutes": 81.340078314866
+      },
+      {
+        "origin": "Zghira",
+        "origin_code": "14051319",
+        "destination": "Ksar El Kebir",
+        "destination_code": "13310101",
+        "population": 142,
+        "weighted_minutes": 19755.951691273203,
+        "minutes": 139.12642036107889
+      }
+    ]
+  },
+  {
+    "name": "retrait_chefchaouen",
+    "closed": "hospital-06",
+    "speed": 1,
+    "served": 570354,
+    "mean": 71.84030203949013,
+    "above": 279304,
+    "cross": 563739,
+    "flows": [
+      {
+        "origin": "Hjar Ennhal",
+        "origin_code": "15110519",
+        "destination": "Tanger",
+        "destination_code": "1511010",
+        "population": 24228,
+        "weighted_minutes": 629014.8079406127,
+        "minutes": 25.962308401048897
+      },
+      {
+        "origin": "Laouamra",
+        "origin_code": "13310705",
+        "destination": "Larache",
+        "destination_code": "13310103",
+        "population": 23132,
+        "weighted_minutes": 589903.211722138,
+        "minutes": 25.50160866860358
+      },
+      {
+        "origin": "Bab Taza",
+        "origin_code": "11510501",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 15225,
+        "weighted_minutes": 1281737.9322555938,
+        "minutes": 84.18639949133622
+      },
+      {
+        "origin": "Al Bahraoyine",
+        "origin_code": "12270501",
+        "destination": "Tanger",
+        "destination_code": "1511010",
+        "population": 14785,
+        "weighted_minutes": 241740.7427697934,
+        "minutes": 16.350405327683017
+      },
+      {
+        "origin": "Ketama",
+        "origin_code": "10510915",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 14715,
+        "weighted_minutes": 2086265.2603022505,
+        "minutes": 141.77813525669387
+      },
+      {
+        "origin": "Zouada",
+        "origin_code": "13310717",
+        "destination": "Ksar El Kebir",
+        "destination_code": "13310101",
+        "population": 13664,
+        "weighted_minutes": 277104.31752496894,
+        "minutes": 20.279882722846086
+      },
+      {
+        "origin": "Abdelghaya Souahel",
+        "origin_code": "10510901",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 11654,
+        "weighted_minutes": 1798499.497374908,
+        "minutes": 154.32465225458282
+      },
+      {
+        "origin": "Bni Selmane",
+        "origin_code": "11511105",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 11273,
+        "weighted_minutes": 1319166.4545115714,
+        "minutes": 117.01999951313505
+      },
+      {
+        "origin": "Tamorot",
+        "origin_code": "11510323",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 11227,
+        "weighted_minutes": 1826924.7899280838,
+        "minutes": 162.72599892474247
+      },
+      {
+        "origin": "Ksar Sghir",
+        "origin_code": "12270505",
+        "destination": "Tanger",
+        "destination_code": "1511010",
+        "population": 10657,
+        "weighted_minutes": 394374.4038312833,
+        "minutes": 37.00613717099402
+      },
+      {
+        "origin": "Bab Berred",
+        "origin_code": "11510303",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 9913,
+        "weighted_minutes": 1183096.1333211828,
+        "minutes": 119.34794041371762
+      },
+      {
+        "origin": "Bni Mansour",
+        "origin_code": "11511103",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 9359,
+        "weighted_minutes": 1374514.0848154237,
+        "minutes": 146.8654861433298
+      },
+      {
+        "origin": "Iounane",
+        "origin_code": "11510313",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 8960,
+        "weighted_minutes": 1299182.8874631866,
+        "minutes": 144.99809011865923
+      },
+      {
+        "origin": "Al Hamra",
+        "origin_code": "15710501",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 8727,
+        "weighted_minutes": 318312.8988458795,
+        "minutes": 36.474492820657666
+      },
+      {
+        "origin": "Malloussa",
+        "origin_code": "12270509",
+        "destination": "Tanger",
+        "destination_code": "1511010",
+        "population": 8599,
+        "weighted_minutes": 258684.11772589895,
+        "minutes": 30.083046601453535
+      },
+      {
+        "origin": "Bni Bouzra",
+        "origin_code": "11510701",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 8360,
+        "weighted_minutes": 939002.1255461983,
+        "minutes": 112.32082841461703
+      },
+      {
+        "origin": "Anjra",
+        "origin_code": "12270305",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 8197,
+        "weighted_minutes": 351199.11509581865,
+        "minutes": 42.84483531728909
+      },
+      {
+        "origin": "Tamsaout",
+        "origin_code": "10510925",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 7959,
+        "weighted_minutes": 1255362.5378730162,
+        "minutes": 157.72867670222593
+      },
+      {
+        "origin": "Jouamaa",
+        "origin_code": "12270311",
+        "destination": "Tanger",
+        "destination_code": "1511010",
+        "population": 7833,
+        "weighted_minutes": 236820.6405124739,
+        "minutes": 30.233708733878963
+      },
+      {
+        "origin": "Rissana Chamalia",
+        "origin_code": "13311107",
+        "destination": "Larache",
+        "destination_code": "13310103",
+        "population": 7582,
+        "weighted_minutes": 286120.0211639915,
+        "minutes": 37.736747713530924
+      },
+      {
+        "origin": "Bni Darkoul",
+        "origin_code": "11510503",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 7515,
+        "weighted_minutes": 679822.607839293,
+        "minutes": 90.46209019817604
+      },
+      {
+        "origin": "Souk Kdim",
+        "origin_code": "15710319",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 7318,
+        "weighted_minutes": 241162.79972702276,
+        "minutes": 32.95474169541169
+      },
+      {
+        "origin": "Bni Faghloum",
+        "origin_code": "11510505",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 7147,
+        "weighted_minutes": 824695.951021275,
+        "minutes": 115.39050664912202
+      },
+      {
+        "origin": "Oued Malha",
+        "origin_code": "11510621",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 6993,
+        "weighted_minutes": 824581.6535124764,
+        "minutes": 117.91529436757848
+      },
+      {
+        "origin": "Sidi Boutmim",
+        "origin_code": "10510719",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 6924,
+        "weighted_minutes": 562535.8367607509,
+        "minutes": 81.24434384181843
+      },
+      {
+        "origin": "Rissana Janoubia",
+        "origin_code": "13311109",
+        "destination": "Larache",
+        "destination_code": "13310103",
+        "population": 6277,
+        "weighted_minutes": 251226.81217842316,
+        "minutes": 40.02338890846315
+      },
+      {
+        "origin": "Mallalienne",
+        "origin_code": "15710315",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 5887,
+        "weighted_minutes": 177564.4115075959,
+        "minutes": 30.1621218800061
+      },
+      {
+        "origin": "Sahtryine",
+        "origin_code": "15710321",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 5787,
+        "weighted_minutes": 143495.81426456408,
+        "minutes": 24.79623540082324
+      },
+      {
+        "origin": "Zaouiat Sidi Kacem",
+        "origin_code": "15710525",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 5440,
+        "weighted_minutes": 357279.69208413165,
+        "minutes": 65.67641398605362
+      },
+      {
+        "origin": "Bni Rzine",
+        "origin_code": "11510909",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 5354,
+        "weighted_minutes": 849395.9378385819,
+        "minutes": 158.6469812922267
+      },
+      {
+        "origin": "Ksar Bjir",
+        "origin_code": "13310703",
+        "destination": "Ksar El Kebir",
+        "destination_code": "13310101",
+        "population": 5161,
+        "weighted_minutes": 84393.54852951891,
+        "minutes": 16.352169837147628
+      },
+      {
+        "origin": "Sahel",
+        "origin_code": "13311111",
+        "destination": "Larache",
+        "destination_code": "13310103",
+        "population": 5151,
+        "weighted_minutes": 112995.48551440678,
+        "minutes": 21.936611437469768
+      },
+      {
+        "origin": "Ksar El Majaz",
+        "origin_code": "12270313",
+        "destination": "Tanger",
+        "destination_code": "1511010",
+        "population": 5124,
+        "weighted_minutes": 254471.90245854005,
+        "minutes": 49.662744429847784
+      },
+      {
+        "origin": "Ait Youssef Ou Ali",
+        "origin_code": "10511303",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 5056,
+        "weighted_minutes": 53665.4432997651,
+        "minutes": 10.614209513402908
+      },
+      {
+        "origin": "Bni Garfett",
+        "origin_code": "13310905",
+        "destination": "Larache",
+        "destination_code": "13310103",
+        "population": 4943,
+        "weighted_minutes": 295954.2560587226,
+        "minutes": 59.87340806367037
+      },
+      {
+        "origin": "Zaitoune",
+        "origin_code": "15710523",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 4851,
+        "weighted_minutes": 145643.82196646323,
+        "minutes": 30.023463608835957
+      },
+      {
+        "origin": "Azla",
+        "origin_code": "15710507",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 4820,
+        "weighted_minutes": 158749.21561636447,
+        "minutes": 32.93552191210881
+      },
+      {
+        "origin": "Bni Ahmed Gharbia",
+        "origin_code": "11510607",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 4683,
+        "weighted_minutes": 656656.6963844878,
+        "minutes": 140.2213744147956
+      },
+      {
+        "origin": "Bni Gmil Maksouline",
+        "origin_code": "10510305",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 4667,
+        "weighted_minutes": 425173.7123297641,
+        "minutes": 91.10214534599616
+      },
+      {
+        "origin": "Taghramt",
+        "origin_code": "12270321",
+        "destination": "Tanger",
+        "destination_code": "1511010",
+        "population": 4587,
+        "weighted_minutes": 280335.2267118569,
+        "minutes": 61.11515733853432
+      },
+      {
+        "origin": "Oulad Ouchih",
+        "origin_code": "13311103",
+        "destination": "Ksar El Kebir",
+        "destination_code": "13310101",
+        "population": 4480,
+        "weighted_minutes": 65179.187882563114,
+        "minutes": 14.548925866643552
+      },
+      {
+        "origin": "Ait Kamra",
+        "origin_code": "10511101",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 4374,
+        "weighted_minutes": 86532.82719081875,
+        "minutes": 19.78345386164123
+      },
+      {
+        "origin": "Asjen",
+        "origin_code": "14050903",
+        "destination": "Ksar El Kebir",
+        "destination_code": "13310101",
+        "population": 4362,
+        "weighted_minutes": 323526.9705544034,
+        "minutes": 74.16941094782287
+      },
+      {
+        "origin": "Sidi Lyamani",
+        "origin_code": "15110313",
+        "destination": "Larache",
+        "destination_code": "13310103",
+        "population": 4355,
+        "weighted_minutes": 162098.99801885046,
+        "minutes": 37.22135430972456
+      },
+      {
+        "origin": "Boujedyane",
+        "origin_code": "13310701",
+        "destination": "Ksar El Kebir",
+        "destination_code": "13310101",
+        "population": 4258,
+        "weighted_minutes": 215473.76942216235,
+        "minutes": 50.6044550075534
+      },
+      {
+        "origin": "Saddina",
+        "origin_code": "15710317",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 4247,
+        "weighted_minutes": 123247.3012345061,
+        "minutes": 29.01984959606925
+      },
+      {
+        "origin": "Souk L'qolla",
+        "origin_code": "13310711",
+        "destination": "Ksar El Kebir",
+        "destination_code": "13310101",
+        "population": 4154,
+        "weighted_minutes": 385914.43040435464,
+        "minutes": 92.9018850275288
+      },
+      {
+        "origin": "Souk Tolba",
+        "origin_code": "13311113",
+        "destination": "Ksar El Kebir",
+        "destination_code": "13310101",
+        "population": 4115,
+        "weighted_minutes": 96806.56129862313,
+        "minutes": 23.525288286421173
+      },
+      {
+        "origin": "Bni Ahmed Cherqia",
+        "origin_code": "11510605",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 4110,
+        "weighted_minutes": 541104.9888354454,
+        "minutes": 131.65571504512053
+      },
+      {
+        "origin": "Senada",
+        "origin_code": "10510307",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 3952,
+        "weighted_minutes": 200217.73290778894,
+        "minutes": 50.66238180865105
+      },
+      {
+        "origin": "Bni Salah",
+        "origin_code": "11510507",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 3921,
+        "weighted_minutes": 426585.74255142524,
+        "minutes": 108.79513964586208
+      },
+      {
+        "origin": "Derdara",
+        "origin_code": "11510509",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 3919,
+        "weighted_minutes": 276621.32557009725,
+        "minutes": 70.58467097986662
+      },
+      {
+        "origin": "Ayacha",
+        "origin_code": "13310901",
+        "destination": "Larache",
+        "destination_code": "13310103",
+        "population": 3779,
+        "weighted_minutes": 243537.44732633687,
+        "minutes": 64.44494504533921
+      },
+      {
+        "origin": "Bni Smih",
+        "origin_code": "11510911",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 3775,
+        "weighted_minutes": 479735.1262960292,
+        "minutes": 127.08215266119979
+      },
+      {
+        "origin": "Ouaouzgane",
+        "origin_code": "11510919",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 3736,
+        "weighted_minutes": 464220.585545327,
+        "minutes": 124.25604538151151
+      },
+      {
+        "origin": "Rissana Janoubia",
+        "origin_code": "13311109",
+        "destination": "Ksar El Kebir",
+        "destination_code": "13310101",
+        "population": 3720,
+        "weighted_minutes": 120185.391632694,
+        "minutes": 32.30790097653065
+      },
+      {
+        "origin": "Sahel Chamali",
+        "origin_code": "15110311",
+        "destination": "Larache",
+        "destination_code": "13310103",
+        "population": 3677,
+        "weighted_minutes": 150409.59991389603,
+        "minutes": 40.90552078158717
+      },
+      {
+        "origin": "Bni Bchir",
+        "origin_code": "10510707",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 3573,
+        "weighted_minutes": 426799.5110614699,
+        "minutes": 119.45130452322135
+      },
+      {
+        "origin": "Issaguen",
+        "origin_code": "10510913",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 3493,
+        "weighted_minutes": 417039.83435975376,
+        "minutes": 119.39302443737583
+      },
+      {
+        "origin": "Zinat",
+        "origin_code": "15710527",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 3457,
+        "weighted_minutes": 116985.7120693654,
+        "minutes": 33.84024069116731
+      },
+      {
+        "origin": "Tatoft",
+        "origin_code": "13310715",
+        "destination": "Ksar El Kebir",
+        "destination_code": "13310101",
+        "population": 3440,
+        "weighted_minutes": 108774.46834117934,
+        "minutes": 31.62048498290097
+      },
+      {
+        "origin": "Fifi",
+        "origin_code": "11510511",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 3381,
+        "weighted_minutes": 372385.1959767592,
+        "minutes": 110.14054894314084
+      },
+      {
+        "origin": "M'tioua",
+        "origin_code": "11510917",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 3333,
+        "weighted_minutes": 342949.0028777954,
+        "minutes": 102.89499036237487
+      },
+      {
+        "origin": "Mansoura",
+        "origin_code": "11510615",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 3294,
+        "weighted_minutes": 476762.59779366804,
+        "minutes": 144.73667206850882
+      },
+      {
+        "origin": "Bni Ahmed Imoukzan",
+        "origin_code": "10510703",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 3210,
+        "weighted_minutes": 388635.74145261047,
+        "minutes": 121.07032444006556
+      },
+      {
+        "origin": "Had Al Gharbia",
+        "origin_code": "15110315",
+        "destination": "Tanger",
+        "destination_code": "1511010",
+        "population": 3188,
+        "weighted_minutes": 158024.72894216527,
+        "minutes": 49.568610082235026
+      },
+      {
+        "origin": "Moulay Ahmed Cherif",
+        "origin_code": "10510917",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 3107,
+        "weighted_minutes": 287835.73072200996,
+        "minutes": 92.64104625748631
+      },
+      {
+        "origin": "Laaouama",
+        "origin_code": "15110517",
+        "destination": "Tanger",
+        "destination_code": "1511010",
+        "population": 3097,
+        "weighted_minutes": 64048.062006097905,
+        "minutes": 20.68067872331221
+      },
+      {
+        "origin": "Nekkour",
+        "origin_code": "10511319",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 3052,
+        "weighted_minutes": 80749.50496454551,
+        "minutes": 26.45789808799001
+      },
+      {
+        "origin": "Bni Gmil",
+        "origin_code": "10510303",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 3046,
+        "weighted_minutes": 227761.04574589775,
+        "minutes": 74.77381672550813
+      },
+      {
+        "origin": "Rouadi",
+        "origin_code": "10511121",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 2988,
+        "weighted_minutes": 117894.4262070517,
+        "minutes": 39.45596593274823
+      },
+      {
+        "origin": "Ain Lahsan",
+        "origin_code": "15710301",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 2973,
+        "weighted_minutes": 88417.03828731253,
+        "minutes": 29.740006151131023
+      },
+      {
+        "origin": "Bni Arouss",
+        "origin_code": "13310903",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 2960,
+        "weighted_minutes": 260619.37130448714,
+        "minutes": 88.04708490016458
+      },
+      {
+        "origin": "Bni Abdellah",
+        "origin_code": "10511107",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 2916,
+        "weighted_minutes": 112273.50368847935,
+        "minutes": 38.50257328137152
+      },
+      {
+        "origin": "Bni Harchen",
+        "origin_code": "15710307",
+        "destination": "Tanger",
+        "destination_code": "1511010",
+        "population": 2908,
+        "weighted_minutes": 147420.70722115258,
+        "minutes": 50.69487868677874
+      },
+      {
+        "origin": "Laghdir",
+        "origin_code": "11510513",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 2847,
+        "weighted_minutes": 231963.3434111024,
+        "minutes": 81.47641145454949
+      },
+      {
+        "origin": "Had Al Gharbia",
+        "origin_code": "15110315",
+        "destination": "Larache",
+        "destination_code": "13310103",
+        "population": 2820,
+        "weighted_minutes": 148610.05184146942,
+        "minutes": 52.698599943783485
+      },
+      {
+        "origin": "Al Oued",
+        "origin_code": "15710505",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 2818,
+        "weighted_minutes": 152213.72456781843,
+        "minutes": 54.01480644706119
+      },
+      {
+        "origin": "Souaken",
+        "origin_code": "13311112",
+        "destination": "Ksar El Kebir",
+        "destination_code": "13310101",
+        "population": 2759,
+        "weighted_minutes": 51877.70196507636,
+        "minutes": 18.803081538628618
+      },
+      {
+        "origin": "Zarkt",
+        "origin_code": "10510727",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 2636,
+        "weighted_minutes": 225875.15195192574,
+        "minutes": 85.68860089223283
+      },
+      {
+        "origin": "Sebt Azzinate",
+        "origin_code": "15110505",
+        "destination": "Tanger",
+        "destination_code": "1511010",
+        "population": 2631,
+        "weighted_minutes": 106272.7760831994,
+        "minutes": 40.392541270695325
+      },
+      {
+        "origin": "Zaaroura",
+        "origin_code": "13310915",
+        "destination": "Ksar El Kebir",
+        "destination_code": "13310101",
+        "population": 2590,
+        "weighted_minutes": 199570.23502905224,
+        "minutes": 77.05414479886187
+      },
+      {
+        "origin": "Belyounech",
+        "origin_code": "15730109",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 2578,
+        "weighted_minutes": 153514.18423531702,
+        "minutes": 59.54778286862569
+      },
+      {
+        "origin": "Imrabten",
+        "origin_code": "10511313",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 2529,
+        "weighted_minutes": 104688.76770437387,
+        "minutes": 41.39532135404265
+      },
+      {
+        "origin": "Allyene",
+        "origin_code": "15730107",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 2498,
+        "weighted_minutes": 154171.3957618599,
+        "minutes": 61.71793265086465
+      },
+      {
+        "origin": "Bni Ammart",
+        "origin_code": "10510705",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 2487,
+        "weighted_minutes": 284125.2697426735,
+        "minutes": 114.24417762069702
+      },
+      {
+        "origin": "Steha",
+        "origin_code": "11510707",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 2421,
+        "weighted_minutes": 237239.3086986798,
+        "minutes": 97.99227951205279
+      },
+      {
+        "origin": "Bni Bounsar",
+        "origin_code": "10510711",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 2314,
+        "weighted_minutes": 245906.38935635996,
+        "minutes": 106.26896687828867
+      },
+      {
+        "origin": "Bni Bouchibet",
+        "origin_code": "10510909",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 2284,
+        "weighted_minutes": 343862.92307425244,
+        "minutes": 150.55294355264994
+      },
+      {
+        "origin": "Talambote",
+        "origin_code": "11510709",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 2198,
+        "weighted_minutes": 154277.3507709261,
+        "minutes": 70.18987751179532
+      },
+      {
+        "origin": "Tamorot",
+        "origin_code": "11510323",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 2151,
+        "weighted_minutes": 347310.04498029593,
+        "minutes": 161.46445605778518
+      },
+      {
+        "origin": "Dar Chaoui",
+        "origin_code": "15110507",
+        "destination": "Tanger",
+        "destination_code": "1511010",
+        "population": 2121,
+        "weighted_minutes": 95072.20889150997,
+        "minutes": 44.82423804408768
+      },
+      {
+        "origin": "Bni Leit",
+        "origin_code": "15710513",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 2110,
+        "weighted_minutes": 100742.5107196004,
+        "minutes": 47.74526574388644
+      },
+      {
+        "origin": "Bni Hadifa",
+        "origin_code": "10511109",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 2108,
+        "weighted_minutes": 121467.67280214344,
+        "minutes": 57.6222356746411
+      },
+      {
+        "origin": "Louta",
+        "origin_code": "10511317",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 2035,
+        "weighted_minutes": 51929.23982812563,
+        "minutes": 25.518053969594906
+      },
+      {
+        "origin": "Tazroute",
+        "origin_code": "13310913",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 2030,
+        "weighted_minutes": 157590.0365671428,
+        "minutes": 77.63055988529202
+      },
+      {
+        "origin": "Bni Boufrah",
+        "origin_code": "10510301",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 2029,
+        "weighted_minutes": 124929.98488750574,
+        "minutes": 61.57219560744492
+      },
+      {
+        "origin": "Arbaa Taourirt",
+        "origin_code": "10511305",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 1961,
+        "weighted_minutes": 138384.35345427162,
+        "minutes": 70.56825775332567
+      },
+      {
+        "origin": "Bghaghza",
+        "origin_code": "15710305",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 1925,
+        "weighted_minutes": 127138.38664353549,
+        "minutes": 66.04591513949896
+      },
+      {
+        "origin": "Al Manzla",
+        "origin_code": "15110501",
+        "destination": "Tanger",
+        "destination_code": "1511010",
+        "population": 1847,
+        "weighted_minutes": 97603.1855331894,
+        "minutes": 52.84417191834835
+      },
+      {
+        "origin": "Bni Idder",
+        "origin_code": "15710311",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 1817,
+        "weighted_minutes": 102778.47703134456,
+        "minutes": 56.56492957146096
+      },
+      {
+        "origin": "Taghzout",
+        "origin_code": "10510923",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 1744,
+        "weighted_minutes": 245195.58202964117,
+        "minutes": 140.59379703534472
+      },
+      {
+        "origin": "Sidi Bouzineb",
+        "origin_code": "10510721",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 1704,
+        "weighted_minutes": 182257.31573839195,
+        "minutes": 106.95851862581686
+      },
+      {
+        "origin": "Tanaqoub",
+        "origin_code": "11510515",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 1623,
+        "weighted_minutes": 143553.25787594807,
+        "minutes": 88.44932709547015
+      },
+      {
+        "origin": "Ain Lahsan",
+        "origin_code": "15710301",
+        "destination": "Tanger",
+        "destination_code": "1511010",
+        "population": 1582,
+        "weighted_minutes": 58399.918263382446,
+        "minutes": 36.91524542565262
+      },
+      {
+        "origin": "Dar Bni Karrich",
+        "origin_code": "15710517",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 1559,
+        "weighted_minutes": 10468.560292965078,
+        "minutes": 6.7149200083162786
+      },
+      {
+        "origin": "Tanaqoub",
+        "origin_code": "11510515",
+        "destination": "Ksar El Kebir",
+        "destination_code": "13310101",
+        "population": 1514,
+        "weighted_minutes": 142569.58023946208,
+        "minutes": 94.16749025063545
+      },
+      {
+        "origin": "Zaouiat Sidi Abdelkader",
+        "origin_code": "10511125",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 1501,
+        "weighted_minutes": 128610.45431459763,
+        "minutes": 85.6831807558945
+      },
+      {
+        "origin": "Tassift",
+        "origin_code": "11510711",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 1401,
+        "weighted_minutes": 105907.19971169121,
+        "minutes": 75.59400407686739
+      },
+      {
+        "origin": "Amtar",
+        "origin_code": "11510901",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 1378,
+        "weighted_minutes": 197429.87104587353,
+        "minutes": 143.27276563561213
+      },
+      {
+        "origin": "Jbel Lahbib",
+        "origin_code": "15710309",
+        "destination": "Tanger",
+        "destination_code": "1511010",
+        "population": 1314,
+        "weighted_minutes": 82841.49615795542,
+        "minutes": 63.045278659022394
+      },
+      {
+        "origin": "Izemmouren",
+        "origin_code": "10511115",
+        "destination": "Al Hoceima",
+        "destination_code": "10510101",
+        "population": 1216,
+        "weighted_minutes": 17191.423775027208,
+        "minutes": 14.137684025515796
+      },
+      {
+        "origin": "Bni Garfett",
+        "origin_code": "13310905",
+        "destination": "Ksar El Kebir",
+        "destination_code": "13310101",
+        "population": 1202,
+        "weighted_minutes": 61039.272434487306,
+        "minutes": 50.781424654315565
+      },
+      {
+        "origin": "Bni Smih",
+        "origin_code": "11510911",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 1066,
+        "weighted_minutes": 187906.1490782039,
+        "minutes": 176.27218487636387
+      },
+      {
+        "origin": "Zouada",
+        "origin_code": "13310717",
+        "destination": "Larache",
+        "destination_code": "13310103",
+        "population": 1057,
+        "weighted_minutes": 36023.06250762913,
+        "minutes": 34.08047540929908
+      },
+      {
+        "origin": "Iounane",
+        "origin_code": "11510313",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 976,
+        "weighted_minutes": 155166.77383062238,
+        "minutes": 158.98235023629343
+      },
+      {
+        "origin": "Tifarouine",
+        "origin_code": "10511323",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 973,
+        "weighted_minutes": 52645.21612628875,
+        "minutes": 54.106080294233045
+      },
+      {
+        "origin": "Chakrane",
+        "origin_code": "10511311",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 941,
+        "weighted_minutes": 85707.97797003669,
+        "minutes": 91.08180443149489
+      },
+      {
+        "origin": "Amtar",
+        "origin_code": "11510901",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 835,
+        "weighted_minutes": 120108.41122853012,
+        "minutes": 143.84240865692232
+      },
+      {
+        "origin": "Sidi Ahmed Cherif",
+        "origin_code": "14051311",
+        "destination": "Ksar El Kebir",
+        "destination_code": "13310101",
+        "population": 823,
+        "weighted_minutes": 118426.14577843712,
+        "minutes": 143.89568138327718
+      },
+      {
+        "origin": "Tizgane",
+        "origin_code": "11510713",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 814,
+        "weighted_minutes": 64817.84830339797,
+        "minutes": 79.62880626953068
+      },
+      {
+        "origin": "Taghramt",
+        "origin_code": "12270321",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 776,
+        "weighted_minutes": 45299.034610437346,
+        "minutes": 58.375044601079054
+      },
+      {
+        "origin": "Bni Harchen",
+        "origin_code": "15710307",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 737,
+        "weighted_minutes": 38207.54531998199,
+        "minutes": 51.84198822249931
+      },
+      {
+        "origin": "Anjra",
+        "origin_code": "12270305",
+        "destination": "Tanger",
+        "destination_code": "1511010",
+        "population": 719,
+        "weighted_minutes": 48978.619894353804,
+        "minutes": 68.1204727320637
+      },
+      {
+        "origin": "Zaaroura",
+        "origin_code": "13310915",
+        "destination": "Larache",
+        "destination_code": "13310103",
+        "population": 699,
+        "weighted_minutes": 54247.729728376646,
+        "minutes": 77.6076247902384
+      },
+      {
+        "origin": "Al Kharroub",
+        "origin_code": "15710303",
+        "destination": "Tanger",
+        "destination_code": "1511010",
+        "population": 651,
+        "weighted_minutes": 53839.55186071985,
+        "minutes": 82.70284464012265
+      },
+      {
+        "origin": "Brikcha",
+        "origin_code": "14050905",
+        "destination": "Ksar El Kebir",
+        "destination_code": "13310101",
+        "population": 602,
+        "weighted_minutes": 60720.59216802223,
+        "minutes": 100.8647710432263
+      },
+      {
+        "origin": "Bni Said",
+        "origin_code": "15710515",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 570,
+        "weighted_minutes": 43590.640625767424,
+        "minutes": 76.47480811538145
+      },
+      {
+        "origin": "Aquouass Briech",
+        "origin_code": "15110303",
+        "destination": "Tanger",
+        "destination_code": "1511010",
+        "population": 561,
+        "weighted_minutes": 21671.96713282536,
+        "minutes": 38.63095745601669
+      },
+      {
+        "origin": "Bghaghza",
+        "origin_code": "15710305",
+        "destination": "Tanger",
+        "destination_code": "1511010",
+        "population": 509,
+        "weighted_minutes": 34596.159785058895,
+        "minutes": 67.96887973488977
+      },
+      {
+        "origin": "Bni Arouss",
+        "origin_code": "13310903",
+        "destination": "Ksar El Kebir",
+        "destination_code": "13310101",
+        "population": 495,
+        "weighted_minutes": 43049.21587657467,
+        "minutes": 86.96811288196903
+      },
+      {
+        "origin": "Oulad Ali Mansour",
+        "origin_code": "15710519",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 474,
+        "weighted_minutes": 30672.12178086779,
+        "minutes": 64.70911768115567
+      },
+      {
+        "origin": "Zaaroura",
+        "origin_code": "13310915",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 426,
+        "weighted_minutes": 47714.96584033462,
+        "minutes": 112.00696206651318
+      },
+      {
+        "origin": "Ksar El Majaz",
+        "origin_code": "12270313",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 416,
+        "weighted_minutes": 21732.393700023844,
+        "minutes": 52.2413310096727
+      },
+      {
+        "origin": "Al Kharroub",
+        "origin_code": "15710303",
+        "destination": "Larache",
+        "destination_code": "13310103",
+        "population": 336,
+        "weighted_minutes": 31200.16238191832,
+        "minutes": 92.85762613666166
+      },
+      {
+        "origin": "Moqrissat",
+        "origin_code": "14050909",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 207,
+        "weighted_minutes": 25260.574732395442,
+        "minutes": 122.0317619922485
+      },
+      {
+        "origin": "Jbel Lahbib",
+        "origin_code": "15710309",
+        "destination": "Larache",
+        "destination_code": "13310103",
+        "population": 183,
+        "weighted_minutes": 14885.234331620479,
+        "minutes": 81.340078314866
+      },
+      {
+        "origin": "Zghira",
+        "origin_code": "14051319",
+        "destination": "Ksar El Kebir",
+        "destination_code": "13310101",
+        "population": 142,
+        "weighted_minutes": 19755.951691273203,
+        "minutes": 139.12642036107889
+      }
+    ]
+  },
+  {
+    "name": "vitesse_75",
+    "closed": "",
+    "speed": 0.75,
+    "served": 570354,
+    "mean": 80.68046953492771,
+    "above": 299780,
+    "cross": 563739,
+    "flows": [
+      {
+        "origin": "Hjar Ennhal",
+        "origin_code": "15110519",
+        "destination": "Tanger",
+        "destination_code": "1511010",
+        "population": 24228,
+        "weighted_minutes": 831274.5155998433,
+        "minutes": 34.310488509156485
+      },
+      {
+        "origin": "Laouamra",
+        "origin_code": "13310705",
+        "destination": "Larache",
+        "destination_code": "13310103",
+        "population": 23132,
+        "weighted_minutes": 777393.5643365418,
+        "minutes": 33.60684611518856
+      },
+      {
+        "origin": "Bab Taza",
+        "origin_code": "11510501",
+        "destination": "Chefchaouen",
+        "destination_code": "11510101",
+        "population": 15225,
+        "weighted_minutes": 700556.5419352851,
+        "minutes": 46.01356597276092
+      },
+      {
+        "origin": "Al Bahraoyine",
+        "origin_code": "12270501",
+        "destination": "Tanger",
+        "destination_code": "1511010",
+        "population": 14785,
+        "weighted_minutes": 319164.081601836,
+        "minutes": 21.58701938463551
+      },
+      {
+        "origin": "Zouada",
+        "origin_code": "13310717",
+        "destination": "Ksar El Kebir",
+        "destination_code": "13310101",
+        "population": 13664,
+        "weighted_minutes": 344243.52353602997,
+        "minutes": 25.19346630093896
+      },
+      {
+        "origin": "Tamorot",
+        "origin_code": "11510323",
+        "destination": "Chefchaouen",
+        "destination_code": "11510101",
+        "population": 13378,
+        "weighted_minutes": 2145880.5105202817,
+        "minutes": 160.4036859411184
+      },
+      {
+        "origin": "Abdelghaya Souahel",
+        "origin_code": "10510901",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 11654,
+        "weighted_minutes": 2380386.059705766,
+        "minutes": 204.2548532440163
+      },
+      {
+        "origin": "Ksar Sghir",
+        "origin_code": "12270505",
+        "destination": "Tanger",
+        "destination_code": "1511010",
+        "population": 10657,
+        "weighted_minutes": 523279.976770992,
+        "minutes": 49.10199650661462
+      },
+      {
+        "origin": "Bni Selmane",
+        "origin_code": "11511105",
+        "destination": "Chefchaouen",
+        "destination_code": "11510101",
+        "population": 10586,
+        "weighted_minutes": 1106556.4866885524,
+        "minutes": 104.53018011416516
+      },
+      {
+        "origin": "Ketama",
+        "origin_code": "10510915",
+        "destination": "Chefchaouen",
+        "destination_code": "11510101",
+        "population": 10002,
+        "weighted_minutes": 1718546.9487366457,
+        "minutes": 171.82033080750307
+      },
+      {
+        "origin": "Iounane",
+        "origin_code": "11510313",
+        "destination": "Chefchaouen",
+        "destination_code": "11510101",
+        "population": 9936,
+        "weighted_minutes": 1328724.3455206954,
+        "minutes": 133.72829564419237
+      },
+      {
+        "origin": "Bab Berred",
+        "origin_code": "11510303",
+        "destination": "Chefchaouen",
+        "destination_code": "11510101",
+        "population": 9913,
+        "weighted_minutes": 964627.8847678114,
+        "minutes": 97.30938008350766
+      },
+      {
+        "origin": "Bni Mansour",
+        "origin_code": "11511103",
+        "destination": "Chefchaouen",
+        "destination_code": "11510101",
+        "population": 9359,
+        "weighted_minutes": 1399053.9164020708,
+        "minutes": 149.4875431565414
+      },
+      {
+        "origin": "Malloussa",
+        "origin_code": "12270509",
+        "destination": "Tanger",
+        "destination_code": "1511010",
+        "population": 8599,
+        "weighted_minutes": 341299.0164701841,
+        "minutes": 39.69054732761764
+      },
+      {
+        "origin": "Bni Bouzra",
+        "origin_code": "11510701",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 8360,
+        "weighted_minutes": 1244635.923547785,
+        "minutes": 148.87989516121831
+      },
+      {
+        "origin": "Anjra",
+        "origin_code": "12270305",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 8197,
+        "weighted_minutes": 459984.0519999317,
+        "minutes": 56.11614639501423
+      },
+      {
+        "origin": "Jouamaa",
+        "origin_code": "12270311",
+        "destination": "Tanger",
+        "destination_code": "1511010",
+        "population": 7833,
+        "weighted_minutes": 311520.33877140615,
+        "minutes": 39.77024623661511
+      },
+      {
+        "origin": "Al Hamra",
+        "origin_code": "15710501",
+        "destination": "Chefchaouen",
+        "destination_code": "11510101",
+        "population": 7638,
+        "weighted_minutes": 320179.3931750671,
+        "minutes": 41.91927116719915
+      },
+      {
+        "origin": "Rissana Chamalia",
+        "origin_code": "13311107",
+        "destination": "Larache",
+        "destination_code": "13310103",
+        "population": 7582,
+        "weighted_minutes": 363216.32529471844,
+        "minutes": 47.90508115203356
+      },
+      {
+        "origin": "Tamsaout",
+        "origin_code": "10510925",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 7538,
+        "weighted_minutes": 1564077.645118788,
+        "minutes": 207.4923912335882
+      },
+      {
+        "origin": "Bni Darkoul",
+        "origin_code": "11510503",
+        "destination": "Chefchaouen",
+        "destination_code": "11510101",
+        "population": 7515,
+        "weighted_minutes": 439514.0550306014,
+        "minutes": 58.484904195688806
+      },
+      {
+        "origin": "Souk Kdim",
+        "origin_code": "15710319",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 7318,
+        "weighted_minutes": 314487.4052942395,
+        "minutes": 42.97450195329865
+      },
+      {
+        "origin": "Bni Faghloum",
+        "origin_code": "11510505",
+        "destination": "Chefchaouen",
+        "destination_code": "11510101",
+        "population": 7147,
+        "weighted_minutes": 656723.0417574096,
+        "minutes": 91.88793084614657
+      },
+      {
+        "origin": "Oued Malha",
+        "origin_code": "11510621",
+        "destination": "Chefchaouen",
+        "destination_code": "11510101",
+        "population": 6993,
+        "weighted_minutes": 663046.8433935922,
+        "minutes": 94.8157934210771
+      },
+      {
+        "origin": "Sidi Boutmim",
+        "origin_code": "10510719",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 6924,
+        "weighted_minutes": 741517.0784664137,
+        "minutes": 107.09374327937806
+      },
+      {
+        "origin": "Rissana Janoubia",
+        "origin_code": "13311109",
+        "destination": "Larache",
+        "destination_code": "13310103",
+        "population": 6277,
+        "weighted_minutes": 324491.43713324424,
+        "minutes": 51.69530621845535
+      },
+      {
+        "origin": "Mallalienne",
+        "origin_code": "15710315",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 5887,
+        "weighted_minutes": 234364.80728280847,
+        "minutes": 39.810566890234156
+      },
+      {
+        "origin": "Sahtryine",
+        "origin_code": "15710321",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 5787,
+        "weighted_minutes": 179532.23963326067,
+        "minutes": 31.023369558192616
+      },
+      {
+        "origin": "Bni Rzine",
+        "origin_code": "11510909",
+        "destination": "Chefchaouen",
+        "destination_code": "11510101",
+        "population": 5354,
+        "weighted_minutes": 825053.528279851,
+        "minutes": 154.1003975121126
+      },
+      {
+        "origin": "Ksar Bjir",
+        "origin_code": "13310703",
+        "destination": "Ksar El Kebir",
+        "destination_code": "13310101",
+        "population": 5161,
+        "weighted_minutes": 100682.27794114083,
+        "minutes": 19.50828869233498
+      },
+      {
+        "origin": "Sahel",
+        "origin_code": "13311111",
+        "destination": "Larache",
+        "destination_code": "13310103",
+        "population": 5151,
+        "weighted_minutes": 146108.3429870279,
+        "minutes": 28.365044260731487
+      },
+      {
+        "origin": "Ksar El Majaz",
+        "origin_code": "12270313",
+        "destination": "Tanger",
+        "destination_code": "1511010",
+        "population": 5124,
+        "weighted_minutes": 337113.1714363154,
+        "minutes": 65.79101706407404
+      },
+      {
+        "origin": "Ait Youssef Ou Ali",
+        "origin_code": "10511303",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 5056,
+        "weighted_minutes": 67688.29080617226,
+        "minutes": 13.387715744891665
+      },
+      {
+        "origin": "Bni Garfett",
+        "origin_code": "13310905",
+        "destination": "Larache",
+        "destination_code": "13310103",
+        "population": 4943,
+        "weighted_minutes": 388538.0578722872,
+        "minutes": 78.60369368243722
+      },
+      {
+        "origin": "Zaitoune",
+        "origin_code": "15710523",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 4851,
+        "weighted_minutes": 187064.44737703356,
+        "minutes": 38.56203821418956
+      },
+      {
+        "origin": "Azla",
+        "origin_code": "15710507",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 4820,
+        "weighted_minutes": 207155.15269000913,
+        "minutes": 42.97824744605998
+      },
+      {
+        "origin": "Ketama",
+        "origin_code": "10510915",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 4713,
+        "weighted_minutes": 887811.8248704271,
+        "minutes": 188.37509545309297
+      },
+      {
+        "origin": "Bni Ahmed Gharbia",
+        "origin_code": "11510607",
+        "destination": "Chefchaouen",
+        "destination_code": "11510101",
+        "population": 4683,
+        "weighted_minutes": 579926.6254942187,
+        "minutes": 123.83656320611118
+      },
+      {
+        "origin": "Bni Gmil Maksouline",
+        "origin_code": "10510305",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 4667,
+        "weighted_minutes": 558252.3312231387,
+        "minutes": 119.6169554795669
+      },
+      {
+        "origin": "Taghramt",
+        "origin_code": "12270321",
+        "destination": "Tanger",
+        "destination_code": "1511010",
+        "population": 4587,
+        "weighted_minutes": 370358.6432976406,
+        "minutes": 80.74092943048629
+      },
+      {
+        "origin": "Oulad Ouchih",
+        "origin_code": "13311103",
+        "destination": "Ksar El Kebir",
+        "destination_code": "13310101",
+        "population": 4480,
+        "weighted_minutes": 82172.65959126057,
+        "minutes": 18.342111515906378
+      },
+      {
+        "origin": "Ait Kamra",
+        "origin_code": "10511101",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 4374,
+        "weighted_minutes": 111752.72923050857,
+        "minutes": 25.549320811730354
+      },
+      {
+        "origin": "Sidi Lyamani",
+        "origin_code": "15110313",
+        "destination": "Larache",
+        "destination_code": "13310103",
+        "population": 4355,
+        "weighted_minutes": 213645.62523392893,
+        "minutes": 49.05754884820412
+      },
+      {
+        "origin": "Boujedyane",
+        "origin_code": "13310701",
+        "destination": "Ksar El Kebir",
+        "destination_code": "13310101",
+        "population": 4258,
+        "weighted_minutes": 270280.88461632666,
+        "minutes": 63.47601799350086
+      },
+      {
+        "origin": "Saddina",
+        "origin_code": "15710317",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 4247,
+        "weighted_minutes": 159905.8856156016,
+        "minutes": 37.651491786108224
+      },
+      {
+        "origin": "Souk Tolba",
+        "origin_code": "13311113",
+        "destination": "Ksar El Kebir",
+        "destination_code": "13310101",
+        "population": 4115,
+        "weighted_minutes": 124949.18358026572,
+        "minutes": 30.364321647695192
+      },
+      {
+        "origin": "Bni Ahmed Cherqia",
+        "origin_code": "11510605",
+        "destination": "Chefchaouen",
+        "destination_code": "11510101",
+        "population": 4110,
+        "weighted_minutes": 463023.35181103146,
+        "minutes": 112.65774983236776
+      },
+      {
+        "origin": "Senada",
+        "origin_code": "10510307",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 3952,
+        "weighted_minutes": 259148.80102797443,
+        "minutes": 65.5740893289409
+      },
+      {
+        "origin": "Bni Salah",
+        "origin_code": "11510507",
+        "destination": "Chefchaouen",
+        "destination_code": "11510101",
+        "population": 3921,
+        "weighted_minutes": 325430.3798657155,
+        "minutes": 82.99678139906032
+      },
+      {
+        "origin": "Derdara",
+        "origin_code": "11510509",
+        "destination": "Chefchaouen",
+        "destination_code": "11510101",
+        "population": 3919,
+        "weighted_minutes": 141809.778315685,
+        "minutes": 36.185194773076034
+      },
+      {
+        "origin": "Souk L'qolla",
+        "origin_code": "13310711",
+        "destination": "Chefchaouen",
+        "destination_code": "11510101",
+        "population": 3839,
+        "weighted_minutes": 474777.9054307976,
+        "minutes": 123.67228586371388
+      },
+      {
+        "origin": "Asjen",
+        "origin_code": "14050903",
+        "destination": "Ksar El Kebir",
+        "destination_code": "13310101",
+        "population": 3826,
+        "weighted_minutes": 367808.0222235882,
+        "minutes": 96.13382703177946
+      },
+      {
+        "origin": "Ayacha",
+        "origin_code": "13310901",
+        "destination": "Larache",
+        "destination_code": "13310103",
+        "population": 3779,
+        "weighted_minutes": 316665.43880482804,
+        "minutes": 83.79609388854936
+      },
+      {
+        "origin": "Bni Smih",
+        "origin_code": "11510911",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 3775,
+        "weighted_minutes": 634327.3937726015,
+        "minutes": 168.03374669472888
+      },
+      {
+        "origin": "Zaouiat Sidi Kacem",
+        "origin_code": "15710525",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 3725,
+        "weighted_minutes": 280496.9219705006,
+        "minutes": 75.30118710617467
+      },
+      {
+        "origin": "Rissana Janoubia",
+        "origin_code": "13311109",
+        "destination": "Ksar El Kebir",
+        "destination_code": "13310101",
+        "population": 3720,
+        "weighted_minutes": 151690.82722196844,
+        "minutes": 40.777104091927
+      },
+      {
+        "origin": "Sahel Chamali",
+        "origin_code": "15110311",
+        "destination": "Larache",
+        "destination_code": "13310103",
+        "population": 3677,
+        "weighted_minutes": 196578.1250394379,
+        "minutes": 53.461551547304296
+      },
+      {
+        "origin": "Bni Bchir",
+        "origin_code": "10510707",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 3573,
+        "weighted_minutes": 562973.0600705862,
+        "minutes": 157.56312904298522
+      },
+      {
+        "origin": "Zinat",
+        "origin_code": "15710527",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 3457,
+        "weighted_minutes": 150213.55769904325,
+        "minutes": 43.451998177333884
+      },
+      {
+        "origin": "Tatoft",
+        "origin_code": "13310715",
+        "destination": "Ksar El Kebir",
+        "destination_code": "13310101",
+        "population": 3440,
+        "weighted_minutes": 140214.80986362637,
+        "minutes": 40.760119146403014
+      },
+      {
+        "origin": "Fifi",
+        "origin_code": "11510511",
+        "destination": "Chefchaouen",
+        "destination_code": "11510101",
+        "population": 3381,
+        "weighted_minutes": 284045.38269593846,
+        "minutes": 84.01223977992856
+      },
+      {
+        "origin": "M'tioua",
+        "origin_code": "11510917",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 3333,
+        "weighted_minutes": 449070.22510737425,
+        "minutes": 134.73454098631092
+      },
+      {
+        "origin": "Mansoura",
+        "origin_code": "11510615",
+        "destination": "Chefchaouen",
+        "destination_code": "11510101",
+        "population": 3294,
+        "weighted_minutes": 427556.2336228681,
+        "minutes": 129.79849229595266
+      },
+      {
+        "origin": "Ouaouzgane",
+        "origin_code": "11510919",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 3234,
+        "weighted_minutes": 504072.1758192699,
+        "minutes": 155.86647366087504
+      },
+      {
+        "origin": "Bni Ahmed Imoukzan",
+        "origin_code": "10510703",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 3210,
+        "weighted_minutes": 511648.1663831384,
+        "minutes": 159.39195214427988
+      },
+      {
+        "origin": "Had Al Gharbia",
+        "origin_code": "15110315",
+        "destination": "Tanger",
+        "destination_code": "1511010",
+        "population": 3188,
+        "weighted_minutes": 208566.13597124285,
+        "minutes": 65.42225093200842
+      },
+      {
+        "origin": "Tanaqoub",
+        "origin_code": "11510515",
+        "destination": "Chefchaouen",
+        "destination_code": "11510101",
+        "population": 3137,
+        "weighted_minutes": 224791.55829580754,
+        "minutes": 71.65813142996734
+      },
+      {
+        "origin": "Moulay Ahmed Cherif",
+        "origin_code": "10510917",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 3107,
+        "weighted_minutes": 380721.8063535124,
+        "minutes": 122.53678994319678
+      },
+      {
+        "origin": "Laaouama",
+        "origin_code": "15110517",
+        "destination": "Tanger",
+        "destination_code": "1511010",
+        "population": 3097,
+        "weighted_minutes": 84175.3693087464,
+        "minutes": 27.17964782329558
+      },
+      {
+        "origin": "Nekkour",
+        "origin_code": "10511319",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 3052,
+        "weighted_minutes": 105405.05576386358,
+        "minutes": 34.53638786496185
+      },
+      {
+        "origin": "Bni Gmil",
+        "origin_code": "10510303",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 3046,
+        "weighted_minutes": 298020.62661193305,
+        "minutes": 97.83999560470554
+      },
+      {
+        "origin": "Rouadi",
+        "origin_code": "10511121",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 2988,
+        "weighted_minutes": 152253.36071681784,
+        "minutes": 50.95493999893502
+      },
+      {
+        "origin": "Ain Lahsan",
+        "origin_code": "15710301",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 2973,
+        "weighted_minutes": 114737.83300775854,
+        "minutes": 38.593283890937954
+      },
+      {
+        "origin": "Bni Arouss",
+        "origin_code": "13310903",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 2960,
+        "weighted_minutes": 342741.7052446141,
+        "minutes": 115.79111663669396
+      },
+      {
+        "origin": "Bni Abdellah",
+        "origin_code": "10511107",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 2916,
+        "weighted_minutes": 143464.89946241677,
+        "minutes": 49.199211063928935
+      },
+      {
+        "origin": "Laghdir",
+        "origin_code": "11510513",
+        "destination": "Chefchaouen",
+        "destination_code": "11510101",
+        "population": 2847,
+        "weighted_minutes": 133132.92645796365,
+        "minutes": 46.76253124621133
+      },
+      {
+        "origin": "Bni Harchen",
+        "origin_code": "15710307",
+        "destination": "Tanger",
+        "destination_code": "1511010",
+        "population": 2844,
+        "weighted_minutes": 187460.84098962677,
+        "minutes": 65.91450105120491
+      },
+      {
+        "origin": "Had Al Gharbia",
+        "origin_code": "15110315",
+        "destination": "Larache",
+        "destination_code": "13310103",
+        "population": 2820,
+        "weighted_minutes": 195811.65411406753,
+        "minutes": 69.43675677803813
+      },
+      {
+        "origin": "Al Oued",
+        "origin_code": "15710505",
+        "destination": "Chefchaouen",
+        "destination_code": "11510101",
+        "population": 2818,
+        "weighted_minutes": 106301.57781806384,
+        "minutes": 37.72234840953295
+      },
+      {
+        "origin": "Souaken",
+        "origin_code": "13311112",
+        "destination": "Ksar El Kebir",
+        "destination_code": "13310101",
+        "population": 2759,
+        "weighted_minutes": 67498.57568101367,
+        "minutes": 24.464869764774797
+      },
+      {
+        "origin": "Zarkt",
+        "origin_code": "10510727",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 2636,
+        "weighted_minutes": 296814.18843172083,
+        "minutes": 112.60022322902914
+      },
+      {
+        "origin": "Sebt Azzinate",
+        "origin_code": "15110505",
+        "destination": "Tanger",
+        "destination_code": "1511010",
+        "population": 2631,
+        "weighted_minutes": 137712.504404341,
+        "minutes": 52.3422669723835
+      },
+      {
+        "origin": "Belyounech",
+        "origin_code": "15730109",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 2578,
+        "weighted_minutes": 203413.82208338456,
+        "minutes": 78.9037323830041
+      },
+      {
+        "origin": "Imrabten",
+        "origin_code": "10511313",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 2529,
+        "weighted_minutes": 132989.5961146035,
+        "minutes": 52.585842670859435
+      },
+      {
+        "origin": "Allyene",
+        "origin_code": "15730107",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 2498,
+        "weighted_minutes": 199214.62606303598,
+        "minutes": 79.74965014533065
+      },
+      {
+        "origin": "Bni Ammart",
+        "origin_code": "10510705",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 2487,
+        "weighted_minutes": 372659.80839954974,
+        "minutes": 149.84310751891826
+      },
+      {
+        "origin": "Issaguen",
+        "origin_code": "10510913",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 2472,
+        "weighted_minutes": 388665.2483262349,
+        "minutes": 157.22704220316947
+      },
+      {
+        "origin": "Steha",
+        "origin_code": "11510707",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 2421,
+        "weighted_minutes": 313321.59999297676,
+        "minutes": 129.4182569157277
+      },
+      {
+        "origin": "Bni Bounsar",
+        "origin_code": "10510711",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 2314,
+        "weighted_minutes": 322809.6960982873,
+        "minutes": 139.50289373305415
+      },
+      {
+        "origin": "Zaaroura",
+        "origin_code": "13310915",
+        "destination": "Ksar El Kebir",
+        "destination_code": "13310101",
+        "population": 2289,
+        "weighted_minutes": 220821.3373022686,
+        "minutes": 96.47065849815142
+      },
+      {
+        "origin": "Bni Bouchibet",
+        "origin_code": "10510909",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 2284,
+        "weighted_minutes": 452071.4454368928,
+        "minutes": 197.92970465713344
+      },
+      {
+        "origin": "Talambote",
+        "origin_code": "11510709",
+        "destination": "Chefchaouen",
+        "destination_code": "11510101",
+        "population": 2198,
+        "weighted_minutes": 87439.63155854387,
+        "minutes": 39.7814520284549
+      },
+      {
+        "origin": "Dar Chaoui",
+        "origin_code": "15110507",
+        "destination": "Tanger",
+        "destination_code": "1511010",
+        "population": 2121,
+        "weighted_minutes": 125949.45961826666,
+        "minutes": 59.38211203124312
+      },
+      {
+        "origin": "Bni Leit",
+        "origin_code": "15710513",
+        "destination": "Chefchaouen",
+        "destination_code": "11510101",
+        "population": 2110,
+        "weighted_minutes": 117516.96457639486,
+        "minutes": 55.695243875068655
+      },
+      {
+        "origin": "Bni Hadifa",
+        "origin_code": "10511109",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 2108,
+        "weighted_minutes": 157713.20218717278,
+        "minutes": 74.81650957645768
+      },
+      {
+        "origin": "Louta",
+        "origin_code": "10511317",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 2035,
+        "weighted_minutes": 66550.27310236102,
+        "minutes": 32.702836905337115
+      },
+      {
+        "origin": "Bni Boufrah",
+        "origin_code": "10510301",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 2029,
+        "weighted_minutes": 163522.03934953528,
+        "minutes": 80.5924294477749
+      },
+      {
+        "origin": "Arbaa Taourirt",
+        "origin_code": "10511305",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 1961,
+        "weighted_minutes": 177369.06102905818,
+        "minutes": 90.44827181492003
+      },
+      {
+        "origin": "Bghaghza",
+        "origin_code": "15710305",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 1925,
+        "weighted_minutes": 166260.97323757136,
+        "minutes": 86.36933674679032
+      },
+      {
+        "origin": "Al Manzla",
+        "origin_code": "15110501",
+        "destination": "Tanger",
+        "destination_code": "1511010",
+        "population": 1847,
+        "weighted_minutes": 127422.65592923763,
+        "minutes": 68.988985343388
+      },
+      {
+        "origin": "Bni Idder",
+        "origin_code": "15710311",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 1817,
+        "weighted_minutes": 133421.18244568753,
+        "minutes": 73.42937944176529
+      },
+      {
+        "origin": "Taghzout",
+        "origin_code": "10510923",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 1744,
+        "weighted_minutes": 325680.56074951804,
+        "minutes": 186.743440796742
+      },
+      {
+        "origin": "Zaouiat Sidi Kacem",
+        "origin_code": "15710525",
+        "destination": "Chefchaouen",
+        "destination_code": "11510101",
+        "population": 1715,
+        "weighted_minutes": 183235.52322805807,
+        "minutes": 106.84287068691432
+      },
+      {
+        "origin": "Sidi Bouzineb",
+        "origin_code": "10510721",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 1704,
+        "weighted_minutes": 240037.6908395461,
+        "minutes": 140.86718945982753
+      },
+      {
+        "origin": "Tazroute",
+        "origin_code": "13310913",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 1611,
+        "weighted_minutes": 161257.9681412662,
+        "minutes": 100.09805595361031
+      },
+      {
+        "origin": "Ain Lahsan",
+        "origin_code": "15710301",
+        "destination": "Tanger",
+        "destination_code": "1511010",
+        "population": 1582,
+        "weighted_minutes": 75861.7534675478,
+        "minutes": 47.95306793144614
+      },
+      {
+        "origin": "Dar Bni Karrich",
+        "origin_code": "15710517",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 1559,
+        "weighted_minutes": 13079.749439879659,
+        "minutes": 8.389832867145387
+      },
+      {
+        "origin": "Zaouiat Sidi Abdelkader",
+        "origin_code": "10511125",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 1501,
+        "weighted_minutes": 168289.09276870446,
+        "minutes": 112.11798319034274
+      },
+      {
+        "origin": "Tassift",
+        "origin_code": "11510711",
+        "destination": "Chefchaouen",
+        "destination_code": "11510101",
+        "population": 1401,
+        "weighted_minutes": 85171.27162310554,
+        "minutes": 60.79319887445077
+      },
+      {
+        "origin": "Jbel Lahbib",
+        "origin_code": "15710309",
+        "destination": "Tanger",
+        "destination_code": "1511010",
+        "population": 1314,
+        "weighted_minutes": 108757.72950144006,
+        "minutes": 82.76843949881282
+      },
+      {
+        "origin": "Izemmouren",
+        "origin_code": "10511115",
+        "destination": "Al Hoceima",
+        "destination_code": "10510101",
+        "population": 1216,
+        "weighted_minutes": 21377.942940113415,
+        "minutes": 17.580545181014323
+      },
+      {
+        "origin": "Bni Garfett",
+        "origin_code": "13310905",
+        "destination": "Ksar El Kebir",
+        "destination_code": "13310101",
+        "population": 1202,
+        "weighted_minutes": 80283.66410441684,
+        "minutes": 66.79173386390752
+      },
+      {
+        "origin": "Al Hamra",
+        "origin_code": "15710501",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 1089,
+        "weighted_minutes": 37828.31872761754,
+        "minutes": 34.736748142899486
+      },
+      {
+        "origin": "Bni Smih",
+        "origin_code": "11510911",
+        "destination": "Chefchaouen",
+        "destination_code": "11510101",
+        "population": 1066,
+        "weighted_minutes": 189110.58756519726,
+        "minutes": 177.40205212495053
+      },
+      {
+        "origin": "Zouada",
+        "origin_code": "13310717",
+        "destination": "Larache",
+        "destination_code": "13310103",
+        "population": 1057,
+        "weighted_minutes": 44267.795502177316,
+        "minutes": 41.880601231955836
+      },
+      {
+        "origin": "Issaguen",
+        "origin_code": "10510913",
+        "destination": "Chefchaouen",
+        "destination_code": "11510101",
+        "population": 1021,
+        "weighted_minutes": 149839.17835587295,
+        "minutes": 146.7572755689255
+      },
+      {
+        "origin": "Tifarouine",
+        "origin_code": "10511323",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 973,
+        "weighted_minutes": 68375.82791762323,
+        "minutes": 70.27320443743395
+      },
+      {
+        "origin": "Chakrane",
+        "origin_code": "10511311",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 941,
+        "weighted_minutes": 111088.09056986861,
+        "minutes": 118.05323121133752
+      },
+      {
+        "origin": "Amtar",
+        "origin_code": "11510901",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 835,
+        "weighted_minutes": 158114.02240375563,
+        "minutes": 189.3581106631804
+      },
+      {
+        "origin": "Sidi Ahmed Cherif",
+        "origin_code": "14051311",
+        "destination": "Ksar El Kebir",
+        "destination_code": "13310101",
+        "population": 823,
+        "weighted_minutes": 156955.59094138633,
+        "minutes": 190.71153212805143
+      },
+      {
+        "origin": "Tizgane",
+        "origin_code": "11510713",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 814,
+        "weighted_minutes": 84894.67216256632,
+        "minutes": 104.29320904492177
+      },
+      {
+        "origin": "Bni Harchen",
+        "origin_code": "15710307",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 801,
+        "weighted_minutes": 54427.472518083436,
+        "minutes": 67.94940389273837
+      },
+      {
+        "origin": "Taghramt",
+        "origin_code": "12270321",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 776,
+        "weighted_minutes": 59823.107284179845,
+        "minutes": 77.09163309816991
+      },
+      {
+        "origin": "Amtar",
+        "origin_code": "11510901",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 735,
+        "weighted_minutes": 135437.69019538426,
+        "minutes": 184.2689662522235
+      },
+      {
+        "origin": "Anjra",
+        "origin_code": "12270305",
+        "destination": "Tanger",
+        "destination_code": "1511010",
+        "population": 719,
+        "weighted_minutes": 62770.67198608238,
+        "minutes": 87.30274267883502
+      },
+      {
+        "origin": "Zaaroura",
+        "origin_code": "13310915",
+        "destination": "Larache",
+        "destination_code": "13310103",
+        "population": 699,
+        "weighted_minutes": 69404.87505387151,
+        "minutes": 99.29166674373607
+      },
+      {
+        "origin": "Bni Selmane",
+        "origin_code": "11511105",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 687,
+        "weighted_minutes": 101524.19772462577,
+        "minutes": 147.77903598926605
+      },
+      {
+        "origin": "Al Kharroub",
+        "origin_code": "15710303",
+        "destination": "Tanger",
+        "destination_code": "1511010",
+        "population": 651,
+        "weighted_minutes": 70853.7953607272,
+        "minutes": 108.8383953313782
+      },
+      {
+        "origin": "Amtar",
+        "origin_code": "11510901",
+        "destination": "Chefchaouen",
+        "destination_code": "11510101",
+        "population": 643,
+        "weighted_minutes": 125940.71150268338,
+        "minutes": 195.86424806016078
+      },
+      {
+        "origin": "Brikcha",
+        "origin_code": "14050905",
+        "destination": "Chefchaouen",
+        "destination_code": "11510101",
+        "population": 602,
+        "weighted_minutes": 51483.634345208164,
+        "minutes": 85.52098728439894
+      },
+      {
+        "origin": "Aquouass Briech",
+        "origin_code": "15110303",
+        "destination": "Tanger",
+        "destination_code": "1511010",
+        "population": 561,
+        "weighted_minutes": 28727.773340909458,
+        "minutes": 51.20815212283326
+      },
+      {
+        "origin": "Asjen",
+        "origin_code": "14050903",
+        "destination": "Chefchaouen",
+        "destination_code": "11510101",
+        "population": 536,
+        "weighted_minutes": 57628.189831203505,
+        "minutes": 107.51527953582743
+      },
+      {
+        "origin": "Bghaghza",
+        "origin_code": "15710305",
+        "destination": "Tanger",
+        "destination_code": "1511010",
+        "population": 509,
+        "weighted_minutes": 45764.98165855635,
+        "minutes": 89.91155532132879
+      },
+      {
+        "origin": "Ouaouzgane",
+        "origin_code": "11510919",
+        "destination": "Chefchaouen",
+        "destination_code": "11510101",
+        "population": 502,
+        "weighted_minutes": 89175.6593486556,
+        "minutes": 177.64075567461273
+      },
+      {
+        "origin": "Bni Arouss",
+        "origin_code": "13310903",
+        "destination": "Ksar El Kebir",
+        "destination_code": "13310101",
+        "population": 495,
+        "weighted_minutes": 57174.39487647225,
+        "minutes": 115.50382803327727
+      },
+      {
+        "origin": "Oulad Ali Mansour",
+        "origin_code": "15710519",
+        "destination": "Chefchaouen",
+        "destination_code": "11510101",
+        "population": 474,
+        "weighted_minutes": 38941.87715361165,
+        "minutes": 82.15585897386424
+      },
+      {
+        "origin": "Zaaroura",
+        "origin_code": "13310915",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 426,
+        "weighted_minutes": 62529.06399366308,
+        "minutes": 146.78184036071147
+      },
+      {
+        "origin": "Tamsaout",
+        "origin_code": "10510925",
+        "destination": "Chefchaouen",
+        "destination_code": "11510101",
+        "population": 421,
+        "weighted_minutes": 74711.87229556227,
+        "minutes": 177.46287956190562
+      },
+      {
+        "origin": "Tazroute",
+        "origin_code": "13310913",
+        "destination": "Chefchaouen",
+        "destination_code": "11510101",
+        "population": 419,
+        "weighted_minutes": 41572.43730402277,
+        "minutes": 99.21822745590161
+      },
+      {
+        "origin": "Ksar El Majaz",
+        "origin_code": "12270313",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 416,
+        "weighted_minutes": 28809.53324496436,
+        "minutes": 69.25368568501048
+      },
+      {
+        "origin": "Bni Said",
+        "origin_code": "15710515",
+        "destination": "Chefchaouen",
+        "destination_code": "11510101",
+        "population": 384,
+        "weighted_minutes": 36278.31266559726,
+        "minutes": 94.47477256665952
+      },
+      {
+        "origin": "Al Kharroub",
+        "origin_code": "15710303",
+        "destination": "Larache",
+        "destination_code": "13310103",
+        "population": 336,
+        "weighted_minutes": 41006.49807405594,
+        "minutes": 122.0431490299284
+      },
+      {
+        "origin": "Souk L'qolla",
+        "origin_code": "13310711",
+        "destination": "Ksar El Kebir",
+        "destination_code": "13310101",
+        "population": 315,
+        "weighted_minutes": 27895.873798925804,
+        "minutes": 88.55832952039938
+      },
+      {
+        "origin": "Zaaroura",
+        "origin_code": "13310915",
+        "destination": "Chefchaouen",
+        "destination_code": "11510101",
+        "population": 301,
+        "weighted_minutes": 39162.61770088157,
+        "minutes": 130.10836445475604
+      },
+      {
+        "origin": "Moqrissat",
+        "origin_code": "14050909",
+        "destination": "Chefchaouen",
+        "destination_code": "11510101",
+        "population": 207,
+        "weighted_minutes": 20538.98803070844,
+        "minutes": 99.22216439955767
+      },
+      {
+        "origin": "Bni Said",
+        "origin_code": "15710515",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 186,
+        "weighted_minutes": 18895.745340605983,
+        "minutes": 101.59002871293539
+      },
+      {
+        "origin": "Jbel Lahbib",
+        "origin_code": "15710309",
+        "destination": "Larache",
+        "destination_code": "13310103",
+        "population": 183,
+        "weighted_minutes": 19105.61237451813,
+        "minutes": 104.40225341266736
+      },
+      {
+        "origin": "Zghira",
+        "origin_code": "14051319",
+        "destination": "Ksar El Kebir",
+        "destination_code": "13310101",
+        "population": 142,
+        "weighted_minutes": 26304.484305280566,
+        "minutes": 185.24284722028568
+      }
+    ]
+  },
+  {
+    "name": "vitesse_50",
+    "closed": "",
+    "speed": 0.5,
+    "served": 570354,
+    "mean": 119.08946596184165,
+    "above": 399839,
+    "cross": 563739,
+    "flows": [
+      {
+        "origin": "Hjar Ennhal",
+        "origin_code": "15110519",
+        "destination": "Tanger",
+        "destination_code": "1511010",
+        "population": 24228,
+        "weighted_minutes": 1235793.9309183047,
+        "minutes": 51.00684872537167
+      },
+      {
+        "origin": "Laouamra",
+        "origin_code": "13310705",
+        "destination": "Larache",
+        "destination_code": "13310103",
+        "population": 23132,
+        "weighted_minutes": 1152374.269565349,
+        "minutes": 49.817321008358505
+      },
+      {
+        "origin": "Bab Taza",
+        "origin_code": "11510501",
+        "destination": "Chefchaouen",
+        "destination_code": "11510101",
+        "population": 15225,
+        "weighted_minutes": 1025414.185997321,
+        "minutes": 67.35068545138398
+      },
+      {
+        "origin": "Al Bahraoyine",
+        "origin_code": "12270501",
+        "destination": "Tanger",
+        "destination_code": "1511010",
+        "population": 14785,
+        "weighted_minutes": 473207.47150714265,
+        "minutes": 32.005916233151346
+      },
+      {
+        "origin": "Zouada",
+        "origin_code": "13310717",
+        "destination": "Ksar El Kebir",
+        "destination_code": "13310101",
+        "population": 13664,
+        "weighted_minutes": 478521.93555815204,
+        "minutes": 35.02063345712471
+      },
+      {
+        "origin": "Tamorot",
+        "origin_code": "11510323",
+        "destination": "Chefchaouen",
+        "destination_code": "11510101",
+        "population": 13378,
+        "weighted_minutes": 3177988.639755447,
+        "minutes": 237.55334427832614
+      },
+      {
+        "origin": "Abdelghaya Souahel",
+        "origin_code": "10510901",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 11654,
+        "weighted_minutes": 3544159.18436748,
+        "minutes": 304.11525522288315
+      },
+      {
+        "origin": "Ksar Sghir",
+        "origin_code": "12270505",
+        "destination": "Tanger",
+        "destination_code": "1511010",
+        "population": 10657,
+        "weighted_minutes": 780277.7997116152,
+        "minutes": 73.21739698898519
+      },
+      {
+        "origin": "Bni Selmane",
+        "origin_code": "11511105",
+        "destination": "Chefchaouen",
+        "destination_code": "11510101",
+        "population": 10586,
+        "weighted_minutes": 1623575.6894384595,
+        "minutes": 153.37008213097104
+      },
+      {
+        "origin": "Ketama",
+        "origin_code": "10510915",
+        "destination": "Chefchaouen",
+        "destination_code": "11510101",
+        "population": 10002,
+        "weighted_minutes": 2566762.185589347,
+        "minutes": 256.62489358021867
+      },
+      {
+        "origin": "Iounane",
+        "origin_code": "11510313",
+        "destination": "Chefchaouen",
+        "destination_code": "11510101",
+        "population": 9936,
+        "weighted_minutes": 1985688.4686635993,
+        "minutes": 199.84787325519318
+      },
+      {
+        "origin": "Bab Berred",
+        "origin_code": "11510303",
+        "destination": "Chefchaouen",
+        "destination_code": "11510101",
+        "population": 9913,
+        "weighted_minutes": 1434468.8135483726,
+        "minutes": 144.705822006292
+      },
+      {
+        "origin": "Bni Mansour",
+        "origin_code": "11511103",
+        "destination": "Chefchaouen",
+        "destination_code": "11510101",
+        "population": 9359,
+        "weighted_minutes": 2073791.3098969895,
+        "minutes": 221.58257398194138
+      },
+      {
+        "origin": "Malloussa",
+        "origin_code": "12270509",
+        "destination": "Tanger",
+        "destination_code": "1511010",
+        "population": 8599,
+        "weighted_minutes": 506437.3612805009,
+        "minutes": 58.89491351093161
+      },
+      {
+        "origin": "Bni Bouzra",
+        "origin_code": "11510701",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 8360,
+        "weighted_minutes": 1855903.5195509582,
+        "minutes": 221.99802865442084
+      },
+      {
+        "origin": "Anjra",
+        "origin_code": "12270305",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 8197,
+        "weighted_minutes": 677553.9258081577,
+        "minutes": 82.65876855046452
+      },
+      {
+        "origin": "Jouamaa",
+        "origin_code": "12270311",
+        "destination": "Tanger",
+        "destination_code": "1511010",
+        "population": 7833,
+        "weighted_minutes": 460919.73528927064,
+        "minutes": 58.843321242087406
+      },
+      {
+        "origin": "Al Hamra",
+        "origin_code": "15710501",
+        "destination": "Chefchaouen",
+        "destination_code": "11510101",
+        "population": 7638,
+        "weighted_minutes": 474317.160469062,
+        "minutes": 62.09965442119167
+      },
+      {
+        "origin": "Rissana Chamalia",
+        "origin_code": "13311107",
+        "destination": "Larache",
+        "destination_code": "13310103",
+        "population": 7582,
+        "weighted_minutes": 517408.9335561724,
+        "minutes": 68.24174802903883
+      },
+      {
+        "origin": "Tamsaout",
+        "origin_code": "10510925",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 7538,
+        "weighted_minutes": 2324674.968194253,
+        "minutes": 308.3941321563084
+      },
+      {
+        "origin": "Bni Darkoul",
+        "origin_code": "11510503",
+        "destination": "Chefchaouen",
+        "destination_code": "11510101",
+        "population": 7515,
+        "weighted_minutes": 646320.7722259983,
+        "minutes": 86.00409477391861
+      },
+      {
+        "origin": "Souk Kdim",
+        "origin_code": "15710319",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 7318,
+        "weighted_minutes": 461136.61642867315,
+        "minutes": 63.01402246907258
+      },
+      {
+        "origin": "Bni Faghloum",
+        "origin_code": "11510505",
+        "destination": "Chefchaouen",
+        "destination_code": "11510101",
+        "population": 7147,
+        "weighted_minutes": 974538.7750118388,
+        "minutes": 136.35634182339984
+      },
+      {
+        "origin": "Oued Malha",
+        "origin_code": "11510621",
+        "destination": "Chefchaouen",
+        "destination_code": "11510101",
+        "population": 6993,
+        "weighted_minutes": 979651.8463001696,
+        "minutes": 140.09035411127837
+      },
+      {
+        "origin": "Sidi Boutmim",
+        "origin_code": "10510719",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 6924,
+        "weighted_minutes": 1099479.5618777394,
+        "minutes": 158.7925421544973
+      },
+      {
+        "origin": "Rissana Janoubia",
+        "origin_code": "13311109",
+        "destination": "Larache",
+        "destination_code": "13310103",
+        "population": 6277,
+        "weighted_minutes": 471020.68704288645,
+        "minutes": 75.03914083843978
+      },
+      {
+        "origin": "Mallalienne",
+        "origin_code": "15710315",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 5887,
+        "weighted_minutes": 347965.5988332337,
+        "minutes": 59.10745691069028
+      },
+      {
+        "origin": "Sahtryine",
+        "origin_code": "15710321",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 5787,
+        "weighted_minutes": 251605.0903706538,
+        "minutes": 43.47763787293137
+      },
+      {
+        "origin": "Bni Rzine",
+        "origin_code": "11510909",
+        "destination": "Chefchaouen",
+        "destination_code": "11510101",
+        "population": 5354,
+        "weighted_minutes": 1225465.3636358667,
+        "minutes": 228.8878153970614
+      },
+      {
+        "origin": "Ksar Bjir",
+        "origin_code": "13310703",
+        "destination": "Ksar El Kebir",
+        "destination_code": "13310101",
+        "population": 5161,
+        "weighted_minutes": 133259.7367643846,
+        "minutes": 25.82052640270967
+      },
+      {
+        "origin": "Sahel",
+        "origin_code": "13311111",
+        "destination": "Larache",
+        "destination_code": "13310103",
+        "population": 5151,
+        "weighted_minutes": 212334.05793227005,
+        "minutes": 41.22190990725491
+      },
+      {
+        "origin": "Ksar El Majaz",
+        "origin_code": "12270313",
+        "destination": "Tanger",
+        "destination_code": "1511010",
+        "population": 5124,
+        "weighted_minutes": 502146.5790149376,
+        "minutes": 97.99894204038596
+      },
+      {
+        "origin": "Ait Youssef Ou Ali",
+        "origin_code": "10511303",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 5056,
+        "weighted_minutes": 95733.98581898655,
+        "minutes": 18.934728207869174
+      },
+      {
+        "origin": "Bni Garfett",
+        "origin_code": "13310905",
+        "destination": "Larache",
+        "destination_code": "13310103",
+        "population": 4943,
+        "weighted_minutes": 573705.6614994161,
+        "minutes": 116.0642649199709
+      },
+      {
+        "origin": "Zaitoune",
+        "origin_code": "15710523",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 4851,
+        "weighted_minutes": 269905.6981981743,
+        "minutes": 55.63918742489678
+      },
+      {
+        "origin": "Azla",
+        "origin_code": "15710507",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 4820,
+        "weighted_minutes": 303967.02683729853,
+        "minutes": 63.06369851396235
+      },
+      {
+        "origin": "Ketama",
+        "origin_code": "10510915",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 4713,
+        "weighted_minutes": 1311204.3663375976,
+        "minutes": 278.2101350175255
+      },
+      {
+        "origin": "Bni Ahmed Gharbia",
+        "origin_code": "11510607",
+        "destination": "Chefchaouen",
+        "destination_code": "11510101",
+        "population": 4683,
+        "weighted_minutes": 854837.177290826,
+        "minutes": 182.5405033719466
+      },
+      {
+        "origin": "Bni Gmil Maksouline",
+        "origin_code": "10510305",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 4667,
+        "weighted_minutes": 824409.569009888,
+        "minutes": 176.64657574670838
+      },
+      {
+        "origin": "Taghramt",
+        "origin_code": "12270321",
+        "destination": "Tanger",
+        "destination_code": "1511010",
+        "population": 4587,
+        "weighted_minutes": 550161.4133175131,
+        "minutes": 119.93926603826316
+      },
+      {
+        "origin": "Oulad Ouchih",
+        "origin_code": "13311103",
+        "destination": "Ksar El Kebir",
+        "destination_code": "13310101",
+        "population": 4480,
+        "weighted_minutes": 116159.60300865548,
+        "minutes": 25.928482814432027
+      },
+      {
+        "origin": "Ait Kamra",
+        "origin_code": "10511101",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 4374,
+        "weighted_minutes": 162192.5333098882,
+        "minutes": 37.0810547119086
+      },
+      {
+        "origin": "Sidi Lyamani",
+        "origin_code": "15110313",
+        "destination": "Larache",
+        "destination_code": "13310103",
+        "population": 4355,
+        "weighted_minutes": 316738.8796640859,
+        "minutes": 72.72993792516324
+      },
+      {
+        "origin": "Boujedyane",
+        "origin_code": "13310701",
+        "destination": "Ksar El Kebir",
+        "destination_code": "13310101",
+        "population": 4258,
+        "weighted_minutes": 379895.11500465515,
+        "minutes": 89.21914396539576
+      },
+      {
+        "origin": "Saddina",
+        "origin_code": "15710317",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 4247,
+        "weighted_minutes": 233223.05437779267,
+        "minutes": 54.91477616618617
+      },
+      {
+        "origin": "Souk Tolba",
+        "origin_code": "13311113",
+        "destination": "Ksar El Kebir",
+        "destination_code": "13310101",
+        "population": 4115,
+        "weighted_minutes": 181234.42814355087,
+        "minutes": 44.04238837024322
+      },
+      {
+        "origin": "Bni Ahmed Cherqia",
+        "origin_code": "11510605",
+        "destination": "Chefchaouen",
+        "destination_code": "11510101",
+        "population": 4110,
+        "weighted_minutes": 682816.4199791731,
+        "minutes": 166.13538199006646
+      },
+      {
+        "origin": "Senada",
+        "origin_code": "10510307",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 3952,
+        "weighted_minutes": 377010.93726834544,
+        "minutes": 95.3975043695206
+      },
+      {
+        "origin": "Bni Salah",
+        "origin_code": "11510507",
+        "destination": "Chefchaouen",
+        "destination_code": "11510101",
+        "population": 3921,
+        "weighted_minutes": 481787.4933830397,
+        "minutes": 122.87362748866099
+      },
+      {
+        "origin": "Derdara",
+        "origin_code": "11510509",
+        "destination": "Chefchaouen",
+        "destination_code": "11510101",
+        "population": 3919,
+        "weighted_minutes": 208991.82912133442,
+        "minutes": 53.32784616517847
+      },
+      {
+        "origin": "Souk L'qolla",
+        "origin_code": "13310711",
+        "destination": "Chefchaouen",
+        "destination_code": "11510101",
+        "population": 3839,
+        "weighted_minutes": 702886.8570643777,
+        "minutes": 183.091132342896
+      },
+      {
+        "origin": "Asjen",
+        "origin_code": "14050903",
+        "destination": "Ksar El Kebir",
+        "destination_code": "13310101",
+        "population": 3826,
+        "weighted_minutes": 548741.0611824952,
+        "minutes": 143.4242188140343
+      },
+      {
+        "origin": "Ayacha",
+        "origin_code": "13310901",
+        "destination": "Larache",
+        "destination_code": "13310103",
+        "population": 3779,
+        "weighted_minutes": 462921.4217618104,
+        "minutes": 122.49839157496967
+      },
+      {
+        "origin": "Bni Smih",
+        "origin_code": "11510911",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 3775,
+        "weighted_minutes": 943511.9287257459,
+        "minutes": 249.936934761787
+      },
+      {
+        "origin": "Zaouiat Sidi Kacem",
+        "origin_code": "15710525",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 3725,
+        "weighted_minutes": 411826.664538108,
+        "minutes": 110.5574938357337
+      },
+      {
+        "origin": "Rissana Janoubia",
+        "origin_code": "13311109",
+        "destination": "Ksar El Kebir",
+        "destination_code": "13310101",
+        "population": 3720,
+        "weighted_minutes": 214701.69840051734,
+        "minutes": 57.715510322719716
+      },
+      {
+        "origin": "Sahel Chamali",
+        "origin_code": "15110311",
+        "destination": "Larache",
+        "destination_code": "13310103",
+        "population": 3677,
+        "weighted_minutes": 288915.1752905216,
+        "minutes": 78.57361307873853
+      },
+      {
+        "origin": "Bni Bchir",
+        "origin_code": "10510707",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 3573,
+        "weighted_minutes": 835320.1580888194,
+        "minutes": 233.7867780825131
+      },
+      {
+        "origin": "Zinat",
+        "origin_code": "15710527",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 3457,
+        "weighted_minutes": 216669.24895839897,
+        "minutes": 62.67551314966704
+      },
+      {
+        "origin": "Tatoft",
+        "origin_code": "13310715",
+        "destination": "Ksar El Kebir",
+        "destination_code": "13310101",
+        "population": 3440,
+        "weighted_minutes": 203095.4929085204,
+        "minutes": 59.03938747340709
+      },
+      {
+        "origin": "Fifi",
+        "origin_code": "11510511",
+        "destination": "Chefchaouen",
+        "destination_code": "11510101",
+        "population": 3381,
+        "weighted_minutes": 416637.87122810946,
+        "minutes": 123.22918403670792
+      },
+      {
+        "origin": "M'tioua",
+        "origin_code": "11510917",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 3333,
+        "weighted_minutes": 661312.6695665321,
+        "minutes": 198.41364223418304
+      },
+      {
+        "origin": "Mansoura",
+        "origin_code": "11510615",
+        "destination": "Chefchaouen",
+        "destination_code": "11510101",
+        "population": 3294,
+        "weighted_minutes": 630457.4204303429,
+        "minutes": 191.3956953340446
+      },
+      {
+        "origin": "Ouaouzgane",
+        "origin_code": "11510919",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 3234,
+        "weighted_minutes": 744364.3480421479,
+        "minutes": 230.1683203593531
+      },
+      {
+        "origin": "Bni Ahmed Imoukzan",
+        "origin_code": "10510703",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 3210,
+        "weighted_minutes": 757673.0162441942,
+        "minutes": 236.0352075527085
+      },
+      {
+        "origin": "Had Al Gharbia",
+        "origin_code": "15110315",
+        "destination": "Tanger",
+        "destination_code": "1511010",
+        "population": 3188,
+        "weighted_minutes": 309648.95002939797,
+        "minutes": 97.1295326315552
+      },
+      {
+        "origin": "Tanaqoub",
+        "origin_code": "11510515",
+        "destination": "Chefchaouen",
+        "destination_code": "11510101",
+        "population": 3137,
+        "weighted_minutes": 331605.0889813258,
+        "minutes": 105.70771086430533
+      },
+      {
+        "origin": "Moulay Ahmed Cherif",
+        "origin_code": "10510917",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 3107,
+        "weighted_minutes": 566493.9576165173,
+        "minutes": 182.32827731461774
+      },
+      {
+        "origin": "Laaouama",
+        "origin_code": "15110517",
+        "destination": "Tanger",
+        "destination_code": "1511010",
+        "population": 3097,
+        "weighted_minutes": 124429.98391404342,
+        "minutes": 40.17758602326232
+      },
+      {
+        "origin": "Nekkour",
+        "origin_code": "10511319",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 3052,
+        "weighted_minutes": 154716.15736249965,
+        "minutes": 50.693367418905524
+      },
+      {
+        "origin": "Bni Gmil",
+        "origin_code": "10510303",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 3046,
+        "weighted_minutes": 438539.7883440036,
+        "minutes": 143.97235336310032
+      },
+      {
+        "origin": "Rouadi",
+        "origin_code": "10511121",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 2988,
+        "weighted_minutes": 220971.2297363501,
+        "minutes": 73.9528881313086
+      },
+      {
+        "origin": "Ain Lahsan",
+        "origin_code": "15710301",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 2973,
+        "weighted_minutes": 167379.42244865058,
+        "minutes": 56.29983937055183
+      },
+      {
+        "origin": "Bni Arouss",
+        "origin_code": "13310903",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 2960,
+        "weighted_minutes": 506986.37312486814,
+        "minutes": 171.27918010975276
+      },
+      {
+        "origin": "Bni Abdellah",
+        "origin_code": "10511107",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 2916,
+        "weighted_minutes": 205847.69101029157,
+        "minutes": 70.59248662904375
+      },
+      {
+        "origin": "Laghdir",
+        "origin_code": "11510513",
+        "destination": "Chefchaouen",
+        "destination_code": "11510101",
+        "population": 2847,
+        "weighted_minutes": 195897.32522606867,
+        "minutes": 68.80833341273926
+      },
+      {
+        "origin": "Bni Harchen",
+        "origin_code": "15710307",
+        "destination": "Tanger",
+        "destination_code": "1511010",
+        "population": 2844,
+        "weighted_minutes": 274497.2599808759,
+        "minutes": 96.51802390326156
+      },
+      {
+        "origin": "Had Al Gharbia",
+        "origin_code": "15110315",
+        "destination": "Larache",
+        "destination_code": "13310103",
+        "population": 2820,
+        "weighted_minutes": 290214.8586592637,
+        "minutes": 102.91307044654741
+      },
+      {
+        "origin": "Al Oued",
+        "origin_code": "15710505",
+        "destination": "Chefchaouen",
+        "destination_code": "11510101",
+        "population": 2818,
+        "weighted_minutes": 153211.72890421352,
+        "minutes": 54.368959866647806
+      },
+      {
+        "origin": "Souaken",
+        "origin_code": "13311112",
+        "destination": "Ksar El Kebir",
+        "destination_code": "13310101",
+        "population": 2759,
+        "weighted_minutes": 98740.32311288825,
+        "minutes": 35.78844621706714
+      },
+      {
+        "origin": "Zarkt",
+        "origin_code": "10510727",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 2636,
+        "weighted_minutes": 438692.26139131107,
+        "minutes": 166.4234679026218
+      },
+      {
+        "origin": "Sebt Azzinate",
+        "origin_code": "15110505",
+        "destination": "Tanger",
+        "destination_code": "1511010",
+        "population": 2631,
+        "weighted_minutes": 200591.96104662414,
+        "minutes": 76.24171837575985
+      },
+      {
+        "origin": "Belyounech",
+        "origin_code": "15730109",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 2578,
+        "weighted_minutes": 303213.0977795196,
+        "minutes": 117.61563141176092
+      },
+      {
+        "origin": "Imrabten",
+        "origin_code": "10511313",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 2529,
+        "weighted_minutes": 189591.25293506277,
+        "minutes": 74.96688530449299
+      },
+      {
+        "origin": "Allyene",
+        "origin_code": "15730107",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 2498,
+        "weighted_minutes": 289301.0866653881,
+        "minutes": 115.81308513426264
+      },
+      {
+        "origin": "Bni Ammart",
+        "origin_code": "10510705",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 2487,
+        "weighted_minutes": 549728.8857133022,
+        "minutes": 221.04096731536075
+      },
+      {
+        "origin": "Issaguen",
+        "origin_code": "10510913",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 2472,
+        "weighted_minutes": 574783.4294415944,
+        "minutes": 232.5175685443343
+      },
+      {
+        "origin": "Steha",
+        "origin_code": "11510707",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 2421,
+        "weighted_minutes": 465486.1825815708,
+        "minutes": 192.27021172307758
+      },
+      {
+        "origin": "Bni Bounsar",
+        "origin_code": "10510711",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 2314,
+        "weighted_minutes": 476616.30958214204,
+        "minutes": 205.97074744258515
+      },
+      {
+        "origin": "Zaaroura",
+        "origin_code": "13310915",
+        "destination": "Ksar El Kebir",
+        "destination_code": "13310101",
+        "population": 2289,
+        "weighted_minutes": 323065.5937820798,
+        "minutes": 141.1383109576583
+      },
+      {
+        "origin": "Bni Bouchibet",
+        "origin_code": "10510909",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 2284,
+        "weighted_minutes": 668488.4901621735,
+        "minutes": 292.6832268661005
+      },
+      {
+        "origin": "Talambote",
+        "origin_code": "11510709",
+        "destination": "Chefchaouen",
+        "destination_code": "11510101",
+        "population": 2198,
+        "weighted_minutes": 127247.40130245901,
+        "minutes": 57.89235728046361
+      },
+      {
+        "origin": "Dar Chaoui",
+        "origin_code": "15110507",
+        "destination": "Tanger",
+        "destination_code": "1511010",
+        "population": 2121,
+        "weighted_minutes": 187703.96107178004,
+        "minutes": 88.497860005554
+      },
+      {
+        "origin": "Bni Leit",
+        "origin_code": "15710513",
+        "destination": "Chefchaouen",
+        "destination_code": "11510101",
+        "population": 2110,
+        "weighted_minutes": 174484.52391959264,
+        "minutes": 82.69408716568371
+      },
+      {
+        "origin": "Bni Hadifa",
+        "origin_code": "10511109",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 2108,
+        "weighted_minutes": 230204.26095723148,
+        "minutes": 109.20505738009084
+      },
+      {
+        "origin": "Louta",
+        "origin_code": "10511317",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 2035,
+        "weighted_minutes": 95792.3396508318,
+        "minutes": 47.07240277682152
+      },
+      {
+        "origin": "Bni Boufrah",
+        "origin_code": "10510301",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 2029,
+        "weighted_minutes": 240706.14827359433,
+        "minutes": 118.63289712843486
+      },
+      {
+        "origin": "Arbaa Taourirt",
+        "origin_code": "10511305",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 1961,
+        "weighted_minutes": 255338.4761786314,
+        "minutes": 130.2082999381088
+      },
+      {
+        "origin": "Bghaghza",
+        "origin_code": "15710305",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 1925,
+        "weighted_minutes": 244506.14642564312,
+        "minutes": 127.01617996137306
+      },
+      {
+        "origin": "Al Manzla",
+        "origin_code": "15110501",
+        "destination": "Tanger",
+        "destination_code": "1511010",
+        "population": 1847,
+        "weighted_minutes": 187061.5967213341,
+        "minutes": 101.2786121934673
+      },
+      {
+        "origin": "Bni Idder",
+        "origin_code": "15710311",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 1817,
+        "weighted_minutes": 194706.5932743735,
+        "minutes": 107.15827918237397
+      },
+      {
+        "origin": "Taghzout",
+        "origin_code": "10510923",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 1744,
+        "weighted_minutes": 486650.51818927185,
+        "minutes": 279.0427283195366
+      },
+      {
+        "origin": "Zaouiat Sidi Kacem",
+        "origin_code": "15710525",
+        "destination": "Chefchaouen",
+        "destination_code": "11510101",
+        "population": 1715,
+        "weighted_minutes": 269323.0910384677,
+        "minutes": 157.03970322942723
+      },
+      {
+        "origin": "Sidi Bouzineb",
+        "origin_code": "10510721",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 1704,
+        "weighted_minutes": 355598.4410418543,
+        "minutes": 208.68453112784877
+      },
+      {
+        "origin": "Tazroute",
+        "origin_code": "13310913",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 1611,
+        "weighted_minutes": 238451.40171699153,
+        "minutes": 148.0145262054572
+      },
+      {
+        "origin": "Ain Lahsan",
+        "origin_code": "15710301",
+        "destination": "Tanger",
+        "destination_code": "1511010",
+        "population": 1582,
+        "weighted_minutes": 110785.42387587849,
+        "minutes": 70.02871294303318
+      },
+      {
+        "origin": "Dar Bni Karrich",
+        "origin_code": "15710517",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 1559,
+        "weighted_minutes": 18302.12773370881,
+        "minutes": 11.739658584803598
+      },
+      {
+        "origin": "Zaouiat Sidi Abdelkader",
+        "origin_code": "10511125",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 1501,
+        "weighted_minutes": 247646.36967691808,
+        "minutes": 164.98758805923921
+      },
+      {
+        "origin": "Tassift",
+        "origin_code": "11510711",
+        "destination": "Chefchaouen",
+        "destination_code": "11510101",
+        "population": 1401,
+        "weighted_minutes": 126177.847497979,
+        "minutes": 90.06270342468166
+      },
+      {
+        "origin": "Jbel Lahbib",
+        "origin_code": "15710309",
+        "destination": "Tanger",
+        "destination_code": "1511010",
+        "population": 1314,
+        "weighted_minutes": 160590.19618840935,
+        "minutes": 122.21476117839372
+      },
+      {
+        "origin": "Izemmouren",
+        "origin_code": "10511115",
+        "destination": "Al Hoceima",
+        "destination_code": "10510101",
+        "population": 1216,
+        "weighted_minutes": 29750.98127028583,
+        "minutes": 24.466267492011372
+      },
+      {
+        "origin": "Bni Garfett",
+        "origin_code": "13310905",
+        "destination": "Ksar El Kebir",
+        "destination_code": "13310101",
+        "population": 1202,
+        "weighted_minutes": 118772.44744427591,
+        "minutes": 98.81235228309144
+      },
+      {
+        "origin": "Al Hamra",
+        "origin_code": "15710501",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 1089,
+        "weighted_minutes": 54626.13439762771,
+        "minutes": 50.161739575415716
+      },
+      {
+        "origin": "Bni Smih",
+        "origin_code": "11510911",
+        "destination": "Chefchaouen",
+        "destination_code": "11510101",
+        "population": 1066,
+        "weighted_minutes": 279731.27696250944,
+        "minutes": 262.41207970216647
+      },
+      {
+        "origin": "Zouada",
+        "origin_code": "13310717",
+        "destination": "Larache",
+        "destination_code": "13310103",
+        "population": 1057,
+        "weighted_minutes": 60757.2614912737,
+        "minutes": 57.48085287726934
+      },
+      {
+        "origin": "Issaguen",
+        "origin_code": "10510913",
+        "destination": "Chefchaouen",
+        "destination_code": "11510101",
+        "population": 1021,
+        "weighted_minutes": 223114.11277891297,
+        "minutes": 218.52508597347008
+      },
+      {
+        "origin": "Tifarouine",
+        "origin_code": "10511323",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 973,
+        "weighted_minutes": 99837.05150029217,
+        "minutes": 102.60745272383573
+      },
+      {
+        "origin": "Chakrane",
+        "origin_code": "10511311",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 941,
+        "weighted_minutes": 161848.31576953246,
+        "minutes": 171.99608477102282
+      },
+      {
+        "origin": "Amtar",
+        "origin_code": "11510901",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 835,
+        "weighted_minutes": 234125.24475420668,
+        "minutes": 280.3895146756966
+      },
+      {
+        "origin": "Sidi Ahmed Cherif",
+        "origin_code": "14051311",
+        "destination": "Ksar El Kebir",
+        "destination_code": "13310101",
+        "population": 823,
+        "weighted_minutes": 234014.48126728475,
+        "minutes": 284.34323361759994
+      },
+      {
+        "origin": "Tizgane",
+        "origin_code": "11510713",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 814,
+        "weighted_minutes": 125048.319880903,
+        "minutes": 153.62201459570394
+      },
+      {
+        "origin": "Bni Harchen",
+        "origin_code": "15710307",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 801,
+        "weighted_minutes": 79904.21697511262,
+        "minutes": 99.75557674795583
+      },
+      {
+        "origin": "Taghramt",
+        "origin_code": "12270321",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 776,
+        "weighted_minutes": 88871.25263166483,
+        "minutes": 114.52481009235159
+      },
+      {
+        "origin": "Amtar",
+        "origin_code": "11510901",
+        "destination": "Ait Youssef Ou Ali",
+        "destination_code": "10511303",
+        "population": 735,
+        "weighted_minutes": 201833.04445645097,
+        "minutes": 274.6027815734027
+      },
+      {
+        "origin": "Anjra",
+        "origin_code": "12270305",
+        "destination": "Tanger",
+        "destination_code": "1511010",
+        "population": 719,
+        "weighted_minutes": 90354.7761695395,
+        "minutes": 125.66728257237762
+      },
+      {
+        "origin": "Zaaroura",
+        "origin_code": "13310915",
+        "destination": "Larache",
+        "destination_code": "13310103",
+        "population": 699,
+        "weighted_minutes": 99719.16570486124,
+        "minutes": 142.65975065073138
+      },
+      {
+        "origin": "Bni Selmane",
+        "origin_code": "11511105",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 687,
+        "weighted_minutes": 148755.85780903383,
+        "minutes": 216.5296329098018
+      },
+      {
+        "origin": "Al Kharroub",
+        "origin_code": "15710303",
+        "destination": "Tanger",
+        "destination_code": "1511010",
+        "population": 651,
+        "weighted_minutes": 104882.28236074194,
+        "minutes": 161.1094967138893
+      },
+      {
+        "origin": "Amtar",
+        "origin_code": "11510901",
+        "destination": "Chefchaouen",
+        "destination_code": "11510101",
+        "population": 643,
+        "weighted_minutes": 188524.0515571928,
+        "minutes": 293.1944814264274
+      },
+      {
+        "origin": "Brikcha",
+        "origin_code": "14050905",
+        "destination": "Chefchaouen",
+        "destination_code": "11510101",
+        "population": 602,
+        "weighted_minutes": 77079.2852334207,
+        "minutes": 128.03867978973537
+      },
+      {
+        "origin": "Aquouass Briech",
+        "origin_code": "15110303",
+        "destination": "Tanger",
+        "destination_code": "1511010",
+        "population": 561,
+        "weighted_minutes": 42839.38575707766,
+        "minutes": 76.36254145646642
+      },
+      {
+        "origin": "Asjen",
+        "origin_code": "14050903",
+        "destination": "Chefchaouen",
+        "destination_code": "11510101",
+        "population": 536,
+        "weighted_minutes": 85885.92787356232,
+        "minutes": 160.23494006261626
+      },
+      {
+        "origin": "Bghaghza",
+        "origin_code": "15710305",
+        "destination": "Tanger",
+        "destination_code": "1511010",
+        "population": 509,
+        "weighted_minutes": 68102.62540555127,
+        "minutes": 133.7969064942068
+      },
+      {
+        "origin": "Ouaouzgane",
+        "origin_code": "11510919",
+        "destination": "Chefchaouen",
+        "destination_code": "11510101",
+        "population": 502,
+        "weighted_minutes": 131603.6811286943,
+        "minutes": 262.1587273479966
+      },
+      {
+        "origin": "Bni Arouss",
+        "origin_code": "13310903",
+        "destination": "Ksar El Kebir",
+        "destination_code": "13310101",
+        "population": 495,
+        "weighted_minutes": 85424.7528762674,
+        "minutes": 172.57525833589375
+      },
+      {
+        "origin": "Oulad Ali Mansour",
+        "origin_code": "15710519",
+        "destination": "Chefchaouen",
+        "destination_code": "11510101",
+        "population": 474,
+        "weighted_minutes": 56728.38216539865,
+        "minutes": 119.68013115063007
+      },
+      {
+        "origin": "Zaaroura",
+        "origin_code": "13310915",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 426,
+        "weighted_minutes": 92157.26030032003,
+        "minutes": 216.33159694910808
+      },
+      {
+        "origin": "Tamsaout",
+        "origin_code": "10510925",
+        "destination": "Chefchaouen",
+        "destination_code": "11510101",
+        "population": 421,
+        "weighted_minutes": 110652.61270867841,
+        "minutes": 262.8328092842718
+      },
+      {
+        "origin": "Tazroute",
+        "origin_code": "13310913",
+        "destination": "Chefchaouen",
+        "destination_code": "11510101",
+        "population": 419,
+        "weighted_minutes": 61430.523870967314,
+        "minutes": 146.6122288089912
+      },
+      {
+        "origin": "Ksar El Majaz",
+        "origin_code": "12270313",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 416,
+        "weighted_minutes": 42963.812334845396,
+        "minutes": 103.27839503568605
+      },
+      {
+        "origin": "Bni Said",
+        "origin_code": "15710515",
+        "destination": "Chefchaouen",
+        "destination_code": "11510101",
+        "population": 384,
+        "weighted_minutes": 53254.97977224627,
+        "minutes": 138.68484315689133
+      },
+      {
+        "origin": "Al Kharroub",
+        "origin_code": "15710303",
+        "destination": "Larache",
+        "destination_code": "13310103",
+        "population": 336,
+        "weighted_minutes": 60619.16945833119,
+        "minutes": 180.41419481646187
+      },
+      {
+        "origin": "Souk L'qolla",
+        "origin_code": "13310711",
+        "destination": "Ksar El Kebir",
+        "destination_code": "13310101",
+        "population": 315,
+        "weighted_minutes": 40376.92415948355,
+        "minutes": 128.1807116174081
+      },
+      {
+        "origin": "Zaaroura",
+        "origin_code": "13310915",
+        "destination": "Chefchaouen",
+        "destination_code": "11510101",
+        "population": 301,
+        "weighted_minutes": 58300.23268980905,
+        "minutes": 193.68848069704003
+      },
+      {
+        "origin": "Moqrissat",
+        "origin_code": "14050909",
+        "destination": "Chefchaouen",
+        "destination_code": "11510101",
+        "population": 207,
+        "weighted_minutes": 30030.842082057738,
+        "minutes": 145.07653179738037
+      },
+      {
+        "origin": "Bni Said",
+        "origin_code": "15710515",
+        "destination": "Dar Bni Karrich",
+        "destination_code": "15710517",
+        "population": 186,
+        "weighted_minutes": 27094.725835812227,
+        "minutes": 145.67056900974316
+      },
+      {
+        "origin": "Jbel Lahbib",
+        "origin_code": "15710309",
+        "destination": "Larache",
+        "destination_code": "13310103",
+        "population": 183,
+        "weighted_minutes": 27546.368460313428,
+        "minutes": 150.5266036082701
+      },
+      {
+        "origin": "Zghira",
+        "origin_code": "14051319",
+        "destination": "Ksar El Kebir",
+        "destination_code": "13310101",
+        "population": 142,
+        "weighted_minutes": 39401.54953329529,
+        "minutes": 277.4757009386992
+      }
+    ]
+  }
+]

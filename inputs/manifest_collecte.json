@@ -1,0 +1,225 @@
+[
+  {
+    "url": "https://www.hcp.ma/region-tanger/Population-et-menages-par-douars-selon-les-resultats-du-RGPH-de-2024_a744.html",
+    "final_url": "https://www.hcp.ma/region-tanger/Population-et-menages-par-douars-selon-les-resultats-du-RGPH-de-2024_a744.html",
+    "file": "hcp_douars.html",
+    "bytes": 40603,
+    "sha256": "c96784e2ea2f225a740999365b38c32789b081ed1b75f77ea447902981bbf441",
+    "content_type": "text/html; charset=UTF-8",
+    "retrieved_utc": "2026-11-22T17:46:33Z"
+  },
+  {
+    "url": "https://www.hcp.ma/region-tanger/attachment/2814273/",
+    "final_url": "https://www.hcp.ma/region-tanger/attachment/2814273/",
+    "file": "hcp_douars.xlsx",
+    "bytes": 1181940,
+    "sha256": "9602db7adcc69c3c9a1ef397fb14f6f77f301d9aafee42faba338f4205b52a04",
+    "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+    "retrieved_utc": "2026-11-22T17:46:33Z"
+  },
+  {
+    "url": "https://www.hcp.ma/region-tanger/Indicateurs-demographiques-et-socioeconomiques-de-la-region-TTA-a-partir-du-RGPH-2024_a680.html",
+    "final_url": "https://www.hcp.ma/region-tanger/Indicateurs-demographiques-et-socioeconomiques-de-la-region-TTA-a-partir-du-RGPH-2024_a680.html",
+    "file": "hcp_indicateurs.html",
+    "bytes": 38980,
+    "sha256": "209af4b3300a2608d0abefb54e6dc653f1abaee4b207acd59c7df8632a807223",
+    "content_type": "text/html; charset=UTF-8",
+    "retrieved_utc": "2026-11-22T17:46:33Z"
+  },
+  {
+    "url": "https://www.hcp.ma/region-tanger/attachment/2680158/",
+    "final_url": "https://www.hcp.ma/region-tanger/attachment/2680158/",
+    "file": "hcp_indicateurs.xlsx",
+    "bytes": 823779,
+    "sha256": "51e2c80e0fa7b1a3d498a0cc699b560a8cff4f90a61c10415762b7fc9990969c",
+    "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+    "retrieved_utc": "2026-11-22T17:46:34Z"
+  },
+  {
+    "url": "https://data.gov.ma/data/api/3/action/package_search?q=organization:ministere-de-la-sante&rows=50",
+    "final_url": "https://data.gov.ma/data/api/3/action/package_search?q=organization:ministere-de-la-sante&rows=50",
+    "file": "catalogue_sante_main.json",
+    "bytes": 48977,
+    "sha256": "31c1e90b76f714e6c22f7c6acf7506580cac30c9a1e0f75f6e5dcad78d81f540",
+    "content_type": "application/json;charset=utf-8",
+    "retrieved_utc": "2026-11-22T17:46:34Z"
+  },
+  {
+    "url": "https://data.gov.ma/data/fr/dataset/2932e8a4-272c-4101-80ef-85519de47e7c/resource/17bc72a8-99b0-45ad-af61-10e06c58c4ba/download/liste-des-hopitaux-2025.xlsx",
+    "final_url": "https://data.gov.ma/data/fr/dataset/2932e8a4-272c-4101-80ef-85519de47e7c/resource/17bc72a8-99b0-45ad-af61-10e06c58c4ba/download/liste-des-hopitaux-2025.xlsx",
+    "file": "la-liste-des-hopitaux_0.xlsx",
+    "bytes": 17522,
+    "sha256": "4f1f5645b2f89165b5973e74094b6c3a25c63a51604d4a38a502875a996ef1d3",
+    "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+    "retrieved_utc": "2026-11-22T17:46:35Z"
+  },
+  {
+    "url": "https://data.gov.ma/data/fr/dataset/2932e8a4-272c-4101-80ef-85519de47e7c/resource/7ac78092-9ef1-4389-a54f-06ac95efae8e/download/repartition-des-hopitaux-par-region-et-province-2022.xlsx",
+    "final_url": "https://data.gov.ma/data/fr/dataset/2932e8a4-272c-4101-80ef-85519de47e7c/resource/7ac78092-9ef1-4389-a54f-06ac95efae8e/download/repartition-des-hopitaux-par-region-et-province-2022.xlsx",
+    "file": "la-liste-des-hopitaux_1.xls",
+    "bytes": 16315,
+    "sha256": "f13b26fc5bde2d762c3276542f8be978971467e998a2b033c2224e13c153ca1b",
+    "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+    "retrieved_utc": "2026-11-22T17:46:36Z"
+  },
+  {
+    "url": "https://data.gov.ma/data/fr/dataset/2932e8a4-272c-4101-80ef-85519de47e7c/resource/eedbf07a-29fb-4442-b504-37c152ba9402/download/etablissements-de-soins-de-sante-primaire-2024.xlsx",
+    "final_url": "https://data.gov.ma/data/fr/dataset/2932e8a4-272c-4101-80ef-85519de47e7c/resource/eedbf07a-29fb-4442-b504-37c152ba9402/download/etablissements-de-soins-de-sante-primaire-2024.xlsx",
+    "file": "la-liste-des-hopitaux_2.xlsx",
+    "bytes": 121895,
+    "sha256": "26ecbe11e6bf6fbcc1d9725db0f596dddf1bd7732bf0d913d8975639d9bbdbd6",
+    "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+    "retrieved_utc": "2026-11-22T17:46:37Z"
+  },
+  {
+    "url": "https://data.gov.ma/data/fr/dataset/a5853684-b12a-4108-acb1-4a5879cc91e1/resource/b7101f21-e9f4-45d4-bab6-d0e9bc58cd6d/download/infrastructures-privees-2025.xlsx",
+    "final_url": "https://data.gov.ma/data/fr/dataset/a5853684-b12a-4108-acb1-4a5879cc91e1/resource/b7101f21-e9f4-45d4-bab6-d0e9bc58cd6d/download/infrastructures-privees-2025.xlsx",
+    "file": "infrastructures-privees-2020_0.xlsx",
+    "bytes": 10091,
+    "sha256": "37d29f67eabc7dd7735839bb5923fb3c9c88e8054bd5b314861b484752e7d9e9",
+    "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+    "retrieved_utc": "2026-11-22T17:46:39Z"
+  },
+  {
+    "url": "https://data.gov.ma/data/fr/dataset/a5853684-b12a-4108-acb1-4a5879cc91e1/resource/233f1d5b-2e3d-4d95-9fe5-4b0df1d715de/download/infrastructures-privees-2024.xlsx",
+    "final_url": "https://data.gov.ma/data/fr/dataset/a5853684-b12a-4108-acb1-4a5879cc91e1/resource/233f1d5b-2e3d-4d95-9fe5-4b0df1d715de/download/infrastructures-privees-2024.xlsx",
+    "file": "infrastructures-privees-2020_1.xlsx",
+    "bytes": 9251,
+    "sha256": "aeb813a681e2dfbe30b2783dbc72fa97514558eea5d20729f7c2a11fc6820dd3",
+    "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+    "retrieved_utc": "2026-11-22T17:46:41Z"
+  },
+  {
+    "url": "https://data.gov.ma/data/fr/dataset/a5853684-b12a-4108-acb1-4a5879cc91e1/resource/280f655a-9326-46a6-9ad5-3768b9ed5e0a/download/infrastructures-privees-2022.xlsx",
+    "final_url": "https://data.gov.ma/data/fr/dataset/a5853684-b12a-4108-acb1-4a5879cc91e1/resource/280f655a-9326-46a6-9ad5-3768b9ed5e0a/download/infrastructures-privees-2022.xlsx",
+    "file": "infrastructures-privees-2020_2.xlsx",
+    "bytes": 9190,
+    "sha256": "b4866e9de41aefaccc70d6c0598e3e1ce7e62ff3ea1037140ed7663c99c2e601",
+    "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+    "retrieved_utc": "2026-11-22T17:46:42Z"
+  },
+  {
+    "url": "https://data.gov.ma/data/fr/dataset/0977885b-7596-4499-9880-bf9f375e3c72/resource/9468f3c1-8721-401e-8ed3-bb2ea693f297/download/essp-2025.xlsx",
+    "final_url": "https://data.gov.ma/data/fr/dataset/0977885b-7596-4499-9880-bf9f375e3c72/resource/9468f3c1-8721-401e-8ed3-bb2ea693f297/download/essp-2025.xlsx",
+    "file": "repartition-des-etablissements-de-soins-de-sante-primaire-par-categorie-2020_0.xlsx",
+    "bytes": 115783,
+    "sha256": "b8fb8f60e610b218480f332cc348c7b17b058a62abd123eaf2c731a8270dfb82",
+    "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+    "retrieved_utc": "2026-11-22T17:46:43Z"
+  },
+  {
+    "url": "https://data.gov.ma/data/fr/dataset/0977885b-7596-4499-9880-bf9f375e3c72/resource/f7e1d345-e95f-4438-aeb0-027153656695/download/repartition-des-hopitaux-par-region-et-province-2024.xlsx",
+    "final_url": "https://data.gov.ma/data/fr/dataset/0977885b-7596-4499-9880-bf9f375e3c72/resource/f7e1d345-e95f-4438-aeb0-027153656695/download/repartition-des-hopitaux-par-region-et-province-2024.xlsx",
+    "file": "repartition-des-etablissements-de-soins-de-sante-primaire-par-categorie-2020_1.xlsx",
+    "bytes": 16573,
+    "sha256": "b6f964ec53e180d710b84d9867b0222fe04cac2b756089e511022e494560c07c",
+    "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+    "retrieved_utc": "2026-11-22T17:46:44Z"
+  },
+  {
+    "url": "https://data.gov.ma/data/fr/dataset/0977885b-7596-4499-9880-bf9f375e3c72/resource/a7fd81b2-09d9-4691-98ff-cbc15464a0e1/download/etablissements-de-soins-de-sante-primaire-2022.xlsx",
+    "final_url": "https://data.gov.ma/data/fr/dataset/0977885b-7596-4499-9880-bf9f375e3c72/resource/a7fd81b2-09d9-4691-98ff-cbc15464a0e1/download/etablissements-de-soins-de-sante-primaire-2022.xlsx",
+    "file": "repartition-des-etablissements-de-soins-de-sante-primaire-par-categorie-2020_2.xlsx",
+    "bytes": 119881,
+    "sha256": "6f922b1a08e804a569ffb18c4773cf1db1fcaa9fec96c75415ab2a01553b994a",
+    "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+    "retrieved_utc": "2026-11-22T17:46:47Z"
+  },
+  {
+    "url": "https://data.gov.ma/data/fr/dataset/07861840-3919-43d6-a3ed-7d82ea9f7038/resource/dcf32088-3052-4cfa-9bb5-9dd5c2423fc7/download/repartition-des-hopitaux-par-region-et-province-2020.xlsx",
+    "final_url": "https://data.gov.ma/data/fr/dataset/07861840-3919-43d6-a3ed-7d82ea9f7038/resource/dcf32088-3052-4cfa-9bb5-9dd5c2423fc7/download/repartition-des-hopitaux-par-region-et-province-2020.xlsx",
+    "file": "liste-nominative-des-etablissements-hospitaliers-par-categorie-2020_0.xlsx",
+    "bytes": 17176,
+    "sha256": "6c10a71bc3bda9e49efc3bddb0699596e22ec0647fdf6ca11a614c5ab32b8496",
+    "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+    "retrieved_utc": "2026-11-22T17:46:49Z"
+  },
+  {
+    "url": "https://data.gov.ma/data/ar/dataset/2b54ba83-70a2-46f7-a541-43b83f6913d3/resource/ab5017f8-0529-49a3-8518-8a814522e804/download/agences-cnss-2011.xls",
+    "final_url": "https://data.gov.ma/data/ar/dataset/2b54ba83-70a2-46f7-a541-43b83f6913d3/resource/ab5017f8-0529-49a3-8518-8a814522e804/download/agences-cnss-2011.xls",
+    "file": "les-listes-des-agences-cnss_0.xls",
+    "bytes": 43008,
+    "sha256": "0520cab073935ee596646c60f0bd13df8a54abb9e00771f2a0dd08e7a2abc4a8",
+    "content_type": "application/vnd.ms-excel",
+    "retrieved_utc": "2026-11-22T17:46:51Z"
+  },
+  {
+    "url": "https://data.gov.ma/data/fr/dataset/0b957639-4a47-4db7-abf9-8cb7a0ce603b/resource/4a400757-4921-411f-a48a-70596e546933/download/offre-privees-2013.xls",
+    "final_url": "https://data.gov.ma/data/fr/dataset/0b957639-4a47-4db7-abf9-8cb7a0ce603b/resource/4a400757-4921-411f-a48a-70596e546933/download/offre-privees-2013.xls",
+    "file": "donnees-sur-l-offre-de-soins-privees_0.xls",
+    "bytes": 28160,
+    "sha256": "b30843f2b01c30a04a2c41a1a6b63f9774aad5e883181ee4c4baec46ef9560c8",
+    "content_type": "application/vnd.ms-excel",
+    "retrieved_utc": "2026-11-22T17:46:53Z"
+  },
+  {
+    "url": "https://data.gov.ma/data/fr/dataset/0e19504c-2f0f-4edc-9ad7-77e2bfa6c389/resource/5d171104-f1ab-402c-ad03-920f92f2717d/download/liste-des-centres-de-sante-2011.xls",
+    "final_url": "https://data.gov.ma/data/fr/dataset/0e19504c-2f0f-4edc-9ad7-77e2bfa6c389/resource/5d171104-f1ab-402c-ad03-920f92f2717d/download/liste-des-centres-de-sante-2011.xls",
+    "file": "liste-des-centres-de-sante-2011_0.xls",
+    "bytes": 299520,
+    "sha256": "e67028ffde84d4afba83dce0381bac7b1131bf53b7b7f50caf9a61a627c27483",
+    "content_type": "application/vnd.ms-excel",
+    "retrieved_utc": "2026-11-22T17:46:55Z"
+  },
+  {
+    "url": "https://data.gov.ma/data/fr/dataset/6d420f70-6e7d-4a31-95b6-61adfb308f4c/resource/b2b42ecf-6d0d-43df-a71d-1591f0dc5958/download/offre-de-soins-privees-ms-2013.xls",
+    "final_url": "https://data.gov.ma/data/fr/dataset/6d420f70-6e7d-4a31-95b6-61adfb308f4c/resource/b2b42ecf-6d0d-43df-a71d-1591f0dc5958/download/offre-de-soins-privees-ms-2013.xls",
+    "file": "offre-de-soins-privees_0.xls",
+    "bytes": 35328,
+    "sha256": "fb1202abd74d9d39ed2b490dead872fc617801722fb5d4bfe5ea07f4ab74255f",
+    "content_type": "application/vnd.ms-excel",
+    "retrieved_utc": "2026-11-22T17:46:58Z"
+  },
+  {
+    "url": "https://overpass-api.de/api/interpreter",
+    "file": "osm_services_lieux.json",
+    "error": "HTTP Error 406: Not Acceptable"
+  },
+  {
+    "url": "https://overpass-api.de/api/interpreter",
+    "file": "osm_limites.json",
+    "error": "HTTP Error 406: Not Acceptable"
+  },
+  {
+    "url": "https://data.gov.ma/data/api/3/action/package_search?q=%22%C3%A9tablissements+scolaires+publics%22&rows=20",
+    "final_url": "https://data.gov.ma/data/api/3/action/package_search?q=%22%C3%A9tablissements+scolaires+publics%22&rows=20",
+    "file": "catalogue_education.json",
+    "bytes": 12360,
+    "sha256": "644efad2210233d6acf196bc18ccd77665956d990bc13265a3127132170c8392",
+    "content_type": "application/json;charset=utf-8",
+    "query": null
+  },
+  {
+    "url": "https://data.gov.ma/data/fr/dataset/a1704cc3-5fcb-481f-bde1-79ad2349c0f7/resource/34a1382d-ebaf-44a5-989f-86c58800a811/download/liste-des-etablissements-publics-avril-2011-men-f.xls",
+    "final_url": "https://data.gov.ma/data/fr/dataset/a1704cc3-5fcb-481f-bde1-79ad2349c0f7/resource/34a1382d-ebaf-44a5-989f-86c58800a811/download/liste-des-etablissements-publics-avril-2011-men-f.xls",
+    "file": "education_liste-des-etablissements-scolaires-publics_0.csv",
+    "bytes": 1963008,
+    "sha256": "a0a7928870e64ab8478eb8cb10167563af845ce11b1ff9b2a384541e886f2580",
+    "content_type": "application/vnd.ms-excel",
+    "query": null
+  },
+  {
+    "url": "http://datagovma.webhi.net/data/fr/dataset/7e06a438-0126-4864-b1e3-c855435740e9/resource/e86535ee-ca2a-4e58-99d7-85cd664a3b58/download/etab-ensprimaire-public-men-2.xls",
+    "file": "education_listes-des-etablissements-scolaires-publics_0.xls",
+    "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+  },
+  {
+    "url": "http://datagovma.webhi.net/data/fr/dataset/7e06a438-0126-4864-b1e3-c855435740e9/resource/1188fc70-4223-468f-bbec-32f6244284e1/download/etab-ensseccollegial-public.xls",
+    "file": "education_listes-des-etablissements-scolaires-publics_1.xls",
+    "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+  },
+  {
+    "url": "https://download.geofabrik.de/africa/morocco-latest.osm.pbf",
+    "file": "morocco-latest.osm.pbf",
+    "bytes": 244732474,
+    "sha256": "f8f84215ae144ca4777b1c8b51c7f1360f1b432aeaec74e3edefbdba9ec8a78a",
+    "retrieved_utc": "2026-11-22T17:52:56Z"
+  },
+  {
+    "url": "https://download.geofabrik.de/africa/morocco-latest.osm.pbf",
+    "file": "morocco-latest.osm.pbf",
+    "bytes": 244732474,
+    "sha256": "f8f84215ae144ca4777b1c8b51c7f1360f1b432aeaec74e3edefbdba9ec8a78a",
+    "retrieved_utc": "2026-11-22T18:01:55Z"
+  }
+]

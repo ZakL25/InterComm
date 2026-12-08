@@ -1,0 +1,254 @@
+{
+  "douars_1": {
+    "rows": 3017,
+    "unique_codes": 3017,
+    "duplicates": 0,
+    "population": 1382463,
+    "households": 320093,
+    "communes_distinct_ar": 129,
+    "code_lengths": {
+      "12": 559,
+      "13": 2458
+    },
+    "suppressed_X_cells": 7631,
+    "null_population": 0,
+    "coordinates": false,
+    "provinces_ar": {
+      "الحسيمة": 559,
+      "شفشاون": 792,
+      "فحص - انجرة": 145,
+      "العرائش": 439,
+      "وزان": 509,
+      "طنجة - أصيلة": 149,
+      "تطوان": 406,
+      "المضيق - الفنيدق": 18
+    },
+    "fields": [
+      "code_douar_source",
+      "region_ar",
+      "province_ar",
+      "cercle_ar",
+      "commune_ar",
+      "fraction_ar",
+      "douar_ar",
+      "type_douar_ar",
+      "menages",
+      "population",
+      "pct_nationalite_marocaine",
+      "pct_nationalite_etrangere",
+      "pct_masculin",
+      "pct_feminin",
+      "pct_moins15",
+      "pct_15_59",
+      "pct_60plus",
+      "pct_etat_civil",
+      "population_15plus",
+      "pct_celibataire",
+      "pct_marie",
+      "pct_divorce",
+      "pct_veuf"
+    ]
+  },
+  "douars_2": {
+    "rows": 3017,
+    "unique_codes": 3017,
+    "duplicates": 0,
+    "population": 1382463,
+    "households": 320093,
+    "communes_distinct_ar": 129,
+    "code_lengths": {
+      "12": 559,
+      "13": 2458
+    },
+    "suppressed_X_cells": 8218,
+    "null_population": 0,
+    "coordinates": false,
+    "provinces_ar": {
+      "الحسيمة": 559,
+      "شفشاون": 792,
+      "فحص - انجرة": 145,
+      "العرائش": 439,
+      "وزان": 509,
+      "طنجة - أصيلة": 149,
+      "تطوان": 406,
+      "المضيق - الفنيدق": 18
+    },
+    "fields": [
+      "code_douar_source",
+      "region_ar",
+      "province_ar",
+      "cercle_ar",
+      "commune_ar",
+      "fraction_ar",
+      "douar_ar",
+      "type_douar_ar",
+      "menages",
+      "population",
+      "pct_villa",
+      "pct_appartement",
+      "pct_maison_traditionnelle",
+      "pct_maison_moderne",
+      "pct_sommaire",
+      "pct_rural_dur",
+      "pct_rural_pise",
+      "pct_autre",
+      "distance_route_goudronnee_km",
+      "distance_route_carrossable_km",
+      "distance_ecole_primaire_km",
+      "distance_college_km",
+      "distance_lycee_km",
+      "distance_centre_sante_hopital_km"
+    ],
+    "distances": {
+      "distance_route_goudronnee_km": {
+        "numeric": 2430,
+        "X": 587,
+        "missing": 0,
+        "zero": 117,
+        "min": 0,
+        "max": 44.473684210526315
+      },
+      "distance_route_carrossable_km": {
+        "numeric": 2430,
+        "X": 587,
+        "missing": 0,
+        "zero": 262,
+        "min": 0,
+        "max": 23.090909090909093
+      },
+      "distance_ecole_primaire_km": {
+        "numeric": 2430,
+        "X": 587,
+        "missing": 0,
+        "zero": 49,
+        "min": 0,
+        "max": 27.46511627906977
+      },
+      "distance_college_km": {
+        "numeric": 2430,
+        "X": 587,
+        "missing": 0,
+        "zero": 3,
+        "min": 0,
+        "max": 50
+      },
+      "distance_lycee_km": {
+        "numeric": 2430,
+        "X": 587,
+        "missing": 0,
+        "zero": 2,
+        "min": 0,
+        "max": 79.98507462686567
+      },
+      "distance_centre_sante_hopital_km": {
+        "numeric": 2430,
+        "X": 587,
+        "missing": 0,
+        "zero": 3,
+        "min": 0,
+        "max": 70.27586206896554
+      }
+    }
+  },
+  "douars_sheet_join": {
+    "same_codes": true,
+    "population_only": 0,
+    "household_only": 0
+  },
+  "population_communale": {
+    "territory_rows": 203,
+    "communes": 146,
+    "arrondissements": 4,
+    "sum_commune_population_legale": 4030222,
+    "sum_commune_population_municipale": 4008655,
+    "region": [
+      [
+        4030222,
+        4008655
+      ]
+    ],
+    "coordinates": false,
+    "warning": "Do not sum regional/provincial/communal/arrondissement rows together."
+  },
+  "education_ancien": {
+    "actual_format": "XLS/OLE2 despite .csv name and catalogue CSV format",
+    "national_records": 9859,
+    "tta_candidates_by_province": 986,
+    "province_values": {
+      "Tetouan": 144,
+      "M'diq Fnidaq": 39,
+      "Fahs Anjra": 32,
+      "Larache": 155,
+      "Chefchaouen": 147,
+      "Ouezzane": 106,
+      "Al Houceima": 176,
+      "Tanger Assilah": 187
+    },
+    "cycles": {
+      "Etablissement de l'Enseignement Primaire": 763,
+      "Etablissement de l'Enseignement Collégial": 153,
+      "Etablissement de l'Enseignement Qualifiant": 69,
+      "Etablissement de l'enseignement collégial": 1
+    },
+    "regions_in_file": {
+      "Tanger - Tetouan": 810,
+      "Taza  - Al Hoceima - Taounate": 176
+    },
+    "coordinates": false,
+    "date": "not established from internal data; legacy region names",
+    "records_all_columns_exact_duplicates": 0
+  },
+  "essp_2025": {
+    "records_tta": 299,
+    "provinces": {
+      "Al Hoceima": 64,
+      "Chefchaouen": 55,
+      "Fahs-Anjra": 8,
+      "Larache": 38,
+      "Ouezzane": 40,
+      "Tanger Assilah": 40,
+      "Tetouan": 43,
+      "Mdiq-Fnideq": 11
+    },
+    "categories": {
+      "CSU-2": 13,
+      "CSU-1": 74,
+      "CRSR": 7,
+      "CDTMR": 6,
+      "LSP": 4,
+      "CSR-2": 68,
+      "DR": 63,
+      "CSR-1": 64
+    },
+    "communes_distinctes": 149,
+    "duplicate_full_rows": 0,
+    "coordinates": false
+  },
+  "hopitaux_2025": {
+    "records_tta": 24,
+    "provinces": {
+      "Al Hoceima": 5,
+      "Chefchaouen": 1,
+      "Larache": 2,
+      "Ouezzane": 1,
+      "Tanger Assilah": 10,
+      "Tetouan": 3,
+      "Mdiq-Fnideq": 2
+    },
+    "categories": {
+      "HPr": 6,
+      "HP": 8,
+      "CRO": 1,
+      "HR": 3,
+      "HIR": 3,
+      "CPU": 1,
+      "HPsyR": 1,
+      "HPsyP": 1
+    },
+    "communes_distinctes": 17,
+    "duplicate_full_rows": 0,
+    "coordinates": false
+  },
+  "sanitary_categories_note": "299 entries include DR, LSP, CRSR and CDTMR. Restrict first-recourse centre analysis to CSU-1, CSU-2, CSR-1, CSR-2 unless scope explicitly expanded.",
+  "primary_centres_count": 219
+}

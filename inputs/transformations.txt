@@ -1,0 +1,1 @@
+osm_services_lieux_bbox.json : seuls les tags de noms, place, amenity et healthcare sont conservés. Coordonnées de contact et autres tags inutiles retirés. Les SHA du manifeste de collecte concernent les fichiers sources initiaux, et non cet extrait minimisé. Voir empreintes_fichiers.json pour le kit.

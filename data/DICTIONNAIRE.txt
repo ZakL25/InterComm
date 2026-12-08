@@ -1,0 +1,62 @@
+INTERCOMM - DICTIONNAIRE DU JEU PRÉPARÉ
+
+Périmètres
+La population légale communale couvre 146 communes. Les indicateurs d’accès couvrent les
+3 017 douars du fichier rural HCP, répartis dans 129 communes. Ne pas additionner les deux périmètres.
+Les positions OSM et les trajets portent sur un sous-ensemble non représentatif de ces douars.
+
+Fichiers CSV
+douars_diagnostic.csv : une ligne par code_douar source (champ id, texte).
+name_ar, commune_ar, province_ar : noms arabes publiés dans la source HCP.
+commune_code : référence HCP reconstituée empiriquement, à confirmer administrativement.
+population : habitants du douar, RGPH 2024. households : ménages du douar.
+distance_*_km : distance moyenne publiée par douar. Unité kilomètre.
+Cellule vide : valeur X dans la source, jamais remplacée par zéro.
+Zéro numérique : valeur publiée égale à zéro, conservée.
+communes_diagnostic.csv : une ligne par commune. Moyennes de distance pondérées par les ménages
+des douars renseignés uniquement. Commune sans douars : moyenne absente.
+hopitaux_reperes.csv : correspondances candidates entre la liste santé 2025 et les lieux OSM.
+Une présence dans ce fichier ne prouve pas l’ouverture ni l’offre de spécialités actuelle.
+
+Structure intercomm.json
+meta : périmètre, millésimes, règle des codes, date de préparation et contrôle géométrique.
+fields : six noms de variables distance_*_km disponibles dans le diagnostic.
+regional : résumé de chaque indicateur, valid, missing, covered_population, covered_households,
+mean_km, min et max. La couverture en population ne signifie pas une observation individuelle.
+communes : code, name, name_ar, province, populations légale et municipale, effectifs de douars.
+distance_stats : valid, missing, covered_population et mean_km par service et par commune.
+geojson : limites OSM simplifiées pour l’affichage. Référence WGS84, ordre longitude, latitude.
+Les géométries complètes sont conservées dans communes.geojson.
+douars : lignes du diagnostic HCP. Les X deviennent null dans le JSON.
+places : douars rapprochés de lieux OSM, avec population, ménages, positions et provenance.
+osm_type + osm_id : identifiant de l’objet cartographique candidat. Pas d’adresse individuelle.
+match_method et quality : conditions du rapprochement, sans vérification sur le terrain.
+snap_node : identifiant interne du nœud dans le graphe calculé (pas l’identifiant OSM).
+snap_m : distance rectiligne du lieu au nœud retenu, en mètres.
+snap_ok : vrai si distance de raccordement <= 1 000 mètres.
+walk_min : temps d’approche rectiligne à 4 km/h (hypothèse).
+hospitals : huit établissements du test, positions candidates et même logique de raccordement.
+car[i][j] : temps automobile calculé du douar places[i] vers hospitals[j], en minutes.
+walk[i][j] : somme des approches origine et destination en minutes.
+null dans car ou walk : trajet non calculable dans les hypothèses du modèle.
+Ne pas transformer ce null en trajet nul ou en preuve d’isolement réel.
+routing_quality, matching_quality : couverture, exclusions et conditions du calcul.
+sources : URL, fichiers, collecte et empreintes des sources initiales disponibles.
+
+Calculs et scénarios
+Diagnostic : somme(distance moyenne du douar * ménages) / somme(ménages renseignés).
+Effectif au-delà d’un seuil : somme de la population des douars dont la distance moyenne
+est strictement supérieure au seuil. Ce n’est pas une mesure des distances individuelles.
+Modèle : temps candidat = car / facteur de vitesse automobile + walk.
+Le candidat retenu minimise ce temps parmi les hôpitaux repérés et non retirés.
+La pondération du temps moyen du modèle utilise la population des douars routables.
+Les scénarios de retrait excluent un candidat, sans hypothèse de capacité ou de report de patients.
+Les relations potentielles agrègent les habitants des douars affectés par communes d’origine et
+de destination. Ce ne sont ni des consultations, ni des flux de patients observés.
+
+Traçabilité et limites
+Les noms et codes sources sont conservés dans inputs/extraits. Le fichier OSM de ces inputs
+est minimisé : seuls les tags nécessaires au rapprochement sont conservés (voir transformations.txt).
+Le manifeste de collecte décrit les fichiers initiaux. Les empreintes du kit décrivent les fichiers livrés.
+Les ratios d’aire de qualite_geometrique.json sont sans unité, calculés en coordonnées angulaires.
+Ils ne donnent pas une surface en km² et ne certifient pas les limites administratives.

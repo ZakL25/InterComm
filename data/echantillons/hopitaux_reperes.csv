@@ -1,0 +1,6 @@
+﻿id,name,kind,category,commune_code,commune,province,lat,lon,osm_id,osm_type,osm_name,method,quality,snap_node,snap_m,snap_ok,walk_min
+hospital-02,Mohamed V,hospital,HP,10510101,Al Hoceima,Al Hoceima,35.23883652,-3.93898274,789174103,way,Hôpital Mohamed V,normalized_exact,cross_source_consistent_not_field_verified,680156,24.7,True,0.3710551870697595
+hospital-04,Mohammed VI,hospital,HP,10511303,Ait Youssef Ou Ali,Al Hoceima,35.1957408,-3.8875079,8377190516,node,Centre Hospitalier Provincial Mohammed VI,normalized_exact,cross_source_consistent_not_field_verified,1459235,65.5,True,0.982537977362209
+hospital-06,Mohamed V,hospital,HP,11510101,Chefchaouen,Chefchaouen,35.1690506,-5.2703159,3195514325,node,Hôpital Mohammed V,normalized_exact,cross_source_consistent_not_field_verified,532151,7.0,True,0.10521028355746208
+hospital-07,Ksar El Kebir,hospital,HPr,13310101,Ksar El Kebir,Larache,34.99393236,-5.90296786,789778445,way,Hopital Provincial de Ksar El Kébir,normalized_exact,cross_source_consistent_not_field_verified,311483,37.7,True,0.5659042100902081
+hospital-08,Lalla Meriem,hospital,HP,13310103,Larache,Larache,35.1857703,-6.1568307,12815056754,node,Hôpital Princesse Lalla Meriem,unique_containment,cross_source_consistent_not_field_verified,1497558,25.7,True,0.38482227055855156
