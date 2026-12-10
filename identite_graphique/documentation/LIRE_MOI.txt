@@ -1,0 +1,11 @@
+INTERCOMM - KIT D’IDENTITÉ GRAPHIQUE
+Nom : InterComm. Signature : Les territoires en lien.
+svg/ : logos vectoriels, symbole, version blanche, monochrome, verticale, icône et motif.
+png/ : exports sur fond transparent pour les documents courants.
+icones/ : huit pictogrammes SVG cohérents.
+integration/ : palette, règles et variables CSS réutilisables.
+InterComm_Planche_identite.png : aperçu global.
+Le logo utilise des tracés et ne dépend d’aucune police installée.
+L’interface conserve Segoe UI avec repli Arial / sans-serif. Aucune police n’est distribuée.
+Les variantes blanches sont prévues pour les fonds foncés et peuvent sembler invisibles sur fond blanc.
+Les fichiers sont réutilisables et modifiables par l’équipe pour InterComm.

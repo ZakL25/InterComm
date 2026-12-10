@@ -1,0 +1,7 @@
+/* InterComm - application de l’identité graphique */
+:root{--blue:var(--ic-blue);--blue-dark:var(--ic-blue-deep);--ink:var(--ic-ink);--muted:var(--ic-muted);--sand:var(--ic-sand);--blue-soft:var(--ic-mist);--white:var(--ic-white)}
+body{font-family:var(--ic-font)}
+.brand-logo{display:block;width:190px;max-width:100%;height:auto}
+.brand{gap:0}
+@media(max-width:760px){.sidebar{grid-template-columns:160px 1fr}.brand-logo{width:180px}}
+@media(max-width:520px){.brand-logo{width:180px}}

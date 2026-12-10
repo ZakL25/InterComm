@@ -1,0 +1,10 @@
+INTÉGRATION INTERCOMM
+Copier svg/intercomm-logo.svg et integration/tokens.css dans les ressources de votre interface.
+Exemple HTML :
+<img src="intercomm-logo.svg" alt="InterComm" width="190" height="38">
+Charger tokens.css puis utiliser var(--ic-blue), var(--ic-ink), var(--ic-sand).
+Le logo est déjà intégré à la plateforme fournie dans site/dist/assets/brand/.
+Pour l’onglet du navigateur, utiliser intercomm-icone-app.svg comme favicon.
+Pour un fond foncé, choisir intercomm-logo-blanc.svg.
+Pour une impression simple, choisir intercomm-logo-monochrome.svg.
+Les tailles recommandées, marges et règles figurent dans la mini-charte.

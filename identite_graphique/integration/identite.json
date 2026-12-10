@@ -1,0 +1,29 @@
+{
+  "name": "InterComm",
+  "signature": "Les territoires en lien",
+  "colors": {
+    "bleu_chaouen": "#2267B5",
+    "bleu_profond": "#164D8C",
+    "encre": "#173251",
+    "sable": "#EEE6D8",
+    "brume": "#EAF2FC",
+    "blanc": "#FFFFFF",
+    "texte_secondaire": "#5D6F83"
+  },
+  "typography": {
+    "ui": "'Segoe UI', Arial, sans-serif",
+    "wordmark": "Segoe UI Bold, converti en tracés vectoriels indépendants des polices installées",
+    "sizes_px": {
+      "titre": 32,
+      "section": 24,
+      "corps": 16,
+      "libelle": 14,
+      "secondaire": 12
+    }
+  },
+  "logo": {
+    "minimum_horizontal_px": 160,
+    "minimum_symbol_px": 24,
+    "clear_space": "Un quart de la largeur du symbole autour du logo"
+  }
+}
