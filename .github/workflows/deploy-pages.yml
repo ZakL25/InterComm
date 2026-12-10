@@ -1,0 +1,43 @@
+name: Publier InterComm sur GitHub Pages
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'site/dist/**'
+      - 'code/**'
+      - 'data/**'
+      - '.github/workflows/deploy-pages.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Récupérer le projet
+        uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Vérifier le modèle
+        run: node code/test_model.cjs
+      - name: Configurer GitHub Pages
+        uses: actions/configure-pages@v5
+      - name: Préparer uniquement la plateforme
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: site/dist
+      - name: Publier la plateforme
+        id: deployment
+        uses: actions/deploy-pages@v4
